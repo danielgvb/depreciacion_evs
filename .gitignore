@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Build / packaging / site outputs
+build/
+dist/
+*.egg-info/
+site/
+
+# Testing & coverage
+.pytest_cache/
+.hypothesis/
+.coverage
+htmlcov/
+
+# Local secrets & environment variables
+.env
+.env.*
+!.env.example
+
+# Temporary & scratch files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

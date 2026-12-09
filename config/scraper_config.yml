@@ -1,0 +1,31 @@
+# Weekly Collection Configuration for MercadoLibre / TuCarro Colombia (MCO1744)
+site_id: "MCO"
+category_id: "MCO1744" # Carros y Camionetas
+
+api:
+  base_url: "https://api.mercadolibre.com"
+  oauth_token_url: "https://api.mercadolibre.com/oauth/token"
+  page_limit: 50
+  max_offset: 950  # MercadoLibre public pagination limit is 1,000
+  timeout_seconds: 25.0
+  request_delay_seconds: 0.45
+  # MercadoLibre FUEL_TYPE attribute value IDs / names in MCO1744
+  fuel_queries:
+    - label: "BEV"
+      fuel_attribute_name: "Eléctrico"
+      search_terms: ["electrico", "ev", "e-tech", "byd"]
+    - label: "HEV_PHEV"
+      fuel_attribute_name: "Híbrido"
+      search_terms: ["hibrido", "hybrid", "phev", "dm-i", "e-power", "mhev"]
+
+web_fallback:
+  base_urls:
+    BEV: "https://carros.tucarro.com.co/electrico/"
+    HEV_PHEV: "https://carros.tucarro.com.co/hibrido/"
+  items_per_page: 48
+  max_pages_per_shard: 42
+  request_delay_seconds: 1.5
+  timeout_seconds: 25.0
+  user_agent: "ColombiaEVIndexResearchBot/0.1 (+https://github.com/danielgvb/depreciacion_evs)"
+  # Strictly halt on HTTP 403 / 429 or anti-bot challenges; never attempt to bypass CAPTCHAs
+  halt_on_challenge: true

@@ -1,0 +1,61 @@
+year_month,brand,model,powertrain,units_registered,source_name,source_status,source_url,notes
+2026-07,Toyota,Corolla Cross,HEV,690,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline; replace/append with official monthly export via ev-index ingest-andemos
+2026-07,Mazda,CX-30,HEV,625,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-07,BYD,Yuan Up,BEV,430,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-07,BYD,Seagull,BEV,395,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-07,Suzuki,Swift,HEV,310,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-07,Suzuki,Fronx,HEV,275,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-07,Toyota,Yaris Cross,HEV,260,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-07,BYD,Song Plus DM-i,PHEV,240,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-07,Kia,EV5,BEV,195,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-07,BYD,Yuan Plus,BEV,180,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-07,Mazda,Mazda 3,HEV,175,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-07,Kia,Niro,HEV,150,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-07,Volvo,EX30,BEV,145,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-07,Nissan,X-Trail e-POWER,HEV,140,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-07,Renault,Arkana E-Tech,HEV,130,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-07,Ford,Escape Hybrid,HEV,115,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-07,Toyota,Corolla,HEV,105,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-07,Renault,Kwid E-Tech,BEV,85,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-07,Volvo,XC60 Recharge,PHEV,75,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-07,Hyundai,Kona Hybrid,HEV,70,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-08,Toyota,Corolla Cross,HEV,715,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-08,Mazda,CX-30,HEV,640,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-08,BYD,Yuan Up,BEV,465,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-08,BYD,Seagull,BEV,420,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-08,Suzuki,Swift,HEV,305,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-08,Suzuki,Fronx,HEV,290,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-08,Toyota,Yaris Cross,HEV,280,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-08,BYD,Song Plus DM-i,PHEV,255,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-08,Kia,EV5,BEV,210,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-08,BYD,Yuan Plus,BEV,175,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-08,Mazda,Mazda 3,HEV,170,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-08,Kia,Niro,HEV,155,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-08,Volvo,EX30,BEV,150,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-08,Nissan,X-Trail e-POWER,HEV,145,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-08,Renault,Arkana E-Tech,HEV,135,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-08,Ford,Escape Hybrid,HEV,110,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-08,Toyota,Corolla,HEV,100,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-08,Renault,Kwid E-Tech,BEV,80,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-08,Volvo,XC60 Recharge,PHEV,78,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-08,Hyundai,Kona Hybrid,HEV,72,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-09,Toyota,Corolla Cross,HEV,730,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-09,Mazda,CX-30,HEV,655,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-09,BYD,Yuan Up,BEV,490,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-09,BYD,Seagull,BEV,445,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-09,Suzuki,Swift,HEV,315,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-09,Suzuki,Fronx,HEV,300,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-09,Toyota,Yaris Cross,HEV,295,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-09,BYD,Song Plus DM-i,PHEV,268,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-09,Kia,EV5,BEV,225,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-09,BYD,Yuan Plus,BEV,185,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-09,Mazda,Mazda 3,HEV,168,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-09,Kia,Niro,HEV,160,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-09,Volvo,EX30,BEV,158,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-09,Nissan,X-Trail e-POWER,HEV,148,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-09,Renault,Arkana E-Tech,HEV,140,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-09,Ford,Escape Hybrid,HEV,112,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-09,Toyota,Corolla,HEV,98,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-09,Renault,Kwid E-Tech,BEV,82,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-09,Volvo,XC60 Recharge,PHEV,80,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline
+2026-09,Hyundai,Kona Hybrid,HEV,74,ANDEMOS / FENALCO-ANDI RUNT Reference,seed_calibration,https://www.andemos.org/,Calibrated monthly registration baseline

@@ -1,0 +1,23 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0) — Data & Methodology License
+
+All published index series, basket weights, depreciation curves, canonical vehicle catalogs
+(under `data/`), and methodological documentation (under `docs/`) in this repository are
+licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You are free to:
+- Share: copy and redistribute the material in any medium or format.
+- Adapt: remix, transform, and build upon the material for any purpose, even commercially.
+
+Under the following terms:
+- Attribution: You must give appropriate credit to the "Colombia EV & HEV Price Inflation
+  and Depreciation Index (depreciacion_evs)", provide a link to the repository and license,
+  and indicate if changes were made.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Note on Underlying Sources:
+- Monthly new-vehicle registration aggregates are compiled from publicly reported figures
+  by ANDEMOS (Asociación Nacional de Movilidad Sostenible) and FENALCO-ANDI based on RUNT.
+- Weekly vehicle asking-price observations are anonymized statistical aggregates and
+  non-personal attributes collected from public Colombian automotive classifieds
+  (MercadoLibre Motors / TuCarro Colombia, category MCO1744).

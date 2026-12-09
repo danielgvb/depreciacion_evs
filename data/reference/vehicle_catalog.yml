@@ -1,0 +1,507 @@
+# Canonical Colombian Electrified Vehicle Taxonomy (EVs, PHEVs, Full HEVs, MHEVs)
+# Used for deterministic entity resolution of MercadoLibre/TuCarro listings and ANDEMOS lines.
+version: "0.1.0"
+market: "CO"
+
+brands_aliases:
+  BYD: ["byd", "build your dreams"]
+  Toyota: ["toyota"]
+  Mazda: ["mazda"]
+  Suzuki: ["suzuki"]
+  Kia: ["kia"]
+  Volvo: ["volvo"]
+  Renault: ["renault"]
+  Nissan: ["nissan"]
+  Hyundai: ["hyundai"]
+  Ford: ["ford"]
+  Deepal: ["deepal", "changan deepal"]
+  MG: ["mg", "morris garages"]
+  Zeekr: ["zeekr"]
+  BMW: ["bmw"]
+  Mini: ["mini"]
+  JAC: ["jac"]
+
+models:
+  # --- BYD ---
+  - brand: "BYD"
+    model: "Seagull"
+    powertrain: "BEV"
+    hybrid_subtype: null
+    segment: "Hatchback"
+    match_patterns: ["\\bseagull\\b", "\\bdolphin mini\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: false
+    min_price_cop: 58000000
+    max_price_cop: 120000000
+
+  - brand: "BYD"
+    model: "Yuan Up"
+    powertrain: "BEV"
+    hybrid_subtype: null
+    segment: "SUV"
+    match_patterns: ["\\byuan\\s*up\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: false
+    min_price_cop: 85000000
+    max_price_cop: 155000000
+
+  - brand: "BYD"
+    model: "Yuan Plus"
+    powertrain: "BEV"
+    hybrid_subtype: null
+    segment: "SUV"
+    match_patterns: ["\\byuan\\s*plus\\b", "\\batto\\s*3\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: false
+    min_price_cop: 115000000
+    max_price_cop: 225000000
+
+  - brand: "BYD"
+    model: "Dolphin"
+    powertrain: "BEV"
+    hybrid_subtype: null
+    segment: "Hatchback"
+    match_patterns: ["\\bdolphin\\b"]
+    exclude_patterns: ["\\bdolphin\\s*mini\\b"]
+    requires_electrified_signal: false
+    min_price_cop: 95000000
+    max_price_cop: 175000000
+
+  - brand: "BYD"
+    model: "Song Plus DM-i"
+    powertrain: "PHEV"
+    hybrid_subtype: "PHEV"
+    segment: "SUV"
+    match_patterns: ["\\bsong\\s*plus\\b"]
+    exclude_patterns: ["\\bsong\\s*pro\\b"]
+    requires_electrified_signal: false
+    min_price_cop: 135000000
+    max_price_cop: 255000000
+
+  - brand: "BYD"
+    model: "Song Pro DM-i"
+    powertrain: "PHEV"
+    hybrid_subtype: "PHEV"
+    segment: "SUV"
+    match_patterns: ["\\bsong\\s*pro\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: false
+    min_price_cop: 120000000
+    max_price_cop: 200000000
+
+  - brand: "BYD"
+    model: "Qin Plus DM-i"
+    powertrain: "PHEV"
+    hybrid_subtype: "PHEV"
+    segment: "Sedan"
+    match_patterns: ["\\bqin\\s*plus\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: false
+    min_price_cop: 90000000
+    max_price_cop: 165000000
+
+  - brand: "BYD"
+    model: "Seal"
+    powertrain: "BEV"
+    hybrid_subtype: null
+    segment: "Sedan"
+    match_patterns: ["\\bseal\\b"]
+    exclude_patterns: ["\\bseal\\s*u\\b"]
+    requires_electrified_signal: false
+    min_price_cop: 175000000
+    max_price_cop: 290000000
+
+  # --- TOYOTA ---
+  - brand: "Toyota"
+    model: "Corolla Cross"
+    powertrain: "HEV"
+    hybrid_subtype: "FULL_HEV"
+    segment: "SUV"
+    match_patterns: ["\\bcorolla\\s*cross\\b"]
+    exclude_patterns: ["\\bgr-s\\s*gasolina\\b"]
+    requires_electrified_signal: true
+    min_price_cop: 95000000
+    max_price_cop: 195000000
+
+  - brand: "Toyota"
+    model: "Corolla"
+    powertrain: "HEV"
+    hybrid_subtype: "FULL_HEV"
+    segment: "Sedan"
+    match_patterns: ["\\bcorolla\\b"]
+    exclude_patterns: ["\\bcorolla\\s*cross\\b"]
+    requires_electrified_signal: true
+    min_price_cop: 78000000
+    max_price_cop: 165000000
+
+  - brand: "Toyota"
+    model: "Yaris Cross"
+    powertrain: "HEV"
+    hybrid_subtype: "FULL_HEV"
+    segment: "SUV"
+    match_patterns: ["\\byaris\\s*cross\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: true
+    min_price_cop: 95000000
+    max_price_cop: 165000000
+
+  - brand: "Toyota"
+    model: "RAV4"
+    powertrain: "HEV"
+    hybrid_subtype: "FULL_HEV"
+    segment: "SUV"
+    match_patterns: ["\\brav\\s*4\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: true
+    min_price_cop: 135000000
+    max_price_cop: 285000000
+
+  # --- MAZDA ---
+  - brand: "Mazda"
+    model: "CX-30"
+    powertrain: "HEV"
+    hybrid_subtype: "MHEV"
+    segment: "SUV"
+    match_patterns: ["\\bcx[-\\s]*30\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: true
+    min_price_cop: 82000000
+    max_price_cop: 170000000
+
+  - brand: "Mazda"
+    model: "Mazda 3"
+    powertrain: "HEV"
+    hybrid_subtype: "MHEV"
+    segment: "Sedan"
+    match_patterns: ["\\bmazda\\s*3\\b", "^3\\s+.*mhev", "^3\\s+.*hibrid"]
+    exclude_patterns: []
+    requires_electrified_signal: true
+    min_price_cop: 82000000
+    max_price_cop: 165000000
+
+  - brand: "Mazda"
+    model: "CX-60 PHEV"
+    powertrain: "PHEV"
+    hybrid_subtype: "PHEV"
+    segment: "SUV"
+    match_patterns: ["\\bcx[-\\s]*60\\b.*\\bphev\\b", "\\bcx[-\\s]*60\\b.*\\benchufable\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: false
+    min_price_cop: 195000000
+    max_price_cop: 310000000
+
+  - brand: "Mazda"
+    model: "CX-90"
+    powertrain: "HEV"
+    hybrid_subtype: "MHEV"
+    segment: "SUV"
+    match_patterns: ["\\bcx[-\\s]*90\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: true
+    min_price_cop: 205000000
+    max_price_cop: 340000000
+
+  # --- SUZUKI ---
+  - brand: "Suzuki"
+    model: "Swift"
+    powertrain: "HEV"
+    hybrid_subtype: "MHEV"
+    segment: "Hatchback"
+    match_patterns: ["\\bswift\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: true
+    min_price_cop: 56000000
+    max_price_cop: 108000000
+
+  - brand: "Suzuki"
+    model: "Fronx"
+    powertrain: "HEV"
+    hybrid_subtype: "MHEV"
+    segment: "SUV"
+    match_patterns: ["\\bfronx\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: true
+    min_price_cop: 75000000
+    max_price_cop: 128000000
+
+  - brand: "Suzuki"
+    model: "Grand Vitara"
+    powertrain: "HEV"
+    hybrid_subtype: "MHEV"
+    segment: "SUV"
+    match_patterns: ["\\bgrand\\s*vitara\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: true
+    min_price_cop: 88000000
+    max_price_cop: 158000000
+
+  # --- KIA ---
+  - brand: "Kia"
+    model: "Niro"
+    powertrain: "HEV"
+    hybrid_subtype: "FULL_HEV"
+    segment: "SUV"
+    match_patterns: ["\\bniro\\b"]
+    exclude_patterns: ["\\bniro\\s*ev\\b"]
+    requires_electrified_signal: false
+    min_price_cop: 88000000
+    max_price_cop: 190000000
+
+  - brand: "Kia"
+    model: "Stonic"
+    powertrain: "HEV"
+    hybrid_subtype: "MHEV"
+    segment: "SUV"
+    match_patterns: ["\\bstonic\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: true
+    min_price_cop: 65000000
+    max_price_cop: 120000000
+
+  - brand: "Kia"
+    model: "Sportage Hybrid"
+    powertrain: "HEV"
+    hybrid_subtype: "FULL_HEV"
+    segment: "SUV"
+    match_patterns: ["\\bsportage\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: true
+    min_price_cop: 135000000
+    max_price_cop: 235000000
+
+  - brand: "Kia"
+    model: "EV5"
+    powertrain: "BEV"
+    hybrid_subtype: null
+    segment: "SUV"
+    match_patterns: ["\\bev[-\\s]*5\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: false
+    min_price_cop: 150000000
+    max_price_cop: 255000000
+
+  - brand: "Kia"
+    model: "EV9"
+    powertrain: "BEV"
+    hybrid_subtype: null
+    segment: "SUV"
+    match_patterns: ["\\bev[-\\s]*9\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: false
+    min_price_cop: 310000000
+    max_price_cop: 480000000
+
+  # --- VOLVO ---
+  - brand: "Volvo"
+    model: "EX30"
+    powertrain: "BEV"
+    hybrid_subtype: null
+    segment: "SUV"
+    match_patterns: ["\\bex[-\\s]*30\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: false
+    min_price_cop: 150000000
+    max_price_cop: 270000000
+
+  - brand: "Volvo"
+    model: "EX40"
+    powertrain: "BEV"
+    hybrid_subtype: null
+    segment: "SUV"
+    match_patterns: ["\\bex[-\\s]*40\\b", "\\bxc[-\\s]*40\\b.*\\b(ev|electric|p8|pure\\s*electric)\\b"]
+    exclude_patterns: ["\\bt5\\b"]
+    requires_electrified_signal: false
+    min_price_cop: 165000000
+    max_price_cop: 300000000
+
+  - brand: "Volvo"
+    model: "XC60 Recharge"
+    powertrain: "PHEV"
+    hybrid_subtype: "PHEV"
+    segment: "SUV"
+    match_patterns: ["\\bxc[-\\s]*60\\b.*\\b(t8|recharge|phev|hibrid|hybrid)\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: false
+    min_price_cop: 190000000
+    max_price_cop: 390000000
+
+  # --- RENAULT ---
+  - brand: "Renault"
+    model: "Kwid E-Tech"
+    powertrain: "BEV"
+    hybrid_subtype: null
+    segment: "Hatchback"
+    match_patterns: ["\\bkwid\\b.*\\b(e[-\\s]*tech|electric)\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: false
+    min_price_cop: 48000000
+    max_price_cop: 105000000
+
+  - brand: "Renault"
+    model: "Megane E-Tech"
+    powertrain: "BEV"
+    hybrid_subtype: null
+    segment: "Crossover"
+    match_patterns: ["\\bmegane\\b.*\\b(e[-\\s]*tech|electric)\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: false
+    min_price_cop: 130000000
+    max_price_cop: 230000000
+
+  - brand: "Renault"
+    model: "Arkana E-Tech"
+    powertrain: "HEV"
+    hybrid_subtype: "MHEV"
+    segment: "SUV"
+    match_patterns: ["\\barkana\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: true
+    min_price_cop: 100000000
+    max_price_cop: 165000000
+
+  # --- NISSAN ---
+  - brand: "Nissan"
+    model: "X-Trail e-POWER"
+    powertrain: "HEV"
+    hybrid_subtype: "FULL_HEV"
+    segment: "SUV"
+    match_patterns: ["\\bx[-\\s]*trail\\b.*\\be[-\\s]*power\\b", "\\bx[-\\s]*trail\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: true
+    min_price_cop: 145000000
+    max_price_cop: 245000000
+
+  # --- HYUNDAI ---
+  - brand: "Hyundai"
+    model: "Kona Electric"
+    powertrain: "BEV"
+    hybrid_subtype: null
+    segment: "SUV"
+    match_patterns: ["\\bkona\\b.*\\b(ev|electric|electrica|electrico)\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: false
+    min_price_cop: 105000000
+    max_price_cop: 225000000
+
+  - brand: "Hyundai"
+    model: "Kona Hybrid"
+    powertrain: "HEV"
+    hybrid_subtype: "FULL_HEV"
+    segment: "SUV"
+    match_patterns: ["\\bkona\\b"]
+    exclude_patterns: ["\\b(ev|electric|electrica|electrico)\\b"]
+    requires_electrified_signal: true
+    min_price_cop: 95000000
+    max_price_cop: 185000000
+
+  - brand: "Hyundai"
+    model: "Tucson Hybrid"
+    powertrain: "HEV"
+    hybrid_subtype: "FULL_HEV"
+    segment: "SUV"
+    match_patterns: ["\\btucson\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: true
+    min_price_cop: 135000000
+    max_price_cop: 225000000
+
+  # --- FORD ---
+  - brand: "Ford"
+    model: "Escape Hybrid"
+    powertrain: "HEV"
+    hybrid_subtype: "FULL_HEV"
+    segment: "SUV"
+    match_patterns: ["\\bescape\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: true
+    min_price_cop: 95000000
+    max_price_cop: 225000000
+
+  # --- DEEPAL / MG / ZEEKR / BMW / MINI / JAC ---
+  - brand: "Deepal"
+    model: "S07 BEV"
+    powertrain: "BEV"
+    hybrid_subtype: null
+    segment: "SUV"
+    match_patterns: ["\\bs07\\b.*\\b(e[-\\s]*max|bev|electric)\\b"]
+    exclude_patterns: ["\\bmax\\s*hibrid\\b", "\\berev\\b"]
+    requires_electrified_signal: false
+    min_price_cop: 145000000
+    max_price_cop: 230000000
+
+  - brand: "Deepal"
+    model: "S07 EREV"
+    powertrain: "PHEV"
+    hybrid_subtype: "PHEV"
+    segment: "SUV"
+    match_patterns: ["\\bs07\\b"]
+    exclude_patterns: ["\\b(e[-\\s]*max|bev)\\b"]
+    requires_electrified_signal: true
+    min_price_cop: 135000000
+    max_price_cop: 215000000
+
+  - brand: "MG"
+    model: "MG4"
+    powertrain: "BEV"
+    hybrid_subtype: null
+    segment: "Hatchback"
+    match_patterns: ["\\bmg\\s*4\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: false
+    min_price_cop: 95000000
+    max_price_cop: 175000000
+
+  - brand: "MG"
+    model: "ZS EV"
+    powertrain: "BEV"
+    hybrid_subtype: null
+    segment: "SUV"
+    match_patterns: ["\\bzs\\s*ev\\b", "\\bzs\\b.*\\belectric"]
+    exclude_patterns: []
+    requires_electrified_signal: false
+    min_price_cop: 85000000
+    max_price_cop: 165000000
+
+  - brand: "Zeekr"
+    model: "Zeekr X"
+    powertrain: "BEV"
+    hybrid_subtype: null
+    segment: "SUV"
+    match_patterns: ["\\bzeekr\\s*x\\b", "^x\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: false
+    min_price_cop: 165000000
+    max_price_cop: 265000000
+
+  - brand: "BMW"
+    model: "iX1"
+    powertrain: "BEV"
+    hybrid_subtype: null
+    segment: "SUV"
+    match_patterns: ["\\bix[-\\s]*1\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: false
+    min_price_cop: 195000000
+    max_price_cop: 325000000
+
+  - brand: "Mini"
+    model: "Cooper SE"
+    powertrain: "BEV"
+    hybrid_subtype: null
+    segment: "Hatchback"
+    match_patterns: ["\\bcooper\\s*se\\b", "\\bmini\\b.*\\belectric"]
+    exclude_patterns: []
+    requires_electrified_signal: false
+    min_price_cop: 110000000
+    max_price_cop: 235000000
+
+  - brand: "JAC"
+    model: "E10X"
+    powertrain: "BEV"
+    hybrid_subtype: null
+    segment: "Hatchback"
+    match_patterns: ["\\be10x\\b", "\\be[-\\s]*js1\\b"]
+    exclude_patterns: []
+    requires_electrified_signal: false
+    min_price_cop: 45000000
+    max_price_cop: 98000000

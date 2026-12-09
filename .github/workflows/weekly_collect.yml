@@ -1,0 +1,53 @@
+name: Weekly MercadoLibre Snapshot & Index Update
+
+on:
+  schedule:
+    # Runs every Monday at 11:00 UTC (06:00 America/Bogota)
+    - cron: "0 11 * * 1"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Collection adapter mode (api or auto)"
+        required: false
+        default: "api"
+
+permissions:
+  contents: write
+
+jobs:
+  collect-and-rebuild:
+    runs-on: ubuntu-latest
+    env:
+      MELI_APP_ID: ${{ secrets.MELI_APP_ID }}
+      MELI_CLIENT_SECRET: ${{ secrets.MELI_CLIENT_SECRET }}
+      MELI_REFRESH_TOKEN: ${{ secrets.MELI_REFRESH_TOKEN }}
+      MELI_ACCESS_TOKEN: ${{ secrets.MELI_ACCESS_TOKEN }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv and Python 3.12
+        uses: astral-sh/setup-uv@v4
+
+      - name: Install package
+        run: |
+          uv python install 3.12
+          uv pip install --system -e "."
+
+      - name: Collect weekly MCO1744 snapshot
+        run: ev-index collect --mode "${{ github.event.inputs.mode || 'api' }}"
+
+      - name: Rebuild multi-layer CPI index, depreciation curves, and charts
+        run: |
+          ev-index build
+          ev-index site
+
+      - name: Commit updated weekly snapshot and public CSVs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/raw/mercadolibre/ data/processed/ data/public/ docs/assets/charts/
+          if ! git diff --cached --quiet; then
+            git commit -m "data: weekly EV & HEV snapshot and IPC-VEH index rebuild"
+            git push
+          fi

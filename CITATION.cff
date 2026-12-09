@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "Colombia EV & HEV Price Inflation and Depreciation Index (IPC-VEH)"
+message: "If you use this index, methodology, or dataset in academic, actuarial, or policy research, please cite it using the metadata below."
+type: dataset
+authors:
+  - family-names: "Gutiérrez"
+    given-names: "Daniel"
+repository-code: "https://github.com/danielgvb/depreciacion_evs"
+url: "https://danielgvb.github.io/depreciacion_evs/"
+abstract: >-
+  An open, peer-reviewable multi-layer price inflation and cohort depreciation index
+  for Battery Electric (BEV), Plug-in Hybrid (PHEV), and Hybrid (HEV) vehicles in Colombia.
+  Constructed via quality-adjusted Jevons elementary aggregates and hierarchical Chained
+  Modified Laspeyres aggregation weighted by ANDEMOS/RUNT registration cohorts and weekly
+  MercadoLibre/TuCarro (MCO1744) listings.
+keywords:
+  - inflation-index
+  - consumer-price-index
+  - electric-vehicles
+  - hybrid-vehicles
+  - vehicle-depreciation
+  - colombia
+  - laspeyres
+  - jevons
+  - hedonic-adjustment
+license: MIT
+license-url: "https://opensource.org/licenses/MIT"
+version: 0.1.0
+date-released: "2026-12-09"

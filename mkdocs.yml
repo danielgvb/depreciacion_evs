@@ -1,0 +1,39 @@
+site_name: "Colombia EV & HEV Price Index (IPC-VEH)"
+site_description: "Open, peer-reviewable CPI-style price inflation and cohort depreciation index for Electric and Hybrid Vehicles in Colombia."
+site_url: "https://danielgvb.github.io/depreciacion_evs/"
+repo_url: "https://github.com/danielgvb/depreciacion_evs"
+repo_name: "danielgvb/depreciacion_evs"
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: teal
+      accent: blue
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - content.code.copy
+    - toc.follow
+
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Overview & Dashboard: index.md
+  - Econometric Methodology: methodology.md
+  - Brand & Model Layers: explorer_brands_models.md
+  - Cohort Depreciation: depreciation.md
+  - Data Dictionary & Replication: data_dictionary.md
+  - Operations & Weekly Guide: operations_guide.md

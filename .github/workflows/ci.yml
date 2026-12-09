@@ -1,0 +1,32 @@
+name: CI & Reproducibility Verification
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+jobs:
+  verify-index:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v4
+
+      - name: Set up Python 3.12
+        run: uv python install 3.12
+
+      - name: Install package and test dependencies
+        run: uv sync --extra dev --extra docs || uv pip install --system -e ".[dev,docs]"
+
+      - name: Run unit, axiom, and end-to-end test suite
+        run: uv run pytest -v
+
+      - name: Verify deterministic index & chart rebuild
+        run: |
+          uv run ev-index seed
+          uv run ev-index build
+          uv run ev-index site
+          uv run mkdocs build --strict

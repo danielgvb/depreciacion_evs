@@ -1,0 +1,85 @@
+# Econometric & Statistical Parameters for Colombia EV & HEV Price Index (IPC-VEH)
+index_metadata:
+  name: "Colombia EV & HEV Price Inflation Index (IPC-VEH)"
+  version: "0.1.0"
+  currency: "COP"
+  base_index_value: 100.0
+  # Initial chain-link base period (YYYY-Www for weekly series, YYYY-MM for monthly rollup)
+  base_period: "2026-W40"
+
+scope:
+  # Official ANDEMOS / RUNT classification groups 12V/48V Mild Hybrids (MHEV) inside HEV.
+  # Set to true for official headline compatibility; pipeline also computes ex-MHEV sensitivity.
+  include_mhev_in_headline: true
+  allowed_powertrains:
+    - "BEV"
+    - "PHEV"
+    - "HEV"
+
+stratification:
+  # listings with kilometers <= new_max_km and age <= 1 are classified as NEW
+  new_max_km: 500
+  # Constant-age brackets (in years: observation_year - model_year) for USED vehicles
+  used_age_brackets:
+    - label: "age_1y"
+      min_age: 0
+      max_age: 1
+      reference_km: 12000
+    - label: "age_2y"
+      min_age: 2
+      max_age: 2
+      reference_km: 24000
+    - label: "age_3y"
+      min_age: 3
+      max_age: 3
+      reference_km: 36000
+    - label: "age_4y"
+      min_age: 4
+      max_age: 4
+      reference_km: 48000
+    - label: "age_5plus_y"
+      min_age: 5
+      max_age: 15
+      reference_km: 65000
+
+outlier_filtering:
+  # Minimum & maximum plausible full vehicle price in COP
+  global_min_price_cop: 32000000
+  global_max_price_cop: 950000000
+  # Auto-scale prices entered in thousands (e.g., 145000 -> 145000000 COP) if between [35000, 950000]
+  rescale_truncated_thousands: true
+  # Modified Z-score (MAD) threshold on log(price_cop) within (model, condition, age_bracket)
+  mad_z_threshold: 3.5
+  min_cell_obs_for_trimming: 5
+  # Exclude listings matching salvage, wreck, or down-payment ("cuota inicial") keywords
+  excluded_title_keywords:
+    - "siniestro"
+    - "chocado"
+    - "salvamento"
+    - "para repuestos"
+    - "cuota inicial"
+    - "cesion de derechos"
+    - "arriendo"
+    - "blindado nivel"
+
+quality_adjustment:
+  # Intra-stratum log-linear mileage semi-elasticity estimation
+  enable_mileage_adjustment: true
+  min_obs_for_model_slope: 15
+  # Fallback semi-elasticity per 1,000 km when sample size is small (approx -0.35% per 1,000 km)
+  default_beta_per_1000km:
+    BEV: -0.0032
+    PHEV: -0.0035
+    HEV: -0.0035
+  # Clamp estimated slope to economically reasonable bounds [min, max] per 1,000 km
+  beta_bounds_per_1000km: [-0.0120, -0.0005]
+
+aggregation:
+  # Minimum observations required in an active elementary cell before class-mean imputation
+  min_cell_observations: 1
+  # Top-level expenditure weight split between NEW and USED baskets in the composite headline index.
+  # Standalone NEW and USED official indices are always published independently of alpha_new.
+  alpha_new_expenditure_share: 0.55
+  sensitivity_alpha_new_grid: [0.0, 0.4, 0.55, 0.7, 1.0]
+  # Trailing window (months) of ANDEMOS registrations for NEW expenditure relevance
+  andemos_trailing_months: 12

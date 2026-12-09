@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "colombia-ev-index"
+version = "0.1.0"
+description = "Open, peer-reviewable CPI-style price inflation and cohort depreciation index for EVs and HEVs in Colombia."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+    { name = "Daniel Gutiérrez" }
+]
+keywords = ["inflation", "cpi", "laspeyres", "jevons", "ev", "hev", "colombia", "depreciation"]
+dependencies = [
+    "pandas>=2.1.0",
+    "numpy>=1.26.0",
+    "pyarrow>=15.0.0",
+    "httpx>=0.27.0",
+    "beautifulsoup4>=4.12.0",
+    "pyyaml>=6.0.1",
+    "pydantic>=2.6.0",
+    "typer>=0.12.0",
+    "plotly>=5.20.0",
+    "pdfplumber>=0.11.0",
+]
+
+[project.optional-dependencies]
+docs = [
+    "mkdocs-material>=9.5.0",
+]
+dev = [
+    "pytest>=8.0.0",
+    "hypothesis>=6.98.0",
+    "ruff>=0.4.0",
+]
+
+[project.scripts]
+ev-index = "ev_index.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
