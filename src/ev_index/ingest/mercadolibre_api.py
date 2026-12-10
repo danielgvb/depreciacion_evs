@@ -6,6 +6,7 @@ import hashlib
 import logging
 import os
 import re
+import ssl
 import time
 from datetime import datetime, timezone
 from typing import Any
@@ -15,6 +16,18 @@ import httpx
 from ev_index.models import RawListingRecord, VehicleCatalog
 
 logger = logging.getLogger(__name__)
+
+
+def build_ssl_context() -> ssl.SSLContext:
+    """Build a strict TLS context trusting both the OS certificate store and certifi."""
+    ctx = ssl.create_default_context()
+    try:
+        import certifi
+
+        ctx.load_verify_locations(cafile=certifi.where())
+    except Exception:
+        pass
+    return ctx
 
 _PII_PATTERNS = [
     re.compile(r"\b3\d{2}[\s.-]?\d{3}[\s.-]?\d{4}\b"),  # Colombian mobile numbers
@@ -202,7 +215,10 @@ class MeliApiClient:
         deduped: dict[str, RawListingRecord] = {}
         url = f"{self.api_cfg['base_url']}/sites/{self.site_id}/search"
 
-        with httpx.Client(timeout=float(self.api_cfg.get("timeout_seconds", 25.0))) as client:
+        with httpx.Client(
+            timeout=float(self.api_cfg.get("timeout_seconds", 25.0)),
+            verify=build_ssl_context(),
+        ) as client:
             token = self._ensure_token(client)
             headers = self._headers(token)
 
