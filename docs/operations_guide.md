@@ -187,3 +187,19 @@ Register-ScheduledTask -TaskName "ColombiaEVIndexWeekly" -Action $Action -Trigge
 2. Under **Build and deployment > Source**, choose **GitHub Actions**.
 3. Every time you push new weekly data to `main`, `.github/workflows/publish_docs.yml` automatically rebuilds and publishes the interactive methodology paper, charts, and CSV links at:
    **`https://danielgvb.github.io/depreciacion_evs/`**
+
+---
+
+## Step 7: Automated Monthly CREG Fuel Prices Job (Gasolina MC & ACPM)
+
+The repository includes an automated GitHub Actions workflow (`.github/workflows/monthly_creg_fuel.yml`) scheduled for the **15th of every month at 12:00 UTC (07:00 America/Bogota)**:
+
+1. Scrapes all published tables from [CREG — Precios de Combustibles Líquidos](https://creg.gov.co/publicaciones/15565/precios-de-combustibles-liquidos/).
+2. Idempotently upserts `data/raw/creg/fuel_prices_city.csv` and rebuilds `data/public/fuel_prices_city.csv` and `data/public/fuel_price_indices.csv`.
+3. Regenerates `docs/assets/charts/fuel_prices_explorer.html` and commits any changes to `main`, automatically triggering a GitHub Pages republish.
+
+You can also run it locally or manually anytime via:
+
+```bash
+ev-index collect-fuel
+```

@@ -1,0 +1,53 @@
+name: Monthly CREG Fuel Prices Update (Gasolina & ACPM)
+
+on:
+  schedule:
+    # Runs on the 15th of every month at 12:00 UTC (07:00 America/Bogota)
+    - cron: "0 12 15 * *"
+  workflow_dispatch:
+    inputs:
+      creg_url:
+        description: "Optional override URL for the CREG liquid fuel prices publication"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  update-creg-fuel:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv and Python 3.12
+        uses: astral-sh/setup-uv@v4
+
+      - name: Install package and test tools
+        run: |
+          uv venv --python 3.12 .venv
+          uv pip install --python .venv/bin/python -e ".[dev]"
+
+      - name: Scrape CREG Gasolina & ACPM prices and rebuild fuel explorer
+        run: |
+          if [ -n "${{ github.event.inputs.creg_url }}" ]; then
+            .venv/bin/ev-index collect-fuel --url "${{ github.event.inputs.creg_url }}"
+          else
+            .venv/bin/ev-index collect-fuel
+          fi
+
+      - name: Verify CREG fuel data and parser tests
+        run: .venv/bin/pytest tests/test_creg_fuel.py -v
+
+      - name: Commit updated CREG fuel datasets and interactive map
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/raw/creg/ data/public/fuel_prices_city.csv data/public/fuel_price_indices.csv docs/assets/charts/fuel_prices_explorer.html docs/assets/charts/fuel_overview_13cities.html
+          if ! git diff --cached --quiet; then
+            git commit -m "data: monthly CREG Gasolina & ACPM city fuel prices update"
+            git push
+          else
+            echo "No new CREG fuel price releases detected."
+          fi

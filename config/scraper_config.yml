@@ -29,3 +29,10 @@ web_fallback:
   user_agent: "ColombiaEVIndexResearchBot/0.1 (+https://github.com/danielgvb/depreciacion_evs)"
   # Strictly halt on HTTP 403 / 429 or anti-bot challenges; never attempt to bypass CAPTCHAs
   halt_on_challenge: true
+
+creg_fuel:
+  source_url: "https://creg.gov.co/publicaciones/15565/precios-de-combustibles-liquidos/"
+  timeout_seconds: 30.0
+  user_agent: "ColombiaEVIndexResearchBot/0.1 (+https://github.com/danielgvb/depreciacion_evs)"
+  index_base_value: 100.0
+

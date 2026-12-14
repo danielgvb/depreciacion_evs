@@ -7,6 +7,11 @@ from pathlib import Path
 import pandas as pd
 import plotly.graph_objects as go
 
+from ev_index.reporting.fuel_charts import (
+    generate_fuel_explorer_html,
+    generate_fuel_overview_chart,
+)
+
 _PALETTE = [
     "#0f766e",  # Teal
     "#1d4ed8",  # Royal Blue
@@ -261,5 +266,13 @@ def generate_site_charts(repo_root: Path) -> list[Path]:
     p7 = charts_dir / "robustness_comparison.html"
     _write_plotly_fragment(fig_rob, p7)
     written.append(p7)
+
+    # 8. Optional CREG Liquid Fuel Prices Explorer & Homepage Overview (Gasolina MC & ACPM)
+    fuel_explorer = generate_fuel_explorer_html(repo_root=root)
+    if fuel_explorer is not None:
+        written.append(fuel_explorer)
+    fuel_overview = generate_fuel_overview_chart(repo_root=root)
+    if fuel_overview is not None:
+        written.append(fuel_overview)
 
     return written

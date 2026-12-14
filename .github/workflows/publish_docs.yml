@@ -3,6 +3,13 @@ name: Publish Peer-Review Portal (GitHub Pages)
 on:
   push:
     branches: ["main"]
+  workflow_run:
+    workflows:
+      - "Monthly CREG Fuel Prices Update (Gasolina & ACPM)"
+      - "Weekly MercadoLibre Snapshot & Index Update"
+    types:
+      - completed
+    branches: ["main"]
   workflow_dispatch:
 
 permissions:
@@ -16,6 +23,7 @@ concurrency:
 
 jobs:
   build-site:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository

@@ -16,6 +16,7 @@ from ev_index.index.elementary import (
 )
 from ev_index.index.quality_adjust import apply_mileage_quality_adjustment
 from ev_index.ingest.andemos_loader import load_andemos_registrations
+from ev_index.ingest.creg_fuel import build_creg_fuel_outputs
 from ev_index.ingest.storage import read_all_snapshots
 from ev_index.models import VehicleCatalog, load_yaml_config
 
@@ -158,7 +159,8 @@ def run_full_build(
     diag.round(6).to_csv(public_dir / "diagnostics_summary.csv", index=False)
     audit_df.to_csv(public_dir / "cleaning_audit.csv", index=False)
 
-    return {
+    # 7. Rebuild CREG liquid fuel Gold CSVs if raw CREG dataset is present
+    outputs: dict[str, pd.DataFrame] = {
         "silver_panel": adjusted_df,
         "index_levels": index_levels,
         "contributions": contributions,
@@ -168,3 +170,8 @@ def run_full_build(
         "diagnostics": diag,
         "cleaning_audit": audit_df,
     }
+    fuel_outputs = build_creg_fuel_outputs(repo_root=root)
+    if fuel_outputs is not None:
+        outputs["fuel_prices_city"], outputs["fuel_price_indices"] = fuel_outputs
+
+    return outputs

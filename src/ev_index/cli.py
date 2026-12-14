@@ -9,12 +9,17 @@ from pathlib import Path
 import typer
 
 from ev_index.ingest.andemos_loader import extract_bulletin_pdf_tables, upsert_andemos_csv
+from ev_index.ingest.creg_fuel import DEFAULT_CREG_FUEL_URL, collect_and_build_creg_fuel
 from ev_index.ingest.mercadolibre_api import MeliApiClient, MeliAuthError, current_iso_week
 from ev_index.ingest.storage import generate_seed_snapshots, write_weekly_snapshot
 from ev_index.ingest.tucarro_web import BlockedByChallengeError, TuCarroWebClient
 from ev_index.models import VehicleCatalog, load_yaml_config
 from ev_index.pipeline import run_full_build
 from ev_index.reporting.charts import generate_site_charts
+from ev_index.reporting.fuel_charts import (
+    generate_fuel_explorer_html,
+    generate_fuel_overview_chart,
+)
 
 app = typer.Typer(
     name="ev-index",
@@ -134,6 +139,70 @@ def ingest_andemos_command(
         )
     else:
         raise typer.BadParameter("Provide either --from-csv or --from-pdf.")
+
+
+@app.command("collect-fuel")
+def collect_fuel_command(
+    repo_root: Path = typer.Option(Path("."), "--root", help="Repository root directory."),
+    url: str | None = typer.Option(
+        None, "--url", help="Override CREG liquid fuel prices publication URL."
+    ),
+    from_html: Path | None = typer.Option(
+        None, "--from-html", help="Parse from a local HTML snapshot instead of fetching live."
+    ),
+    render_site: bool = typer.Option(
+        True,
+        "--site/--no-site",
+        help="Also regenerate `docs/assets/charts/fuel_prices_explorer.html`.",
+    ),
+) -> None:
+    """Scrape historic & latest CREG Gasolina MC and ACPM prices by Colombian city."""
+    scraper_cfg = load_yaml_config(repo_root / "config" / "scraper_config.yml")
+    creg_cfg = scraper_cfg.get("creg_fuel", {})
+    source_url = url or str(creg_cfg.get("source_url", DEFAULT_CREG_FUEL_URL))
+    timeout = float(creg_cfg.get("timeout_seconds", 30.0))
+    user_agent = str(
+        creg_cfg.get(
+            "user_agent",
+            "ColombiaEVIndexResearchBot/0.1 (+https://github.com/danielgvb/depreciacion_evs)",
+        )
+    )
+    base_value = float(creg_cfg.get("index_base_value", 100.0))
+
+    city_df, indices_df = collect_and_build_creg_fuel(
+        repo_root=repo_root,
+        source_url=source_url,
+        from_html=from_html,
+        timeout_seconds=timeout,
+        user_agent=user_agent,
+        base_value=base_value,
+    )
+
+    n_dates = city_df["effective_date"].nunique()
+    n_cities = city_df["city"].nunique()
+    idx_13 = indices_df[indices_df["group_id"] == "13_cities_avg"].sort_values("effective_date")
+    latest = idx_13.iloc[-1]
+
+    typer.secho(
+        f"Collected CREG fuel prices: {len(city_df)} city-date rows across {n_dates} vigencias "
+        f"({city_df['effective_date'].min()} -> {latest['effective_date']}) and {n_cities} cities.",
+        fg=typer.colors.GREEN,
+    )
+    typer.echo(
+        f"Latest 13-city average ({latest['effective_date']}): "
+        f"Gasolina MC = ${latest['gasolina_avg_cop_gal']:,.0f}/gal "
+        f"(Index {latest['gasolina_index_base100']:.1f}), "
+        f"ACPM = ${latest['acpm_avg_cop_gal']:,.0f}/gal "
+        f"(Index {latest['acpm_index_base100']:.1f})."
+    )
+
+    if render_site:
+        out_html = generate_fuel_explorer_html(repo_root=repo_root)
+        if out_html is not None:
+            typer.secho(f"Updated interactive fuel explorer: {out_html}", fg=typer.colors.GREEN)
+        overview_html = generate_fuel_overview_chart(repo_root=repo_root)
+        if overview_html is not None:
+            typer.secho(f"Updated homepage fuel overview chart: {overview_html}", fg=typer.colors.GREEN)
 
 
 @app.command("build")

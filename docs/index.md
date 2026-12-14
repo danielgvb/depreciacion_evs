@@ -15,6 +15,12 @@ An open-source, peer-reviewable price index measuring **constant-quality market 
 
 <iframe src="assets/charts/condition_new_vs_used.html" width="100%" height="440" style="border:1px solid #e2e8f0; border-radius:8px;"></iframe>
 
+## Overall Liquid Fuel Prices — Gasolina MC vs. ACPM (CREG 13 Main Cities)
+
+Tracks Colombia's official **Gasolina Motor Corriente** and **ACPM (Diesel)** 13-city average prices and Base=100 indices from [CREG](https://creg.gov.co/publicaciones/15565/precios-de-combustibles-liquidos/) (auto-updated on the 15th of each month). For custom city filtering, individual city series, and the interactive Colombia map, open the **[Fuel Prices Map (Gasolina & ACPM)](fuel_prices_map.md)** page:
+
+<iframe src="assets/charts/fuel_overview_13cities.html" width="100%" height="460" style="border:1px solid #e2e8f0; border-radius:8px;"></iframe>
+
 ## Methodological Robustness Check
 
 Compares the headline stratified quality-adjusted index against a **Matched-Listing (Repeat `item_id`) Jevons Index** (pure asking-price revisions on identical surviving listings) and an **Ex-MHEV Headline Series** (excluding 12V/48V mild hybrids):
@@ -45,3 +51,4 @@ Mimicking **DANE's Consumer Price Index (IPC)** and the **IMF/ILO CPI Manual (20
 - **RUNT (*Registro Único Nacional de Tránsito*):** Colombia's national transit registry recording initial vehicle registrations (*matrículas nuevas*) and secondary-market ownership transfers (*traspasos*).
 - **TuCarro & MercadoLibre Motors (`MCO1744`):** Unified online automotive classifieds backend in Colombia. Deduplicating on `MCO<id>` captures listings across both portals without double counting.
 - **Incidencia (Percentage-Point Contribution):** Exact additive share (in percentage points, `pp`) that a specific Brand, Model, or Powertrain contributes to period-over-period headline EV/HEV inflation.
+- **CREG Fuel Benchmarks (Gasolina MC & ACPM):** Official monthly reference prices across Colombian cities tracked in the [Fuel Prices Map (Gasolina & ACPM)](fuel_prices_map.md) explorer, updated automatically around the 15th of each month.

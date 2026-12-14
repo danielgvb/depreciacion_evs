@@ -36,6 +36,7 @@ depreciacion_evs/
 │   ├── reference/vehicle_catalog.yml   # Canonical Colombian EV/PHEV/HEV/MHEV taxonomy (39 lines)
 │   ├── raw/
 │   │   ├── andemos/registrations_monthly.csv
+│   │   ├── creg/fuel_prices_city.csv   # Official CREG historical Gasolina MC & ACPM prices
 │   │   └── mercadolibre/snapshot_week=YYYY-Www/listings.parquet
 │   ├── processed/listings_panel.parquet
 │   └── public/                         # Peer-reviewable Gold CSV outputs
@@ -44,12 +45,15 @@ depreciacion_evs/
 │       ├── basket_weights.csv
 │       ├── depreciation_curves.csv
 │       ├── diagnostics_summary.csv
-│       └── cleaning_audit.csv
+│       ├── cleaning_audit.csv
+│       ├── fuel_prices_city.csv        # CREG Gasolina MC & ACPM city time series (2022+)
+│       └── fuel_price_indices.csv      # 13-city & all-city fuel averages and Base=100 indices
 ├── docs/                               # GitHub Pages site (MkDocs Material + MathJax + Plotly)
 │   ├── index.md                        # Overview & live interactive charts
 │   ├── methodology.md                  # Full mathematical whitepaper
 │   ├── explorer_brands_models.md       # Layer 1 (Brand) & Layer 2 (Model) interactive explorer
 │   ├── depreciation.md                 # Age-retention & cohort depreciation curves
+│   ├── fuel_prices_map.md              # Interactive CREG Gasolina & ACPM city map & time series
 │   ├── data_dictionary.md              # CSV column definitions & replication steps
 │   └── operations_guide.md             # Full step-by-step Personal PC setup & weekly runbook
 ├── scripts/

@@ -45,6 +45,12 @@ Cross-sectional age-retention ratios (`age_retention`, `age_retention_powertrain
 ### `diagnostics_summary.csv`
 Side-by-side weekly comparison of Headline `IPC-VEH`, Matched-Listing Repeat-`item_id` Jevons Index, Ex-MHEV Headline Index, and the $\alpha_{\text{NEW}} \in \{0.0, 0.40, 0.55, 0.70, 1.0\}$ expenditure-split sensitivity grid.
 
+### `fuel_prices_city.csv`
+Historical and current CREG reference prices (`COP/gal`) for **Gasolina Motor Corriente** and **ACPM (Diesel)** across Colombian cities (`2022-01-01` onward), including `is_top13_city` (CREG 13 main cities flag), coordinates (`lat`, `lon`), Gasolina−ACPM spread, and per-city Base=100 indices.
+
+### `fuel_price_indices.csv`
+Equal-weighted aggregate fuel price time series and Base=100 indices for `13_cities_avg` (CREG 13 main cities) and `all_cities_avg`, including period-over-period and year-over-year percentage changes.
+
 ---
 
 ## 2. Full Local Replication
