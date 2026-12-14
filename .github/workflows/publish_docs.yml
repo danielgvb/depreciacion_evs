@@ -26,11 +26,11 @@ jobs:
 
       - name: Build charts and MkDocs static portal
         run: |
-          uv python install 3.12
-          uv pip install --system -e ".[docs]"
-          ev-index build
-          ev-index site
-          mkdocs build --strict
+          uv venv --python 3.12 .venv
+          uv pip install --python .venv/bin/python -e ".[docs]"
+          .venv/bin/ev-index build
+          .venv/bin/ev-index site
+          .venv/bin/mkdocs build --strict
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

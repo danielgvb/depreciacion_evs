@@ -19,6 +19,7 @@ import httpx
 from bs4 import BeautifulSoup
 
 from ev_index.ingest.mercadolibre_api import (
+    build_ssl_context,
     canonicalize_item_id,
     current_iso_week,
     parse_numeric,
@@ -176,6 +177,7 @@ class TuCarroWebClient:
             timeout=float(self.web_cfg.get("timeout_seconds", 25.0)),
             follow_redirects=True,
             headers=headers,
+            verify=build_ssl_context(),
         ) as client:
             for fuel_key, base_url in (self.web_cfg.get("base_urls") or {}).items():
                 for page_idx in range(max_pages):

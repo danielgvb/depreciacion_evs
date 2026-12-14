@@ -15,18 +15,17 @@ jobs:
       - name: Install uv
         uses: astral-sh/setup-uv@v4
 
-      - name: Set up Python 3.12
-        run: uv python install 3.12
-
-      - name: Install package and test dependencies
-        run: uv sync --extra dev --extra docs || uv pip install --system -e ".[dev,docs]"
+      - name: Set up Python 3.12 virtualenv and dependencies
+        run: |
+          uv venv --python 3.12 .venv
+          uv pip install --python .venv/bin/python -e ".[dev,docs]"
 
       - name: Run unit, axiom, and end-to-end test suite
-        run: uv run pytest -v
+        run: .venv/bin/pytest -v
 
       - name: Verify deterministic index & chart rebuild
         run: |
-          uv run ev-index seed
-          uv run ev-index build
-          uv run ev-index site
-          uv run mkdocs build --strict
+          .venv/bin/ev-index seed
+          .venv/bin/ev-index build
+          .venv/bin/ev-index site
+          .venv/bin/mkdocs build --strict

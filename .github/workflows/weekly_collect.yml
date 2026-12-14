@@ -31,16 +31,16 @@ jobs:
 
       - name: Install package
         run: |
-          uv python install 3.12
-          uv pip install --system -e "."
+          uv venv --python 3.12 .venv
+          uv pip install --python .venv/bin/python -e "."
 
       - name: Collect weekly MCO1744 snapshot
-        run: ev-index collect --mode "${{ github.event.inputs.mode || 'api' }}"
+        run: .venv/bin/ev-index collect --mode "${{ github.event.inputs.mode || 'api' }}"
 
       - name: Rebuild multi-layer CPI index, depreciation curves, and charts
         run: |
-          ev-index build
-          ev-index site
+          .venv/bin/ev-index build
+          .venv/bin/ev-index site
 
       - name: Commit updated weekly snapshot and public CSVs
         run: |
