@@ -5,7 +5,7 @@ index_metadata:
   currency: "COP"
   base_index_value: 100.0
   # Initial chain-link base period (YYYY-Www for weekly series, YYYY-MM for monthly rollup)
-  base_period: "2026-W40"
+  base_period: "2026-W52"
 
 scope:
   # Official ANDEMOS / RUNT classification groups 12V/48V Mild Hybrids (MHEV) inside HEV.
@@ -46,6 +46,8 @@ outlier_filtering:
   # Minimum & maximum plausible full vehicle price in COP
   global_min_price_cop: 32000000
   global_max_price_cop: 950000000
+  # Reject implausible odometer readings (e.g. price accidentally entered as km)
+  global_max_used_km: 350000
   # Auto-scale prices entered in thousands (e.g., 145000 -> 145000000 COP) if between [35000, 950000]
   rescale_truncated_thousands: true
   # Modified Z-score (MAD) threshold on log(price_cop) within (model, condition, age_bracket)

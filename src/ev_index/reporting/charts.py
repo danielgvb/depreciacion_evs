@@ -153,7 +153,8 @@ def generate_site_charts(repo_root: Path) -> list[Path]:
 
     # 4. Brand Percentage-Point Contributions ("Incidencia")
     fig_inc = go.Figure()
-    periods_after_base = sorted(brands["period"].unique().tolist())[1:]
+    all_brand_periods = sorted(brands["period"].unique().tolist())
+    periods_after_base = all_brand_periods[1:]
     for i, b_name in enumerate(top_brands):
         g = brands[(brands["group_id"] == b_name) & (brands["period"].isin(periods_after_base))].sort_values("period")
         fig_inc.add_trace(
@@ -163,6 +164,16 @@ def generate_site_charts(repo_root: Path) -> list[Path]:
                 name=str(b_name),
                 marker_color=_PALETTE[i % len(_PALETTE)],
             )
+        )
+    if not periods_after_base and all_brand_periods:
+        fig_inc.add_annotation(
+            text=f"Base period ({all_brand_periods[0]} = 100.0) established — weekly contributions begin on Week 2.",
+            xref="paper",
+            yref="paper",
+            x=0.5,
+            y=0.5,
+            showarrow=False,
+            font={"size": 14, "color": "#475569"},
         )
     fig_inc.update_layout(
         barmode="relative",

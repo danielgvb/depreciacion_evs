@@ -82,6 +82,7 @@ def apply_mileage_quality_adjustment(
 
     is_used = df["condition"] == "USED"
     km_diff_1000 = np.where(is_used, (df["kilometers"] - df["reference_km"]) / 1000.0, 0.0)
+    km_diff_1000 = np.clip(km_diff_1000, -80.0, 150.0)
     df["adj_log_price_cop"] = df["log_price_cop"] - (df["beta_per_1000km"] * km_diff_1000)
     df["adj_price_cop"] = np.exp(df["adj_log_price_cop"])
     return df

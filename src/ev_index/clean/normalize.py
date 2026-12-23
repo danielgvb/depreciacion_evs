@@ -66,8 +66,11 @@ def classify_condition_and_age_stratum(
     if is_new_by_km or is_new_by_flag:
         return "NEW", 0, "new_0km", 0.0
 
-    # Used vehicles require valid kilometer readings for constant-quality mileage normalization
-    if km_val is None or km_val < 0:
+    # Used vehicles require valid, plausible kilometer readings for constant-quality normalization
+    max_used_km = float(
+        index_params.get("outlier_filtering", {}).get("global_max_used_km", 350_000.0)
+    )
+    if km_val is None or km_val < 0 or km_val > max_used_km:
         return None, None, None, None
 
     effective_age = max(1, raw_age)

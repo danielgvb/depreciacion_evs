@@ -49,6 +49,7 @@ Mimicking **DANE's Consumer Price Index (IPC)** and the **IMF/ILO CPI Manual (20
 
 - **ANDEMOS (*Asociación Nacional de Movilidad Sostenible*):** Colombian industry association publishing monthly new-vehicle registrations sourced from RUNT. Used to anchor brand and model expenditure weights.
 - **RUNT (*Registro Único Nacional de Tránsito*):** Colombia's national transit registry recording initial vehicle registrations (*matrículas nuevas*) and secondary-market ownership transfers (*traspasos*).
-- **TuCarro & MercadoLibre Motors (`MCO1744`):** Unified online automotive classifieds backend in Colombia. Deduplicating on `MCO<id>` captures listings across both portals without double counting.
+- **VendeTuNave (`vendetunave.co`):** Primary weekly live Colombian automotive listing feed (`source_adapter="vendetunave_web"`), providing structured electric (`BEV`) and hybrid (`HEV`/`PHEV`) vehicle listings with persistent IDs, model years, odometer readings, and asking prices in COP.
+- **TuCarro & MercadoLibre Motors (`MCO1744`):** Secondary/fallback Colombian automotive classifieds adapter schema supported by the ingestion package.
 - **Incidencia (Percentage-Point Contribution):** Exact additive share (in percentage points, `pp`) that a specific Brand, Model, or Powertrain contributes to period-over-period headline EV/HEV inflation.
 - **CREG Fuel Benchmarks (Gasolina MC & ACPM):** Official monthly reference prices across Colombian cities tracked in the [Fuel Prices Map (Gasolina & ACPM)](fuel_prices_map.md) explorer, updated automatically around the 15th of each month.

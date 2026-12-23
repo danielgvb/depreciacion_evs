@@ -6,7 +6,7 @@ on:
   workflow_run:
     workflows:
       - "Monthly CREG Fuel Prices Update (Gasolina & ACPM)"
-      - "Weekly MercadoLibre Snapshot & Index Update"
+      - "Weekly EV & HEV Snapshot & Index Update"
     types:
       - completed
     branches: ["main"]

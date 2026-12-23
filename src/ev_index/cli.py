@@ -13,6 +13,7 @@ from ev_index.ingest.creg_fuel import DEFAULT_CREG_FUEL_URL, collect_and_build_c
 from ev_index.ingest.mercadolibre_api import MeliApiClient, MeliAuthError, current_iso_week
 from ev_index.ingest.storage import generate_seed_snapshots, write_weekly_snapshot
 from ev_index.ingest.tucarro_web import BlockedByChallengeError, TuCarroWebClient
+from ev_index.ingest.vendetunave import VendeTuNaveClient
 from ev_index.models import VehicleCatalog, load_yaml_config
 from ev_index.pipeline import run_full_build
 from ev_index.reporting.charts import generate_site_charts
@@ -60,18 +61,33 @@ def seed_command(
 def collect_command(
     repo_root: Path = typer.Option(Path("."), "--root", help="Repository root directory."),
     mode: str = typer.Option(
-        "auto", "--mode", help="Collection adapter: 'auto' (API then web), 'api', or 'web'."
+        "auto",
+        "--mode",
+        help="Collection adapter: 'auto' (VendeTuNave, then API/web fallback), 'vendetunave', 'api', or 'web'.",
     ),
     iso_week: str | None = typer.Option(None, "--week", help="Target ISO week (YYYY-Www)."),
 ) -> None:
-    """Collect a weekly anonymized price snapshot from MercadoLibre / TuCarro (MCO1744)."""
+    """Collect a weekly anonymized EV/HEV price snapshot from Colombian classifieds."""
     _load_dotenv_if_present(repo_root / ".env")
     scraper_cfg = load_yaml_config(repo_root / "config" / "scraper_config.yml")
     catalog = VehicleCatalog.from_yaml(repo_root / "data" / "reference" / "vehicle_catalog.yml")
     target_week = iso_week or current_iso_week()
 
     records = []
-    if mode in ("auto", "api"):
+    if mode in ("auto", "vendetunave"):
+        try:
+            vtn_client = VendeTuNaveClient(scraper_cfg)
+            records = vtn_client.collect_weekly_snapshot(iso_week=target_week)
+        except BlockedByChallengeError as exc:
+            if mode == "vendetunave":
+                typer.secho(str(exc), fg=typer.colors.RED, err=True)
+                raise typer.Exit(code=2) from exc
+            typer.secho(
+                f"VendeTuNave collection blocked ({exc}); trying MercadoLibre fallbacks...",
+                fg=typer.colors.YELLOW,
+            )
+
+    if not records and mode in ("auto", "api"):
         try:
             api_client = MeliApiClient(scraper_cfg)
             records = api_client.collect_weekly_snapshot(catalog=catalog, iso_week=target_week)

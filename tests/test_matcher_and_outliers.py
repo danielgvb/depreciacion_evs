@@ -12,6 +12,7 @@ from ev_index.clean.normalize import normalize_cop_price
 from ev_index.clean.outliers import clean_and_filter_panel
 from ev_index.ingest.mercadolibre_api import sanitize_title
 from ev_index.ingest.tucarro_web import BlockedByChallengeError, TuCarroWebClient
+from ev_index.ingest.vendetunave import VendeTuNaveClient
 from ev_index.models import VehicleCatalog, load_yaml_config
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -123,6 +124,25 @@ def test_truncated_cop_rescaling_and_salvage_filtering(
                 "department": "Antioquia",
                 "city": "Medellín",
             },
+            {
+                "iso_week": "2026-W45",
+                "item_id": "MCO3",
+                "scrape_ts": "2026-11-02T12:00:00Z",
+                "source_adapter": "vendetunave_web",
+                "title": "Toyota Corolla Cross XEI HEV Híbrida 2024",
+                "price_cop": 128_000_000.0,
+                "currency_id": "COP",
+                "brand_raw": "Toyota",
+                "model_raw": "Corolla Cross",
+                "trim_raw": "XEI HEV",
+                "fuel_raw": "Híbrido",
+                "model_year": 2024,
+                "kilometers": 53_000_000.0,  # Corrupted odometer typo (should be dropped)
+                "condition_raw": "Usado",
+                "seller_type": "private",
+                "department": "Antioquia",
+                "city": "Medellín",
+            },
         ]
     )
     silver, audit = clean_and_filter_panel(raw, catalog=catalog, index_params=index_params)
@@ -131,6 +151,7 @@ def test_truncated_cop_rescaling_and_salvage_filtering(
     assert silver.iloc[0]["price_cop"] == 136_500_000.0
     assert bool(silver.iloc[0]["price_was_rescaled"]) is True
     assert "dropped_excluded_keyword" in set(audit["status"])
+    assert "dropped_invalid_age_or_km" in set(audit["status"])
 
 
 def test_pii_redaction_and_tucarro_html_card_parser() -> None:
@@ -169,3 +190,83 @@ def test_pii_redaction_and_tucarro_html_card_parser() -> None:
         TuCarroWebClient._detect_challenge(403, "<html>Forbidden</html>")
     with pytest.raises(BlockedByChallengeError):
         TuCarroWebClient._detect_challenge(200, '<div class="g-recaptcha"></div>')
+
+
+def test_vendetunave_next_data_parser_and_challenge_halt() -> None:
+    sample_vtn_html = """
+    <html><body>
+      <script id="__NEXT_DATA__" type="application/json">
+      {
+        "props": {
+          "pageProps": {
+            "data": {
+              "total_records": 386,
+              "vehicles": [
+                {
+                  "id": 196444,
+                  "title": "BYD YUAN UP GS 2025 placa KLM-987 cel 315 222 3344",
+                  "precio": 112500000,
+                  "condicion": "usado",
+                  "ano": 2025,
+                  "kilometraje": 8500,
+                  "labelDep": "ANTIOQUIA",
+                  "labelCiudad": "ENVIGADO",
+                  "marca": "BYD",
+                  "modelo": "Yuan Up",
+                  "combustible": "Eléctrico",
+                  "blindado": 0,
+                  "confiable": 1,
+                  "vehicle_plan": "PRO"
+                },
+                {
+                  "id": 196445,
+                  "title": "Toyota Corolla Cross XEI Híbrida 2024",
+                  "precio": 165000000,
+                  "condicion": "usado",
+                  "ano": 2024,
+                  "kilometraje": 18000,
+                  "labelDep": "CUNDINAMARCA",
+                  "labelCiudad": "BOGOTÁ",
+                  "marca": "Toyota",
+                  "modelo": "Corolla Cross",
+                  "combustible": "Híbrido",
+                  "blindado": 1,
+                  "confiable": 0,
+                  "vehicle_plan": "GRATIS"
+                }
+              ]
+            }
+          }
+        }
+      }
+      </script>
+    </body></html>
+    """
+    recs, total = VendeTuNaveClient.parse_next_data_page(
+        sample_vtn_html,
+        fuel_hint="BEV",
+        scrape_ts="2026-12-23T19:00:00Z",
+        iso_week="2026-W52",
+    )
+    assert total == 386
+    assert len(recs) == 2
+    by_id = {r.item_id: r for r in recs}
+
+    r1 = by_id["VTN196444"]
+    assert r1.source_adapter == "vendetunave_web"
+    assert r1.price_cop == 112_500_000.0
+    assert r1.brand_raw == "BYD"
+    assert r1.model_raw == "Yuan Up"
+    assert r1.model_year == 2025
+    assert r1.kilometers == 8_500.0
+    assert r1.seller_type == "dealer"
+    assert "315" not in r1.title and "KLM-987" not in r1.title
+
+    r2 = by_id["VTN196445"]
+    assert "blindado nivel" in r2.title.lower()
+    assert r2.seller_type == "private"
+
+    with pytest.raises(BlockedByChallengeError):
+        VendeTuNaveClient._detect_challenge(403, "<html>Forbidden</html>")
+    with pytest.raises(BlockedByChallengeError):
+        VendeTuNaveClient._detect_challenge(200, "<html>Just a moment... cf-turnstile</html>")

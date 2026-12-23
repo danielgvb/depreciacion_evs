@@ -30,6 +30,20 @@ web_fallback:
   # Strictly halt on HTTP 403 / 429 or anti-bot challenges; never attempt to bypass CAPTCHAs
   halt_on_challenge: true
 
+vendetunave:
+  base_url: "https://www.vendetunave.co/vehiculos/carrosycamionetas"
+  fuel_queries:
+    - label: "BEV"
+      combustible: "Eléctrico"
+    - label: "HEV_PHEV"
+      combustible: "Híbrido"
+  items_per_page: 20
+  max_pages_per_shard: 160
+  request_delay_seconds: 0.35
+  timeout_seconds: 25.0
+  user_agent: "ColombiaEVIndexResearchBot/0.1 (+https://github.com/danielgvb/depreciacion_evs)"
+  halt_on_challenge: true
+
 creg_fuel:
   source_url: "https://creg.gov.co/publicaciones/15565/precios-de-combustibles-liquidos/"
   timeout_seconds: 30.0

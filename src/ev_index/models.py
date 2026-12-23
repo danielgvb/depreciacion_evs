@@ -51,7 +51,7 @@ class RawListingRecord(BaseModel):
     item_id: str
     scrape_ts: str
     iso_week: str
-    source_adapter: Literal["meli_api", "tucarro_web", "synthetic_seed"]
+    source_adapter: Literal["meli_api", "tucarro_web", "vendetunave_web", "synthetic_seed"]
     title: str
     price_cop: float
     currency_id: str = "COP"

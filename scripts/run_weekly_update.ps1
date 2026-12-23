@@ -1,5 +1,5 @@
 param(
-    [ValidateSet("auto", "api", "web")]
+    [ValidateSet("auto", "vendetunave", "api", "web")]
     [string]$Mode = "auto",
     [switch]$Push
 )
