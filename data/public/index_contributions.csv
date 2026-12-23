@@ -1,171 +1,171 @@
 frequency,period,layer,group_id,parent_group_id,basket_weight,pct_change_period,headline_contribution_pp
 weekly,2026-W52,0_headline,ALL,,1.0,0.0,0.0
-weekly,2026-W52,1_brand,Audi,ALL,0.002708,0.0,0.0
-weekly,2026-W52,1_brand,BMW,ALL,0.012289,0.0,0.0
-weekly,2026-W52,1_brand,BYD,ALL,0.101145,0.0,0.0
-weekly,2026-W52,1_brand,Chery,ALL,0.001526,0.0,0.0
-weekly,2026-W52,1_brand,Cupra,ALL,0.001656,0.0,0.0
-weekly,2026-W52,1_brand,Deepal,ALL,0.008092,0.0,0.0
-weekly,2026-W52,1_brand,Ford,ALL,0.00819,0.0,0.0
-weekly,2026-W52,1_brand,Hyundai,ALL,0.032761,0.0,0.0
-weekly,2026-W52,1_brand,Kia,ALL,0.038547,0.0,0.0
-weekly,2026-W52,1_brand,MG,ALL,0.001984,0.0,0.0
-weekly,2026-W52,1_brand,Mazda,ALL,0.070018,0.0,0.0
-weekly,2026-W52,1_brand,Mercedes-Benz,ALL,0.030304,0.0,0.0
-weekly,2026-W52,1_brand,Mini,ALL,0.001431,0.0,0.0
-weekly,2026-W52,1_brand,Nissan,ALL,0.01693,0.0,0.0
-weekly,2026-W52,1_brand,Renault,ALL,0.021566,0.0,0.0
-weekly,2026-W52,1_brand,Suzuki,ALL,0.141741,0.0,0.0
-weekly,2026-W52,1_brand,Tesla,ALL,0.008417,0.0,0.0
-weekly,2026-W52,1_brand,Toyota,ALL,0.47002,0.0,0.0
-weekly,2026-W52,1_brand,Volvo,ALL,0.028444,0.0,0.0
-weekly,2026-W52,1_brand,Zeekr,ALL,0.002231,0.0,0.0
-weekly,2026-W52,2_model,Audi | e-tron,Audi,0.002708,0.0,0.0
-weekly,2026-W52,2_model,BMW | iX1,BMW,0.009951,0.0,0.0
-weekly,2026-W52,2_model,BMW | iX3,BMW,0.002338,0.0,0.0
-weekly,2026-W52,2_model,BYD | Dolphin,BYD,0.000923,0.0,0.0
-weekly,2026-W52,2_model,BYD | Qin Plus DM-i,BYD,0.001133,0.0,0.0
-weekly,2026-W52,2_model,BYD | Seagull,BYD,0.01978,0.0,0.0
-weekly,2026-W52,2_model,BYD | Seal,BYD,0.001729,0.0,0.0
-weekly,2026-W52,2_model,BYD | Sealion 7,BYD,0.007514,0.0,0.0
-weekly,2026-W52,2_model,BYD | Song Plus DM-i,BYD,0.024547,0.0,0.0
-weekly,2026-W52,2_model,BYD | Song Pro DM-i,BYD,0.001616,0.0,0.0
-weekly,2026-W52,2_model,BYD | Yuan Plus,BYD,0.013229,0.0,0.0
-weekly,2026-W52,2_model,BYD | Yuan Up,BYD,0.030674,0.0,0.0
-weekly,2026-W52,2_model,Chery | E5,Chery,0.001526,0.0,0.0
-weekly,2026-W52,2_model,Cupra | Formentor Hybrid,Cupra,0.001656,0.0,0.0
-weekly,2026-W52,2_model,Deepal | S07 EREV,Deepal,0.008092,0.0,0.0
-weekly,2026-W52,2_model,Ford | Escape Hybrid,Ford,0.00819,0.0,0.0
-weekly,2026-W52,2_model,Hyundai | Kona Electric,Hyundai,0.001365,0.0,0.0
-weekly,2026-W52,2_model,Hyundai | Kona Hybrid,Hyundai,0.023881,0.0,0.0
-weekly,2026-W52,2_model,Hyundai | Tucson Hybrid,Hyundai,0.007515,0.0,0.0
-weekly,2026-W52,2_model,Kia | EV3,Kia,0.001448,0.0,0.0
-weekly,2026-W52,2_model,Kia | EV5,Kia,0.021375,0.0,0.0
-weekly,2026-W52,2_model,Kia | Niro,Kia,0.010102,0.0,0.0
-weekly,2026-W52,2_model,Kia | Sportage Hybrid,Kia,0.001475,0.0,0.0
-weekly,2026-W52,2_model,Kia | Stonic,Kia,0.004147,0.0,0.0
-weekly,2026-W52,2_model,MG | MG4,MG,0.000972,0.0,0.0
-weekly,2026-W52,2_model,MG | ZS EV,MG,0.001013,0.0,0.0
-weekly,2026-W52,2_model,Mazda | CX-30,Mazda,0.052773,0.0,0.0
-weekly,2026-W52,2_model,Mazda | CX-60 MHEV,Mazda,0.002425,0.0,0.0
-weekly,2026-W52,2_model,Mazda | CX-90,Mazda,0.00266,0.0,0.0
-weekly,2026-W52,2_model,Mazda | Mazda 3,Mazda,0.01216,0.0,0.0
-weekly,2026-W52,2_model,Mercedes-Benz | Clase GLC Hybrid,Mercedes-Benz,0.013001,0.0,0.0
-weekly,2026-W52,2_model,Mercedes-Benz | Clase GLE Hybrid,Mercedes-Benz,0.017304,0.0,0.0
-weekly,2026-W52,2_model,Mini | Cooper SE,Mini,0.001431,0.0,0.0
-weekly,2026-W52,2_model,Nissan | X-Trail e-POWER,Nissan,0.01693,0.0,0.0
-weekly,2026-W52,2_model,Renault | Arkana E-Tech,Renault,0.01037,0.0,0.0
-weekly,2026-W52,2_model,Renault | Duster Hybrid,Renault,0.00581,0.0,0.0
-weekly,2026-W52,2_model,Renault | Kwid E-Tech,Renault,0.003262,0.0,0.0
-weekly,2026-W52,2_model,Renault | Megane E-Tech,Renault,0.001332,0.0,0.0
-weekly,2026-W52,2_model,Renault | Zoe,Renault,0.000791,0.0,0.0
-weekly,2026-W52,2_model,Suzuki | Fronx,Suzuki,0.073341,0.0,0.0
-weekly,2026-W52,2_model,Suzuki | Grand Vitara,Suzuki,0.001398,0.0,0.0
-weekly,2026-W52,2_model,Suzuki | S-Cross,Suzuki,0.005111,0.0,0.0
-weekly,2026-W52,2_model,Suzuki | Swift,Suzuki,0.061891,0.0,0.0
-weekly,2026-W52,2_model,Tesla | Model 3,Tesla,0.001602,0.0,0.0
-weekly,2026-W52,2_model,Tesla | Model Y,Tesla,0.006815,0.0,0.0
-weekly,2026-W52,2_model,Toyota | Corolla,Toyota,0.036384,0.0,0.0
-weekly,2026-W52,2_model,Toyota | Corolla Cross,Toyota,0.305047,0.0,0.0
-weekly,2026-W52,2_model,Toyota | RAV4,Toyota,0.012022,0.0,0.0
-weekly,2026-W52,2_model,Toyota | Yaris Cross,Toyota,0.105626,0.0,0.0
-weekly,2026-W52,2_model,Toyota | bZ4X,Toyota,0.010941,0.0,0.0
-weekly,2026-W52,2_model,Volvo | EX30,Volvo,0.013323,0.0,0.0
-weekly,2026-W52,2_model,Volvo | EX40,Volvo,0.00176,0.0,0.0
-weekly,2026-W52,2_model,Volvo | XC60 Recharge,Volvo,0.010328,0.0,0.0
-weekly,2026-W52,2_model,Volvo | XC90 Recharge,Volvo,0.003034,0.0,0.0
-weekly,2026-W52,2_model,Zeekr | Zeekr X,Zeekr,0.002231,0.0,0.0
+weekly,2026-W52,1_brand,Audi,ALL,0.002674,0.0,0.0
+weekly,2026-W52,1_brand,BMW,ALL,0.049948,0.0,0.0
+weekly,2026-W52,1_brand,BYD,ALL,0.128256,0.0,0.0
+weekly,2026-W52,1_brand,Chery,ALL,0.001507,0.0,0.0
+weekly,2026-W52,1_brand,Cupra,ALL,0.001665,0.0,0.0
+weekly,2026-W52,1_brand,Deepal,ALL,0.006512,0.0,0.0
+weekly,2026-W52,1_brand,Ford,ALL,0.008234,0.0,0.0
+weekly,2026-W52,1_brand,Hyundai,ALL,0.02673,0.0,0.0
+weekly,2026-W52,1_brand,Kia,ALL,0.037512,0.0,0.0
+weekly,2026-W52,1_brand,MG,ALL,0.001959,0.0,0.0
+weekly,2026-W52,1_brand,Mazda,ALL,0.070394,0.0,0.0
+weekly,2026-W52,1_brand,Mercedes-Benz,ALL,0.024229,0.0,0.0
+weekly,2026-W52,1_brand,Mini,ALL,0.001413,0.0,0.0
+weekly,2026-W52,1_brand,Nissan,ALL,0.017021,0.0,0.0
+weekly,2026-W52,1_brand,Renault,ALL,0.020445,0.0,0.0
+weekly,2026-W52,1_brand,Suzuki,ALL,0.114741,0.0,0.0
+weekly,2026-W52,1_brand,Tesla,ALL,0.033911,0.0,0.0
+weekly,2026-W52,1_brand,Toyota,ALL,0.422323,0.0,0.0
+weekly,2026-W52,1_brand,Volvo,ALL,0.028325,0.0,0.0
+weekly,2026-W52,1_brand,Zeekr,ALL,0.002202,0.0,0.0
+weekly,2026-W52,2_model,Audi | e-tron,Audi,0.002674,0.0,0.0
+weekly,2026-W52,2_model,BMW | iX1,BMW,0.04764,0.0,0.0
+weekly,2026-W52,2_model,BMW | iX3,BMW,0.002308,0.0,0.0
+weekly,2026-W52,2_model,BYD | Dolphin,BYD,0.000911,0.0,0.0
+weekly,2026-W52,2_model,BYD | Qin Plus DM-i,BYD,0.001139,0.0,0.0
+weekly,2026-W52,2_model,BYD | Seagull,BYD,0.019528,0.0,0.0
+weekly,2026-W52,2_model,BYD | Seal,BYD,0.001707,0.0,0.0
+weekly,2026-W52,2_model,BYD | Sealion 7,BYD,0.035321,0.0,0.0
+weekly,2026-W52,2_model,BYD | Song Plus DM-i,BYD,0.024679,0.0,0.0
+weekly,2026-W52,2_model,BYD | Song Pro DM-i,BYD,0.001624,0.0,0.0
+weekly,2026-W52,2_model,BYD | Yuan Plus,BYD,0.013061,0.0,0.0
+weekly,2026-W52,2_model,BYD | Yuan Up,BYD,0.030284,0.0,0.0
+weekly,2026-W52,2_model,Chery | E5,Chery,0.001507,0.0,0.0
+weekly,2026-W52,2_model,Cupra | Formentor Hybrid,Cupra,0.001665,0.0,0.0
+weekly,2026-W52,2_model,Deepal | S07 EREV,Deepal,0.006512,0.0,0.0
+weekly,2026-W52,2_model,Ford | Escape Hybrid,Ford,0.008234,0.0,0.0
+weekly,2026-W52,2_model,Hyundai | Kona Electric,Hyundai,0.001347,0.0,0.0
+weekly,2026-W52,2_model,Hyundai | Kona Hybrid,Hyundai,0.019278,0.0,0.0
+weekly,2026-W52,2_model,Hyundai | Tucson Hybrid,Hyundai,0.006105,0.0,0.0
+weekly,2026-W52,2_model,Kia | EV3,Kia,0.001429,0.0,0.0
+weekly,2026-W52,2_model,Kia | EV5,Kia,0.021104,0.0,0.0
+weekly,2026-W52,2_model,Kia | Niro,Kia,0.010157,0.0,0.0
+weekly,2026-W52,2_model,Kia | Sportage Hybrid,Kia,0.001483,0.0,0.0
+weekly,2026-W52,2_model,Kia | Stonic,Kia,0.00334,0.0,0.0
+weekly,2026-W52,2_model,MG | MG4,MG,0.000959,0.0,0.0
+weekly,2026-W52,2_model,MG | ZS EV,MG,0.001,0.0,0.0
+weekly,2026-W52,2_model,Mazda | CX-30,Mazda,0.053056,0.0,0.0
+weekly,2026-W52,2_model,Mazda | CX-60 MHEV,Mazda,0.002438,0.0,0.0
+weekly,2026-W52,2_model,Mazda | CX-90,Mazda,0.002674,0.0,0.0
+weekly,2026-W52,2_model,Mazda | Mazda 3,Mazda,0.012225,0.0,0.0
+weekly,2026-W52,2_model,Mercedes-Benz | Clase GLC Hybrid,Mercedes-Benz,0.010389,0.0,0.0
+weekly,2026-W52,2_model,Mercedes-Benz | Clase GLE Hybrid,Mercedes-Benz,0.01384,0.0,0.0
+weekly,2026-W52,2_model,Mini | Cooper SE,Mini,0.001413,0.0,0.0
+weekly,2026-W52,2_model,Nissan | X-Trail e-POWER,Nissan,0.017021,0.0,0.0
+weekly,2026-W52,2_model,Renault | Arkana E-Tech,Renault,0.010426,0.0,0.0
+weekly,2026-W52,2_model,Renault | Duster Hybrid,Renault,0.004701,0.0,0.0
+weekly,2026-W52,2_model,Renault | Kwid E-Tech,Renault,0.003221,0.0,0.0
+weekly,2026-W52,2_model,Renault | Megane E-Tech,Renault,0.001316,0.0,0.0
+weekly,2026-W52,2_model,Renault | Zoe,Renault,0.000781,0.0,0.0
+weekly,2026-W52,2_model,Suzuki | Fronx,Suzuki,0.059516,0.0,0.0
+weekly,2026-W52,2_model,Suzuki | Grand Vitara,Suzuki,0.001406,0.0,0.0
+weekly,2026-W52,2_model,Suzuki | S-Cross,Suzuki,0.004127,0.0,0.0
+weekly,2026-W52,2_model,Suzuki | Swift,Suzuki,0.049693,0.0,0.0
+weekly,2026-W52,2_model,Tesla | Model 3,Tesla,0.001582,0.0,0.0
+weekly,2026-W52,2_model,Tesla | Model Y,Tesla,0.032329,0.0,0.0
+weekly,2026-W52,2_model,Toyota | Corolla,Toyota,0.029004,0.0,0.0
+weekly,2026-W52,2_model,Toyota | Corolla Cross,Toyota,0.244588,0.0,0.0
+weekly,2026-W52,2_model,Toyota | RAV4,Toyota,0.009569,0.0,0.0
+weekly,2026-W52,2_model,Toyota | Yaris Cross,Toyota,0.084458,0.0,0.0
+weekly,2026-W52,2_model,Toyota | bZ4X,Toyota,0.054705,0.0,0.0
+weekly,2026-W52,2_model,Volvo | EX30,Volvo,0.013154,0.0,0.0
+weekly,2026-W52,2_model,Volvo | EX40,Volvo,0.001737,0.0,0.0
+weekly,2026-W52,2_model,Volvo | XC60 Recharge,Volvo,0.010384,0.0,0.0
+weekly,2026-W52,2_model,Volvo | XC90 Recharge,Volvo,0.00305,0.0,0.0
+weekly,2026-W52,2_model,Zeekr | Zeekr X,Zeekr,0.002202,0.0,0.0
 weekly,2026-W52,parallel_condition,NEW,ALL,0.55,0.0,0.0
 weekly,2026-W52,parallel_condition,USED,ALL,0.45,0.0,0.0
-weekly,2026-W52,parallel_hybrid_subtype,BEV,ALL,0.160034,0.0,0.0
-weekly,2026-W52,parallel_hybrid_subtype,FULL_HEV,ALL,0.527171,0.0,0.0
-weekly,2026-W52,parallel_hybrid_subtype,MHEV,ALL,0.264046,0.0,0.0
-weekly,2026-W52,parallel_hybrid_subtype,PHEV,ALL,0.048749,0.0,0.0
-weekly,2026-W52,parallel_powertrain,BEV,ALL,0.160034,0.0,0.0
-weekly,2026-W52,parallel_powertrain,HEV,ALL,0.791217,0.0,0.0
-weekly,2026-W52,parallel_powertrain,PHEV,ALL,0.048749,0.0,0.0
+weekly,2026-W52,parallel_hybrid_subtype,BEV,ALL,0.293222,0.0,0.0
+weekly,2026-W52,parallel_hybrid_subtype,FULL_HEV,ALL,0.429894,0.0,0.0
+weekly,2026-W52,parallel_hybrid_subtype,MHEV,ALL,0.229496,0.0,0.0
+weekly,2026-W52,parallel_hybrid_subtype,PHEV,ALL,0.047388,0.0,0.0
+weekly,2026-W52,parallel_powertrain,BEV,ALL,0.293222,0.0,0.0
+weekly,2026-W52,parallel_powertrain,HEV,ALL,0.65939,0.0,0.0
+weekly,2026-W52,parallel_powertrain,PHEV,ALL,0.047388,0.0,0.0
 monthly,2026-12,0_headline,ALL,,1.0,0.0,0.0
-monthly,2026-12,1_brand,Audi,ALL,0.002708,0.0,0.0
-monthly,2026-12,1_brand,BMW,ALL,0.012289,0.0,0.0
-monthly,2026-12,1_brand,BYD,ALL,0.101145,0.0,0.0
-monthly,2026-12,1_brand,Chery,ALL,0.001526,0.0,0.0
-monthly,2026-12,1_brand,Cupra,ALL,0.001656,0.0,0.0
-monthly,2026-12,1_brand,Deepal,ALL,0.008092,0.0,0.0
-monthly,2026-12,1_brand,Ford,ALL,0.00819,0.0,0.0
-monthly,2026-12,1_brand,Hyundai,ALL,0.032761,0.0,0.0
-monthly,2026-12,1_brand,Kia,ALL,0.038547,0.0,0.0
-monthly,2026-12,1_brand,MG,ALL,0.001984,0.0,0.0
-monthly,2026-12,1_brand,Mazda,ALL,0.070018,0.0,0.0
-monthly,2026-12,1_brand,Mercedes-Benz,ALL,0.030304,0.0,0.0
-monthly,2026-12,1_brand,Mini,ALL,0.001431,0.0,0.0
-monthly,2026-12,1_brand,Nissan,ALL,0.01693,0.0,0.0
-monthly,2026-12,1_brand,Renault,ALL,0.021566,0.0,0.0
-monthly,2026-12,1_brand,Suzuki,ALL,0.141741,0.0,0.0
-monthly,2026-12,1_brand,Tesla,ALL,0.008417,0.0,0.0
-monthly,2026-12,1_brand,Toyota,ALL,0.47002,0.0,0.0
-monthly,2026-12,1_brand,Volvo,ALL,0.028444,0.0,0.0
-monthly,2026-12,1_brand,Zeekr,ALL,0.002231,0.0,0.0
-monthly,2026-12,2_model,Audi | e-tron,Audi,0.002708,0.0,0.0
-monthly,2026-12,2_model,BMW | iX1,BMW,0.009951,0.0,0.0
-monthly,2026-12,2_model,BMW | iX3,BMW,0.002338,0.0,0.0
-monthly,2026-12,2_model,BYD | Dolphin,BYD,0.000923,0.0,0.0
-monthly,2026-12,2_model,BYD | Qin Plus DM-i,BYD,0.001133,0.0,0.0
-monthly,2026-12,2_model,BYD | Seagull,BYD,0.01978,0.0,0.0
-monthly,2026-12,2_model,BYD | Seal,BYD,0.001729,0.0,0.0
-monthly,2026-12,2_model,BYD | Sealion 7,BYD,0.007514,0.0,0.0
-monthly,2026-12,2_model,BYD | Song Plus DM-i,BYD,0.024547,0.0,0.0
-monthly,2026-12,2_model,BYD | Song Pro DM-i,BYD,0.001616,0.0,0.0
-monthly,2026-12,2_model,BYD | Yuan Plus,BYD,0.013229,0.0,0.0
-monthly,2026-12,2_model,BYD | Yuan Up,BYD,0.030674,0.0,0.0
-monthly,2026-12,2_model,Chery | E5,Chery,0.001526,0.0,0.0
-monthly,2026-12,2_model,Cupra | Formentor Hybrid,Cupra,0.001656,0.0,0.0
-monthly,2026-12,2_model,Deepal | S07 EREV,Deepal,0.008092,0.0,0.0
-monthly,2026-12,2_model,Ford | Escape Hybrid,Ford,0.00819,0.0,0.0
-monthly,2026-12,2_model,Hyundai | Kona Electric,Hyundai,0.001365,0.0,0.0
-monthly,2026-12,2_model,Hyundai | Kona Hybrid,Hyundai,0.023881,0.0,0.0
-monthly,2026-12,2_model,Hyundai | Tucson Hybrid,Hyundai,0.007515,0.0,0.0
-monthly,2026-12,2_model,Kia | EV3,Kia,0.001448,0.0,0.0
-monthly,2026-12,2_model,Kia | EV5,Kia,0.021375,0.0,0.0
-monthly,2026-12,2_model,Kia | Niro,Kia,0.010102,0.0,0.0
-monthly,2026-12,2_model,Kia | Sportage Hybrid,Kia,0.001475,0.0,0.0
-monthly,2026-12,2_model,Kia | Stonic,Kia,0.004147,0.0,0.0
-monthly,2026-12,2_model,MG | MG4,MG,0.000972,0.0,0.0
-monthly,2026-12,2_model,MG | ZS EV,MG,0.001013,0.0,0.0
-monthly,2026-12,2_model,Mazda | CX-30,Mazda,0.052773,0.0,0.0
-monthly,2026-12,2_model,Mazda | CX-60 MHEV,Mazda,0.002425,0.0,0.0
-monthly,2026-12,2_model,Mazda | CX-90,Mazda,0.00266,0.0,0.0
-monthly,2026-12,2_model,Mazda | Mazda 3,Mazda,0.01216,0.0,0.0
-monthly,2026-12,2_model,Mercedes-Benz | Clase GLC Hybrid,Mercedes-Benz,0.013001,0.0,0.0
-monthly,2026-12,2_model,Mercedes-Benz | Clase GLE Hybrid,Mercedes-Benz,0.017304,0.0,0.0
-monthly,2026-12,2_model,Mini | Cooper SE,Mini,0.001431,0.0,0.0
-monthly,2026-12,2_model,Nissan | X-Trail e-POWER,Nissan,0.01693,0.0,0.0
-monthly,2026-12,2_model,Renault | Arkana E-Tech,Renault,0.01037,0.0,0.0
-monthly,2026-12,2_model,Renault | Duster Hybrid,Renault,0.00581,0.0,0.0
-monthly,2026-12,2_model,Renault | Kwid E-Tech,Renault,0.003262,0.0,0.0
-monthly,2026-12,2_model,Renault | Megane E-Tech,Renault,0.001332,0.0,0.0
-monthly,2026-12,2_model,Renault | Zoe,Renault,0.000791,0.0,0.0
-monthly,2026-12,2_model,Suzuki | Fronx,Suzuki,0.073341,0.0,0.0
-monthly,2026-12,2_model,Suzuki | Grand Vitara,Suzuki,0.001398,0.0,0.0
-monthly,2026-12,2_model,Suzuki | S-Cross,Suzuki,0.005111,0.0,0.0
-monthly,2026-12,2_model,Suzuki | Swift,Suzuki,0.061891,0.0,0.0
-monthly,2026-12,2_model,Tesla | Model 3,Tesla,0.001602,0.0,0.0
-monthly,2026-12,2_model,Tesla | Model Y,Tesla,0.006815,0.0,0.0
-monthly,2026-12,2_model,Toyota | Corolla,Toyota,0.036384,0.0,0.0
-monthly,2026-12,2_model,Toyota | Corolla Cross,Toyota,0.305047,0.0,0.0
-monthly,2026-12,2_model,Toyota | RAV4,Toyota,0.012022,0.0,0.0
-monthly,2026-12,2_model,Toyota | Yaris Cross,Toyota,0.105626,0.0,0.0
-monthly,2026-12,2_model,Toyota | bZ4X,Toyota,0.010941,0.0,0.0
-monthly,2026-12,2_model,Volvo | EX30,Volvo,0.013323,0.0,0.0
-monthly,2026-12,2_model,Volvo | EX40,Volvo,0.00176,0.0,0.0
-monthly,2026-12,2_model,Volvo | XC60 Recharge,Volvo,0.010328,0.0,0.0
-monthly,2026-12,2_model,Volvo | XC90 Recharge,Volvo,0.003034,0.0,0.0
-monthly,2026-12,2_model,Zeekr | Zeekr X,Zeekr,0.002231,0.0,0.0
+monthly,2026-12,1_brand,Audi,ALL,0.002674,0.0,0.0
+monthly,2026-12,1_brand,BMW,ALL,0.049948,0.0,0.0
+monthly,2026-12,1_brand,BYD,ALL,0.128256,0.0,0.0
+monthly,2026-12,1_brand,Chery,ALL,0.001507,0.0,0.0
+monthly,2026-12,1_brand,Cupra,ALL,0.001665,0.0,0.0
+monthly,2026-12,1_brand,Deepal,ALL,0.006512,0.0,0.0
+monthly,2026-12,1_brand,Ford,ALL,0.008234,0.0,0.0
+monthly,2026-12,1_brand,Hyundai,ALL,0.02673,0.0,0.0
+monthly,2026-12,1_brand,Kia,ALL,0.037512,0.0,0.0
+monthly,2026-12,1_brand,MG,ALL,0.001959,0.0,0.0
+monthly,2026-12,1_brand,Mazda,ALL,0.070394,0.0,0.0
+monthly,2026-12,1_brand,Mercedes-Benz,ALL,0.024229,0.0,0.0
+monthly,2026-12,1_brand,Mini,ALL,0.001413,0.0,0.0
+monthly,2026-12,1_brand,Nissan,ALL,0.017021,0.0,0.0
+monthly,2026-12,1_brand,Renault,ALL,0.020445,0.0,0.0
+monthly,2026-12,1_brand,Suzuki,ALL,0.114741,0.0,0.0
+monthly,2026-12,1_brand,Tesla,ALL,0.033911,0.0,0.0
+monthly,2026-12,1_brand,Toyota,ALL,0.422323,0.0,0.0
+monthly,2026-12,1_brand,Volvo,ALL,0.028325,0.0,0.0
+monthly,2026-12,1_brand,Zeekr,ALL,0.002202,0.0,0.0
+monthly,2026-12,2_model,Audi | e-tron,Audi,0.002674,0.0,0.0
+monthly,2026-12,2_model,BMW | iX1,BMW,0.04764,0.0,0.0
+monthly,2026-12,2_model,BMW | iX3,BMW,0.002308,0.0,0.0
+monthly,2026-12,2_model,BYD | Dolphin,BYD,0.000911,0.0,0.0
+monthly,2026-12,2_model,BYD | Qin Plus DM-i,BYD,0.001139,0.0,0.0
+monthly,2026-12,2_model,BYD | Seagull,BYD,0.019528,0.0,0.0
+monthly,2026-12,2_model,BYD | Seal,BYD,0.001707,0.0,0.0
+monthly,2026-12,2_model,BYD | Sealion 7,BYD,0.035321,0.0,0.0
+monthly,2026-12,2_model,BYD | Song Plus DM-i,BYD,0.024679,0.0,0.0
+monthly,2026-12,2_model,BYD | Song Pro DM-i,BYD,0.001624,0.0,0.0
+monthly,2026-12,2_model,BYD | Yuan Plus,BYD,0.013061,0.0,0.0
+monthly,2026-12,2_model,BYD | Yuan Up,BYD,0.030284,0.0,0.0
+monthly,2026-12,2_model,Chery | E5,Chery,0.001507,0.0,0.0
+monthly,2026-12,2_model,Cupra | Formentor Hybrid,Cupra,0.001665,0.0,0.0
+monthly,2026-12,2_model,Deepal | S07 EREV,Deepal,0.006512,0.0,0.0
+monthly,2026-12,2_model,Ford | Escape Hybrid,Ford,0.008234,0.0,0.0
+monthly,2026-12,2_model,Hyundai | Kona Electric,Hyundai,0.001347,0.0,0.0
+monthly,2026-12,2_model,Hyundai | Kona Hybrid,Hyundai,0.019278,0.0,0.0
+monthly,2026-12,2_model,Hyundai | Tucson Hybrid,Hyundai,0.006105,0.0,0.0
+monthly,2026-12,2_model,Kia | EV3,Kia,0.001429,0.0,0.0
+monthly,2026-12,2_model,Kia | EV5,Kia,0.021104,0.0,0.0
+monthly,2026-12,2_model,Kia | Niro,Kia,0.010157,0.0,0.0
+monthly,2026-12,2_model,Kia | Sportage Hybrid,Kia,0.001483,0.0,0.0
+monthly,2026-12,2_model,Kia | Stonic,Kia,0.00334,0.0,0.0
+monthly,2026-12,2_model,MG | MG4,MG,0.000959,0.0,0.0
+monthly,2026-12,2_model,MG | ZS EV,MG,0.001,0.0,0.0
+monthly,2026-12,2_model,Mazda | CX-30,Mazda,0.053056,0.0,0.0
+monthly,2026-12,2_model,Mazda | CX-60 MHEV,Mazda,0.002438,0.0,0.0
+monthly,2026-12,2_model,Mazda | CX-90,Mazda,0.002674,0.0,0.0
+monthly,2026-12,2_model,Mazda | Mazda 3,Mazda,0.012225,0.0,0.0
+monthly,2026-12,2_model,Mercedes-Benz | Clase GLC Hybrid,Mercedes-Benz,0.010389,0.0,0.0
+monthly,2026-12,2_model,Mercedes-Benz | Clase GLE Hybrid,Mercedes-Benz,0.01384,0.0,0.0
+monthly,2026-12,2_model,Mini | Cooper SE,Mini,0.001413,0.0,0.0
+monthly,2026-12,2_model,Nissan | X-Trail e-POWER,Nissan,0.017021,0.0,0.0
+monthly,2026-12,2_model,Renault | Arkana E-Tech,Renault,0.010426,0.0,0.0
+monthly,2026-12,2_model,Renault | Duster Hybrid,Renault,0.004701,0.0,0.0
+monthly,2026-12,2_model,Renault | Kwid E-Tech,Renault,0.003221,0.0,0.0
+monthly,2026-12,2_model,Renault | Megane E-Tech,Renault,0.001316,0.0,0.0
+monthly,2026-12,2_model,Renault | Zoe,Renault,0.000781,0.0,0.0
+monthly,2026-12,2_model,Suzuki | Fronx,Suzuki,0.059516,0.0,0.0
+monthly,2026-12,2_model,Suzuki | Grand Vitara,Suzuki,0.001406,0.0,0.0
+monthly,2026-12,2_model,Suzuki | S-Cross,Suzuki,0.004127,0.0,0.0
+monthly,2026-12,2_model,Suzuki | Swift,Suzuki,0.049693,0.0,0.0
+monthly,2026-12,2_model,Tesla | Model 3,Tesla,0.001582,0.0,0.0
+monthly,2026-12,2_model,Tesla | Model Y,Tesla,0.032329,0.0,0.0
+monthly,2026-12,2_model,Toyota | Corolla,Toyota,0.029004,0.0,0.0
+monthly,2026-12,2_model,Toyota | Corolla Cross,Toyota,0.244588,0.0,0.0
+monthly,2026-12,2_model,Toyota | RAV4,Toyota,0.009569,0.0,0.0
+monthly,2026-12,2_model,Toyota | Yaris Cross,Toyota,0.084458,0.0,0.0
+monthly,2026-12,2_model,Toyota | bZ4X,Toyota,0.054705,0.0,0.0
+monthly,2026-12,2_model,Volvo | EX30,Volvo,0.013154,0.0,0.0
+monthly,2026-12,2_model,Volvo | EX40,Volvo,0.001737,0.0,0.0
+monthly,2026-12,2_model,Volvo | XC60 Recharge,Volvo,0.010384,0.0,0.0
+monthly,2026-12,2_model,Volvo | XC90 Recharge,Volvo,0.00305,0.0,0.0
+monthly,2026-12,2_model,Zeekr | Zeekr X,Zeekr,0.002202,0.0,0.0
 monthly,2026-12,parallel_condition,NEW,ALL,0.55,0.0,0.0
 monthly,2026-12,parallel_condition,USED,ALL,0.45,0.0,0.0
-monthly,2026-12,parallel_hybrid_subtype,BEV,ALL,0.160034,0.0,0.0
-monthly,2026-12,parallel_hybrid_subtype,FULL_HEV,ALL,0.527171,0.0,0.0
-monthly,2026-12,parallel_hybrid_subtype,MHEV,ALL,0.264046,0.0,0.0
-monthly,2026-12,parallel_hybrid_subtype,PHEV,ALL,0.048749,0.0,0.0
-monthly,2026-12,parallel_powertrain,BEV,ALL,0.160034,0.0,0.0
-monthly,2026-12,parallel_powertrain,HEV,ALL,0.791217,0.0,0.0
-monthly,2026-12,parallel_powertrain,PHEV,ALL,0.048749,0.0,0.0
+monthly,2026-12,parallel_hybrid_subtype,BEV,ALL,0.293222,0.0,0.0
+monthly,2026-12,parallel_hybrid_subtype,FULL_HEV,ALL,0.429894,0.0,0.0
+monthly,2026-12,parallel_hybrid_subtype,MHEV,ALL,0.229496,0.0,0.0
+monthly,2026-12,parallel_hybrid_subtype,PHEV,ALL,0.047388,0.0,0.0
+monthly,2026-12,parallel_powertrain,BEV,ALL,0.293222,0.0,0.0
+monthly,2026-12,parallel_powertrain,HEV,ALL,0.65939,0.0,0.0
+monthly,2026-12,parallel_powertrain,PHEV,ALL,0.047388,0.0,0.0

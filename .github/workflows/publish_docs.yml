@@ -7,6 +7,7 @@ on:
     workflows:
       - "Monthly CREG Fuel Prices Update (Gasolina & ACPM)"
       - "Weekly EV & HEV Snapshot & Index Update"
+      - "Quarterly RUNT 2.0 Weight Calibration & Catalog Audit"
     types:
       - completed
     branches: ["main"]

@@ -1,459 +1,459 @@
 frequency,period,layer,group_id,parent_group_id,index_value,pct_change_period,pct_change_since_base,headline_contribution_pp,basket_weight,n_obs,n_strata,n_imputed_strata,imputed_weight_share
 weekly,2026-W52,0_headline,ALL,,100.0,0.0,0.0,0.0,1.0,1268,144,0,0.0
-weekly,2026-W52,1_brand,Audi,ALL,100.0,0.0,0.0,0.0,0.002708,7,3,0,0.0
-weekly,2026-W52,1_brand,BMW,ALL,100.0,0.0,0.0,0.0,0.012289,19,6,0,0.0
-weekly,2026-W52,1_brand,BYD,ALL,100.0,0.0,0.0,0.0,0.101145,68,18,0,0.0
-weekly,2026-W52,1_brand,Chery,ALL,100.0,0.0,0.0,0.0,0.001526,5,1,0,0.0
-weekly,2026-W52,1_brand,Cupra,ALL,100.0,0.0,0.0,0.0,0.001656,15,2,0,0.0
-weekly,2026-W52,1_brand,Deepal,ALL,100.0,0.0,0.0,0.0,0.008092,4,2,0,0.0
-weekly,2026-W52,1_brand,Ford,ALL,100.0,0.0,0.0,0.0,0.00819,30,5,0,0.0
-weekly,2026-W52,1_brand,Hyundai,ALL,100.0,0.0,0.0,0.0,0.032761,21,7,0,0.0
-weekly,2026-W52,1_brand,Kia,ALL,100.0,0.0,0.0,0.0,0.038547,82,13,0,0.0
-weekly,2026-W52,1_brand,MG,ALL,100.0,0.0,0.0,0.0,0.001984,3,2,0,0.0
-weekly,2026-W52,1_brand,Mazda,ALL,100.0,0.0,0.0,0.0,0.070018,216,10,0,0.0
-weekly,2026-W52,1_brand,Mercedes-Benz,ALL,100.0,0.0,0.0,0.0,0.030304,152,11,0,0.0
-weekly,2026-W52,1_brand,Mini,ALL,100.0,0.0,0.0,0.0,0.001431,6,2,0,0.0
-weekly,2026-W52,1_brand,Nissan,ALL,100.0,0.0,0.0,0.0,0.01693,18,3,0,0.0
-weekly,2026-W52,1_brand,Renault,ALL,100.0,0.0,0.0,0.0,0.021566,53,6,0,0.0
-weekly,2026-W52,1_brand,Suzuki,ALL,100.0,0.0,0.0,0.0,0.141741,82,13,0,0.0
-weekly,2026-W52,1_brand,Tesla,ALL,100.0,0.0,0.0,0.0,0.008417,35,3,0,0.0
-weekly,2026-W52,1_brand,Toyota,ALL,100.0,0.0,0.0,0.0,0.47002,420,24,0,0.0
-weekly,2026-W52,1_brand,Volvo,ALL,100.0,0.0,0.0,0.0,0.028444,30,12,0,0.0
-weekly,2026-W52,1_brand,Zeekr,ALL,100.0,0.0,0.0,0.0,0.002231,2,1,0,0.0
-weekly,2026-W52,2_model,Audi | e-tron,Audi,100.0,0.0,0.0,0.0,0.002708,7,3,0,0.0
-weekly,2026-W52,2_model,BMW | iX1,BMW,100.0,0.0,0.0,0.0,0.009951,13,3,0,0.0
-weekly,2026-W52,2_model,BMW | iX3,BMW,100.0,0.0,0.0,0.0,0.002338,6,3,0,0.0
-weekly,2026-W52,2_model,BYD | Dolphin,BYD,100.0,0.0,0.0,0.0,0.000923,4,2,0,0.0
-weekly,2026-W52,2_model,BYD | Qin Plus DM-i,BYD,100.0,0.0,0.0,0.0,0.001133,3,2,0,0.0
-weekly,2026-W52,2_model,BYD | Seagull,BYD,100.0,0.0,0.0,0.0,0.01978,8,1,0,0.0
-weekly,2026-W52,2_model,BYD | Seal,BYD,100.0,0.0,0.0,0.0,0.001729,2,1,0,0.0
-weekly,2026-W52,2_model,BYD | Sealion 7,BYD,100.0,0.0,0.0,0.0,0.007514,7,2,0,0.0
-weekly,2026-W52,2_model,BYD | Song Plus DM-i,BYD,100.0,0.0,0.0,0.0,0.024547,17,4,0,0.0
-weekly,2026-W52,2_model,BYD | Song Pro DM-i,BYD,100.0,0.0,0.0,0.0,0.001616,4,2,0,0.0
-weekly,2026-W52,2_model,BYD | Yuan Plus,BYD,100.0,0.0,0.0,0.0,0.013229,7,3,0,0.0
-weekly,2026-W52,2_model,BYD | Yuan Up,BYD,100.0,0.0,0.0,0.0,0.030674,16,1,0,0.0
-weekly,2026-W52,2_model,Chery | E5,Chery,100.0,0.0,0.0,0.0,0.001526,5,1,0,0.0
-weekly,2026-W52,2_model,Cupra | Formentor Hybrid,Cupra,100.0,0.0,0.0,0.0,0.001656,15,2,0,0.0
-weekly,2026-W52,2_model,Deepal | S07 EREV,Deepal,100.0,0.0,0.0,0.0,0.008092,4,2,0,0.0
-weekly,2026-W52,2_model,Ford | Escape Hybrid,Ford,100.0,0.0,0.0,0.0,0.00819,30,5,0,0.0
-weekly,2026-W52,2_model,Hyundai | Kona Electric,Hyundai,100.0,0.0,0.0,0.0,0.001365,1,1,0,0.0
-weekly,2026-W52,2_model,Hyundai | Kona Hybrid,Hyundai,100.0,0.0,0.0,0.0,0.023881,7,4,0,0.0
-weekly,2026-W52,2_model,Hyundai | Tucson Hybrid,Hyundai,100.0,0.0,0.0,0.0,0.007515,13,2,0,0.0
-weekly,2026-W52,2_model,Kia | EV3,Kia,100.0,0.0,0.0,0.0,0.001448,3,1,0,0.0
-weekly,2026-W52,2_model,Kia | EV5,Kia,100.0,0.0,0.0,0.0,0.021375,19,1,0,0.0
-weekly,2026-W52,2_model,Kia | Niro,Kia,100.0,0.0,0.0,0.0,0.010102,30,4,0,0.0
-weekly,2026-W52,2_model,Kia | Sportage Hybrid,Kia,100.0,0.0,0.0,0.0,0.001475,12,2,0,0.0
-weekly,2026-W52,2_model,Kia | Stonic,Kia,100.0,0.0,0.0,0.0,0.004147,18,5,0,0.0
-weekly,2026-W52,2_model,MG | MG4,MG,100.0,0.0,0.0,0.0,0.000972,1,1,0,0.0
-weekly,2026-W52,2_model,MG | ZS EV,MG,100.0,0.0,0.0,0.0,0.001013,2,1,0,0.0
-weekly,2026-W52,2_model,Mazda | CX-30,Mazda,100.0,0.0,0.0,0.0,0.052773,137,3,0,0.0
-weekly,2026-W52,2_model,Mazda | CX-60 MHEV,Mazda,100.0,0.0,0.0,0.0,0.002425,20,2,0,0.0
-weekly,2026-W52,2_model,Mazda | CX-90,Mazda,100.0,0.0,0.0,0.0,0.00266,13,2,0,0.0
-weekly,2026-W52,2_model,Mazda | Mazda 3,Mazda,100.0,0.0,0.0,0.0,0.01216,46,3,0,0.0
-weekly,2026-W52,2_model,Mercedes-Benz | Clase GLC Hybrid,Mercedes-Benz,100.0,0.0,0.0,0.0,0.013001,59,6,0,0.0
-weekly,2026-W52,2_model,Mercedes-Benz | Clase GLE Hybrid,Mercedes-Benz,100.0,0.0,0.0,0.0,0.017304,93,5,0,0.0
-weekly,2026-W52,2_model,Mini | Cooper SE,Mini,100.0,0.0,0.0,0.0,0.001431,6,2,0,0.0
-weekly,2026-W52,2_model,Nissan | X-Trail e-POWER,Nissan,100.0,0.0,0.0,0.0,0.01693,18,3,0,0.0
-weekly,2026-W52,2_model,Renault | Arkana E-Tech,Renault,100.0,0.0,0.0,0.0,0.01037,30,1,0,0.0
-weekly,2026-W52,2_model,Renault | Duster Hybrid,Renault,100.0,0.0,0.0,0.0,0.00581,14,2,0,0.0
-weekly,2026-W52,2_model,Renault | Kwid E-Tech,Renault,100.0,0.0,0.0,0.0,0.003262,4,1,0,0.0
-weekly,2026-W52,2_model,Renault | Megane E-Tech,Renault,100.0,0.0,0.0,0.0,0.001332,4,1,0,0.0
-weekly,2026-W52,2_model,Renault | Zoe,Renault,100.0,0.0,0.0,0.0,0.000791,1,1,0,0.0
-weekly,2026-W52,2_model,Suzuki | Fronx,Suzuki,100.0,0.0,0.0,0.0,0.073341,2,2,0,0.0
-weekly,2026-W52,2_model,Suzuki | Grand Vitara,Suzuki,100.0,0.0,0.0,0.0,0.001398,26,3,0,0.0
-weekly,2026-W52,2_model,Suzuki | S-Cross,Suzuki,100.0,0.0,0.0,0.0,0.005111,9,3,0,0.0
-weekly,2026-W52,2_model,Suzuki | Swift,Suzuki,100.0,0.0,0.0,0.0,0.061891,45,5,0,0.0
-weekly,2026-W52,2_model,Tesla | Model 3,Tesla,100.0,0.0,0.0,0.0,0.001602,15,1,0,0.0
-weekly,2026-W52,2_model,Tesla | Model Y,Tesla,100.0,0.0,0.0,0.0,0.006815,20,2,0,0.0
-weekly,2026-W52,2_model,Toyota | Corolla,Toyota,100.0,0.0,0.0,0.0,0.036384,120,6,0,0.0
-weekly,2026-W52,2_model,Toyota | Corolla Cross,Toyota,100.0,0.0,0.0,0.0,0.305047,174,5,0,0.0
-weekly,2026-W52,2_model,Toyota | RAV4,Toyota,100.0,0.0,0.0,0.0,0.012022,82,6,0,0.0
-weekly,2026-W52,2_model,Toyota | Yaris Cross,Toyota,100.0,0.0,0.0,0.0,0.105626,40,5,0,0.0
-weekly,2026-W52,2_model,Toyota | bZ4X,Toyota,100.0,0.0,0.0,0.0,0.010941,4,2,0,0.0
-weekly,2026-W52,2_model,Volvo | EX30,Volvo,100.0,0.0,0.0,0.0,0.013323,10,2,0,0.0
-weekly,2026-W52,2_model,Volvo | EX40,Volvo,100.0,0.0,0.0,0.0,0.00176,1,1,0,0.0
-weekly,2026-W52,2_model,Volvo | XC60 Recharge,Volvo,100.0,0.0,0.0,0.0,0.010328,12,5,0,0.0
-weekly,2026-W52,2_model,Volvo | XC90 Recharge,Volvo,100.0,0.0,0.0,0.0,0.003034,7,4,0,0.0
-weekly,2026-W52,2_model,Zeekr | Zeekr X,Zeekr,100.0,0.0,0.0,0.0,0.002231,2,1,0,0.0
-weekly,2026-W52,3_stratum,Audi|e-tron|BEV|USED|age_1y,Audi | e-tron,100.0,0.0,0.0,0.0,0.000426,1,1,0,0.0
-weekly,2026-W52,3_stratum,Audi|e-tron|BEV|USED|age_2y,Audi | e-tron,100.0,0.0,0.0,0.0,0.001038,2,1,0,0.0
-weekly,2026-W52,3_stratum,Audi|e-tron|BEV|USED|age_4y,Audi | e-tron,100.0,0.0,0.0,0.0,0.001244,4,1,0,0.0
-weekly,2026-W52,3_stratum,BMW|iX1|BEV|NEW|new_0km,BMW | iX1,100.0,0.0,0.0,0.0,0.007379,3,1,0,0.0
-weekly,2026-W52,3_stratum,BMW|iX1|BEV|USED|age_1y,BMW | iX1,100.0,0.0,0.0,0.0,0.001819,7,1,0,0.0
-weekly,2026-W52,3_stratum,BMW|iX1|BEV|USED|age_2y,BMW | iX1,100.0,0.0,0.0,0.0,0.000753,3,1,0,0.0
-weekly,2026-W52,3_stratum,BMW|iX3|BEV|USED|age_2y,BMW | iX3,100.0,0.0,0.0,0.0,0.001255,3,1,0,0.0
-weekly,2026-W52,3_stratum,BMW|iX3|BEV|USED|age_3y,BMW | iX3,100.0,0.0,0.0,0.0,0.000744,2,1,0,0.0
-weekly,2026-W52,3_stratum,BMW|iX3|BEV|USED|age_4y,BMW | iX3,100.0,0.0,0.0,0.0,0.000338,1,1,0,0.0
-weekly,2026-W52,3_stratum,BYD|Dolphin|BEV|USED|age_1y,BYD | Dolphin,100.0,0.0,0.0,0.0,0.00026,1,1,0,0.0
-weekly,2026-W52,3_stratum,BYD|Dolphin|BEV|USED|age_2y,BYD | Dolphin,100.0,0.0,0.0,0.0,0.000663,3,1,0,0.0
-weekly,2026-W52,3_stratum,BYD|Qin Plus DM-i|PHEV|USED|age_2y,BYD | Qin Plus DM-i,100.0,0.0,0.0,0.0,0.000366,1,1,0,0.0
-weekly,2026-W52,3_stratum,BYD|Qin Plus DM-i|PHEV|USED|age_3y,BYD | Qin Plus DM-i,100.0,0.0,0.0,0.0,0.000766,2,1,0,0.0
-weekly,2026-W52,3_stratum,BYD|Seagull|BEV|USED|age_1y,BYD | Seagull,100.0,0.0,0.0,0.0,0.01978,8,1,0,0.0
-weekly,2026-W52,3_stratum,BYD|Sealion 7|BEV|NEW|new_0km,BYD | Sealion 7,100.0,0.0,0.0,0.0,0.005445,1,1,0,0.0
-weekly,2026-W52,3_stratum,BYD|Sealion 7|BEV|USED|age_1y,BYD | Sealion 7,100.0,0.0,0.0,0.0,0.00207,6,1,0,0.0
-weekly,2026-W52,3_stratum,BYD|Seal|BEV|USED|age_2y,BYD | Seal,100.0,0.0,0.0,0.0,0.001729,2,1,0,0.0
-weekly,2026-W52,3_stratum,BYD|Song Plus DM-i|PHEV|USED|age_1y,BYD | Song Plus DM-i,100.0,0.0,0.0,0.0,0.006475,4,1,0,0.0
-weekly,2026-W52,3_stratum,BYD|Song Plus DM-i|PHEV|USED|age_2y,BYD | Song Plus DM-i,100.0,0.0,0.0,0.0,0.010216,7,1,0,0.0
-weekly,2026-W52,3_stratum,BYD|Song Plus DM-i|PHEV|USED|age_3y,BYD | Song Plus DM-i,100.0,0.0,0.0,0.0,0.002793,2,1,0,0.0
-weekly,2026-W52,3_stratum,BYD|Song Plus DM-i|PHEV|USED|age_4y,BYD | Song Plus DM-i,100.0,0.0,0.0,0.0,0.005064,4,1,0,0.0
-weekly,2026-W52,3_stratum,BYD|Song Pro DM-i|PHEV|USED|age_1y,BYD | Song Pro DM-i,100.0,0.0,0.0,0.0,0.001269,3,1,0,0.0
-weekly,2026-W52,3_stratum,BYD|Song Pro DM-i|PHEV|USED|age_4y,BYD | Song Pro DM-i,100.0,0.0,0.0,0.0,0.000347,1,1,0,0.0
-weekly,2026-W52,3_stratum,BYD|Yuan Plus|BEV|USED|age_1y,BYD | Yuan Plus,100.0,0.0,0.0,0.0,0.001992,1,1,0,0.0
-weekly,2026-W52,3_stratum,BYD|Yuan Plus|BEV|USED|age_2y,BYD | Yuan Plus,100.0,0.0,0.0,0.0,0.00195,1,1,0,0.0
-weekly,2026-W52,3_stratum,BYD|Yuan Plus|BEV|USED|age_3y,BYD | Yuan Plus,100.0,0.0,0.0,0.0,0.009287,5,1,0,0.0
-weekly,2026-W52,3_stratum,BYD|Yuan Up|BEV|USED|age_1y,BYD | Yuan Up,100.0,0.0,0.0,0.0,0.030674,16,1,0,0.0
-weekly,2026-W52,3_stratum,Chery|E5|BEV|USED|age_1y,Chery | E5,100.0,0.0,0.0,0.0,0.001526,5,1,0,0.0
-weekly,2026-W52,3_stratum,Cupra|Formentor Hybrid|HEV|USED|age_1y,Cupra | Formentor Hybrid,100.0,0.0,0.0,0.0,0.001219,11,1,0,0.0
-weekly,2026-W52,3_stratum,Cupra|Formentor Hybrid|HEV|USED|age_2y,Cupra | Formentor Hybrid,100.0,0.0,0.0,0.0,0.000437,4,1,0,0.0
-weekly,2026-W52,3_stratum,Deepal|S07 EREV|PHEV|NEW|new_0km,Deepal | S07 EREV,100.0,0.0,0.0,0.0,0.006171,1,1,0,0.0
-weekly,2026-W52,3_stratum,Deepal|S07 EREV|PHEV|USED|age_1y,Deepal | S07 EREV,100.0,0.0,0.0,0.0,0.001921,3,1,0,0.0
-weekly,2026-W52,3_stratum,Ford|Escape Hybrid|HEV|USED|age_1y,Ford | Escape Hybrid,100.0,0.0,0.0,0.0,0.001101,3,1,0,0.0
-weekly,2026-W52,3_stratum,Ford|Escape Hybrid|HEV|USED|age_2y,Ford | Escape Hybrid,100.0,0.0,0.0,0.0,0.001614,5,1,0,0.0
-weekly,2026-W52,3_stratum,Ford|Escape Hybrid|HEV|USED|age_3y,Ford | Escape Hybrid,100.0,0.0,0.0,0.0,0.001125,4,1,0,0.0
-weekly,2026-W52,3_stratum,Ford|Escape Hybrid|HEV|USED|age_4y,Ford | Escape Hybrid,100.0,0.0,0.0,0.0,0.001289,5,1,0,0.0
-weekly,2026-W52,3_stratum,Ford|Escape Hybrid|HEV|USED|age_5plus_y,Ford | Escape Hybrid,100.0,0.0,0.0,0.0,0.003062,13,1,0,0.0
-weekly,2026-W52,3_stratum,Hyundai|Kona Electric|BEV|USED|age_1y,Hyundai | Kona Electric,100.0,0.0,0.0,0.0,0.001365,1,1,0,0.0
-weekly,2026-W52,3_stratum,Hyundai|Kona Hybrid|HEV|NEW|new_0km,Hyundai | Kona Hybrid,100.0,0.0,0.0,0.0,0.01799,1,1,0,0.0
-weekly,2026-W52,3_stratum,Hyundai|Kona Hybrid|HEV|USED|age_1y,Hyundai | Kona Hybrid,100.0,0.0,0.0,0.0,0.003202,3,1,0,0.0
-weekly,2026-W52,3_stratum,Hyundai|Kona Hybrid|HEV|USED|age_2y,Hyundai | Kona Hybrid,100.0,0.0,0.0,0.0,0.001817,2,1,0,0.0
-weekly,2026-W52,3_stratum,Hyundai|Kona Hybrid|HEV|USED|age_3y,Hyundai | Kona Hybrid,100.0,0.0,0.0,0.0,0.000871,1,1,0,0.0
-weekly,2026-W52,3_stratum,Hyundai|Tucson Hybrid|HEV|NEW|new_0km,Hyundai | Tucson Hybrid,100.0,0.0,0.0,0.0,0.005517,1,1,0,0.0
-weekly,2026-W52,3_stratum,Hyundai|Tucson Hybrid|HEV|USED|age_1y,Hyundai | Tucson Hybrid,100.0,0.0,0.0,0.0,0.001998,12,1,0,0.0
-weekly,2026-W52,3_stratum,Kia|EV3|BEV|USED|age_1y,Kia | EV3,100.0,0.0,0.0,0.0,0.001448,3,1,0,0.0
-weekly,2026-W52,3_stratum,Kia|EV5|BEV|USED|age_1y,Kia | EV5,100.0,0.0,0.0,0.0,0.021375,19,1,0,0.0
-weekly,2026-W52,3_stratum,Kia|Niro|HEV|USED|age_1y,Kia | Niro,100.0,0.0,0.0,0.0,0.003464,8,1,0,0.0
-weekly,2026-W52,3_stratum,Kia|Niro|HEV|USED|age_3y,Kia | Niro,100.0,0.0,0.0,0.0,0.000723,2,1,0,0.0
-weekly,2026-W52,3_stratum,Kia|Niro|HEV|USED|age_4y,Kia | Niro,100.0,0.0,0.0,0.0,0.002374,7,1,0,0.0
-weekly,2026-W52,3_stratum,Kia|Niro|HEV|USED|age_5plus_y,Kia | Niro,100.0,0.0,0.0,0.0,0.003541,13,1,0,0.0
-weekly,2026-W52,3_stratum,Kia|Sportage Hybrid|HEV|USED|age_1y,Kia | Sportage Hybrid,100.0,0.0,0.0,0.0,0.000657,4,1,0,0.0
-weekly,2026-W52,3_stratum,Kia|Sportage Hybrid|HEV|USED|age_5plus_y,Kia | Sportage Hybrid,100.0,0.0,0.0,0.0,0.000817,8,1,0,0.0
-weekly,2026-W52,3_stratum,Kia|Stonic|HEV|NEW|new_0km,Kia | Stonic,100.0,0.0,0.0,0.0,0.003153,2,1,0,0.0
-weekly,2026-W52,3_stratum,Kia|Stonic|HEV|USED|age_1y,Kia | Stonic,100.0,0.0,0.0,0.0,0.000454,7,1,0,0.0
-weekly,2026-W52,3_stratum,Kia|Stonic|HEV|USED|age_2y,Kia | Stonic,100.0,0.0,0.0,0.0,6.4e-05,1,1,0,0.0
-weekly,2026-W52,3_stratum,Kia|Stonic|HEV|USED|age_3y,Kia | Stonic,100.0,0.0,0.0,0.0,0.000237,4,1,0,0.0
-weekly,2026-W52,3_stratum,Kia|Stonic|HEV|USED|age_4y,Kia | Stonic,100.0,0.0,0.0,0.0,0.000239,4,1,0,0.0
-weekly,2026-W52,3_stratum,MG|MG4|BEV|USED|age_1y,MG | MG4,100.0,0.0,0.0,0.0,0.000972,1,1,0,0.0
-weekly,2026-W52,3_stratum,MG|ZS EV|BEV|USED|age_2y,MG | ZS EV,100.0,0.0,0.0,0.0,0.001013,2,1,0,0.0
-weekly,2026-W52,3_stratum,Mazda|CX-30|HEV|USED|age_1y,Mazda | CX-30,100.0,0.0,0.0,0.0,0.027368,68,1,0,0.0
-weekly,2026-W52,3_stratum,Mazda|CX-30|HEV|USED|age_2y,Mazda | CX-30,100.0,0.0,0.0,0.0,0.012164,32,1,0,0.0
-weekly,2026-W52,3_stratum,Mazda|CX-30|HEV|USED|age_3y,Mazda | CX-30,100.0,0.0,0.0,0.0,0.01324,37,1,0,0.0
-weekly,2026-W52,3_stratum,Mazda|CX-60 MHEV|HEV|USED|age_1y,Mazda | CX-60 MHEV,100.0,0.0,0.0,0.0,0.001524,12,1,0,0.0
-weekly,2026-W52,3_stratum,Mazda|CX-60 MHEV|HEV|USED|age_2y,Mazda | CX-60 MHEV,100.0,0.0,0.0,0.0,0.000902,8,1,0,0.0
-weekly,2026-W52,3_stratum,Mazda|CX-90|HEV|USED|age_1y,Mazda | CX-90,100.0,0.0,0.0,0.0,0.001286,6,1,0,0.0
-weekly,2026-W52,3_stratum,Mazda|CX-90|HEV|USED|age_2y,Mazda | CX-90,100.0,0.0,0.0,0.0,0.001374,7,1,0,0.0
-weekly,2026-W52,3_stratum,Mazda|Mazda 3|HEV|USED|age_1y,Mazda | Mazda 3,100.0,0.0,0.0,0.0,0.006511,23,1,0,0.0
-weekly,2026-W52,3_stratum,Mazda|Mazda 3|HEV|USED|age_2y,Mazda | Mazda 3,100.0,0.0,0.0,0.0,0.002306,9,1,0,0.0
-weekly,2026-W52,3_stratum,Mazda|Mazda 3|HEV|USED|age_3y,Mazda | Mazda 3,100.0,0.0,0.0,0.0,0.003343,14,1,0,0.0
-weekly,2026-W52,3_stratum,Mercedes-Benz|Clase GLC Hybrid|HEV|NEW|new_0km,Mercedes-Benz | Clase GLC Hybrid,100.0,0.0,0.0,0.0,0.010196,9,1,0,0.0
-weekly,2026-W52,3_stratum,Mercedes-Benz|Clase GLC Hybrid|HEV|USED|age_1y,Mercedes-Benz | Clase GLC Hybrid,100.0,0.0,0.0,0.0,0.001201,18,1,0,0.0
-weekly,2026-W52,3_stratum,Mercedes-Benz|Clase GLC Hybrid|HEV|USED|age_2y,Mercedes-Benz | Clase GLC Hybrid,100.0,0.0,0.0,0.0,0.000258,4,1,0,0.0
-weekly,2026-W52,3_stratum,Mercedes-Benz|Clase GLC Hybrid|HEV|USED|age_3y,Mercedes-Benz | Clase GLC Hybrid,100.0,0.0,0.0,0.0,0.000476,9,1,0,0.0
-weekly,2026-W52,3_stratum,Mercedes-Benz|Clase GLC Hybrid|HEV|USED|age_4y,Mercedes-Benz | Clase GLC Hybrid,100.0,0.0,0.0,0.0,0.000743,16,1,0,0.0
-weekly,2026-W52,3_stratum,Mercedes-Benz|Clase GLC Hybrid|HEV|USED|age_5plus_y,Mercedes-Benz | Clase GLC Hybrid,100.0,0.0,0.0,0.0,0.000127,3,1,0,0.0
-weekly,2026-W52,3_stratum,Mercedes-Benz|Clase GLE Hybrid|HEV|NEW|new_0km,Mercedes-Benz | Clase GLE Hybrid,100.0,0.0,0.0,0.0,0.013524,7,1,0,0.0
-weekly,2026-W52,3_stratum,Mercedes-Benz|Clase GLE Hybrid|HEV|USED|age_1y,Mercedes-Benz | Clase GLE Hybrid,100.0,0.0,0.0,0.0,0.000727,14,1,0,0.0
-weekly,2026-W52,3_stratum,Mercedes-Benz|Clase GLE Hybrid|HEV|USED|age_3y,Mercedes-Benz | Clase GLE Hybrid,100.0,0.0,0.0,0.0,0.001236,25,1,0,0.0
-weekly,2026-W52,3_stratum,Mercedes-Benz|Clase GLE Hybrid|HEV|USED|age_4y,Mercedes-Benz | Clase GLE Hybrid,100.0,0.0,0.0,0.0,0.001321,32,1,0,0.0
-weekly,2026-W52,3_stratum,Mercedes-Benz|Clase GLE Hybrid|HEV|USED|age_5plus_y,Mercedes-Benz | Clase GLE Hybrid,100.0,0.0,0.0,0.0,0.000496,15,1,0,0.0
-weekly,2026-W52,3_stratum,Mini|Cooper SE|BEV|USED|age_2y,Mini | Cooper SE,100.0,0.0,0.0,0.0,0.001229,5,1,0,0.0
-weekly,2026-W52,3_stratum,Mini|Cooper SE|BEV|USED|age_4y,Mini | Cooper SE,100.0,0.0,0.0,0.0,0.000203,1,1,0,0.0
-weekly,2026-W52,3_stratum,Nissan|X-Trail e-POWER|HEV|USED|age_1y,Nissan | X-Trail e-POWER,100.0,0.0,0.0,0.0,0.007928,8,1,0,0.0
-weekly,2026-W52,3_stratum,Nissan|X-Trail e-POWER|HEV|USED|age_2y,Nissan | X-Trail e-POWER,100.0,0.0,0.0,0.0,0.007218,8,1,0,0.0
-weekly,2026-W52,3_stratum,Nissan|X-Trail e-POWER|HEV|USED|age_3y,Nissan | X-Trail e-POWER,100.0,0.0,0.0,0.0,0.001784,2,1,0,0.0
-weekly,2026-W52,3_stratum,Renault|Arkana E-Tech|HEV|USED|age_1y,Renault | Arkana E-Tech,100.0,0.0,0.0,0.0,0.01037,30,1,0,0.0
-weekly,2026-W52,3_stratum,Renault|Duster Hybrid|HEV|NEW|new_0km,Renault | Duster Hybrid,100.0,0.0,0.0,0.0,0.004336,2,1,0,0.0
-weekly,2026-W52,3_stratum,Renault|Duster Hybrid|HEV|USED|age_1y,Renault | Duster Hybrid,100.0,0.0,0.0,0.0,0.001474,12,1,0,0.0
-weekly,2026-W52,3_stratum,Renault|Kwid E-Tech|BEV|USED|age_1y,Renault | Kwid E-Tech,100.0,0.0,0.0,0.0,0.003262,4,1,0,0.0
-weekly,2026-W52,3_stratum,Renault|Megane E-Tech|BEV|USED|age_1y,Renault | Megane E-Tech,100.0,0.0,0.0,0.0,0.001332,4,1,0,0.0
-weekly,2026-W52,3_stratum,Renault|Zoe|BEV|USED|age_4y,Renault | Zoe,100.0,0.0,0.0,0.0,0.000791,1,1,0,0.0
-weekly,2026-W52,3_stratum,Suzuki|Fronx|HEV|NEW|new_0km,Suzuki | Fronx,100.0,0.0,0.0,0.0,0.05407,1,1,0,0.0
-weekly,2026-W52,3_stratum,Suzuki|Fronx|HEV|USED|age_1y,Suzuki | Fronx,100.0,0.0,0.0,0.0,0.019271,1,1,0,0.0
-weekly,2026-W52,3_stratum,Suzuki|Grand Vitara|HEV|USED|age_1y,Suzuki | Grand Vitara,100.0,0.0,0.0,0.0,0.000412,7,1,0,0.0
-weekly,2026-W52,3_stratum,Suzuki|Grand Vitara|HEV|USED|age_2y,Suzuki | Grand Vitara,100.0,0.0,0.0,0.0,0.000537,10,1,0,0.0
-weekly,2026-W52,3_stratum,Suzuki|Grand Vitara|HEV|USED|age_3y,Suzuki | Grand Vitara,100.0,0.0,0.0,0.0,0.000449,9,1,0,0.0
-weekly,2026-W52,3_stratum,Suzuki|S-Cross|HEV|NEW|new_0km,Suzuki | S-Cross,100.0,0.0,0.0,0.0,0.003847,2,1,0,0.0
-weekly,2026-W52,3_stratum,Suzuki|S-Cross|HEV|USED|age_1y,Suzuki | S-Cross,100.0,0.0,0.0,0.0,0.001098,6,1,0,0.0
-weekly,2026-W52,3_stratum,Suzuki|S-Cross|HEV|USED|age_2y,Suzuki | S-Cross,100.0,0.0,0.0,0.0,0.000166,1,1,0,0.0
-weekly,2026-W52,3_stratum,Suzuki|Swift|HEV|NEW|new_0km,Suzuki | Swift,100.0,0.0,0.0,0.0,0.047645,2,1,0,0.0
-weekly,2026-W52,3_stratum,Suzuki|Swift|HEV|USED|age_1y,Suzuki | Swift,100.0,0.0,0.0,0.0,0.003787,10,1,0,0.0
-weekly,2026-W52,3_stratum,Suzuki|Swift|HEV|USED|age_2y,Suzuki | Swift,100.0,0.0,0.0,0.0,0.003655,11,1,0,0.0
-weekly,2026-W52,3_stratum,Suzuki|Swift|HEV|USED|age_3y,Suzuki | Swift,100.0,0.0,0.0,0.0,0.00326,10,1,0,0.0
-weekly,2026-W52,3_stratum,Suzuki|Swift|HEV|USED|age_4y,Suzuki | Swift,100.0,0.0,0.0,0.0,0.003544,12,1,0,0.0
-weekly,2026-W52,3_stratum,Tesla|Model 3|BEV|USED|age_1y,Tesla | Model 3,100.0,0.0,0.0,0.0,0.001602,15,1,0,0.0
-weekly,2026-W52,3_stratum,Tesla|Model Y|BEV|NEW|new_0km,Tesla | Model Y,100.0,0.0,0.0,0.0,0.004995,3,1,0,0.0
-weekly,2026-W52,3_stratum,Tesla|Model Y|BEV|USED|age_1y,Tesla | Model Y,100.0,0.0,0.0,0.0,0.00182,17,1,0,0.0
-weekly,2026-W52,3_stratum,Toyota|Corolla Cross|HEV|NEW|new_0km,Toyota | Corolla Cross,100.0,0.0,0.0,0.0,0.236133,17,1,0,0.0
-weekly,2026-W52,3_stratum,Toyota|Corolla Cross|HEV|USED|age_1y,Toyota | Corolla Cross,100.0,0.0,0.0,0.0,0.023178,47,1,0,0.0
-weekly,2026-W52,3_stratum,Toyota|Corolla Cross|HEV|USED|age_2y,Toyota | Corolla Cross,100.0,0.0,0.0,0.0,0.01663,38,1,0,0.0
-weekly,2026-W52,3_stratum,Toyota|Corolla Cross|HEV|USED|age_3y,Toyota | Corolla Cross,100.0,0.0,0.0,0.0,0.01702,41,1,0,0.0
-weekly,2026-W52,3_stratum,Toyota|Corolla Cross|HEV|USED|age_4y,Toyota | Corolla Cross,100.0,0.0,0.0,0.0,0.012087,31,1,0,0.0
-weekly,2026-W52,3_stratum,Toyota|Corolla|HEV|NEW|new_0km,Toyota | Corolla,100.0,0.0,0.0,0.0,0.028808,5,1,0,0.0
-weekly,2026-W52,3_stratum,Toyota|Corolla|HEV|USED|age_1y,Toyota | Corolla,100.0,0.0,0.0,0.0,0.002024,26,1,0,0.0
-weekly,2026-W52,3_stratum,Toyota|Corolla|HEV|USED|age_2y,Toyota | Corolla,100.0,0.0,0.0,0.0,0.001597,23,1,0,0.0
-weekly,2026-W52,3_stratum,Toyota|Corolla|HEV|USED|age_3y,Toyota | Corolla,100.0,0.0,0.0,0.0,0.0017,27,1,0,0.0
-weekly,2026-W52,3_stratum,Toyota|Corolla|HEV|USED|age_4y,Toyota | Corolla,100.0,0.0,0.0,0.0,0.001205,20,1,0,0.0
-weekly,2026-W52,3_stratum,Toyota|Corolla|HEV|USED|age_5plus_y,Toyota | Corolla,100.0,0.0,0.0,0.0,0.00105,19,1,0,0.0
-weekly,2026-W52,3_stratum,Toyota|RAV4|HEV|NEW|new_0km,Toyota | RAV4,100.0,0.0,0.0,0.0,0.009573,34,1,0,0.0
-weekly,2026-W52,3_stratum,Toyota|RAV4|HEV|USED|age_1y,Toyota | RAV4,100.0,0.0,0.0,0.0,0.000452,6,1,0,0.0
-weekly,2026-W52,3_stratum,Toyota|RAV4|HEV|USED|age_2y,Toyota | RAV4,100.0,0.0,0.0,0.0,0.000428,8,1,0,0.0
-weekly,2026-W52,3_stratum,Toyota|RAV4|HEV|USED|age_3y,Toyota | RAV4,100.0,0.0,0.0,0.0,0.000273,5,1,0,0.0
-weekly,2026-W52,3_stratum,Toyota|RAV4|HEV|USED|age_4y,Toyota | RAV4,100.0,0.0,0.0,0.0,0.000618,13,1,0,0.0
-weekly,2026-W52,3_stratum,Toyota|RAV4|HEV|USED|age_5plus_y,Toyota | RAV4,100.0,0.0,0.0,0.0,0.000677,16,1,0,0.0
-weekly,2026-W52,3_stratum,Toyota|Yaris Cross|HEV|NEW|new_0km,Toyota | Yaris Cross,100.0,0.0,0.0,0.0,0.08265,4,1,0,0.0
-weekly,2026-W52,3_stratum,Toyota|Yaris Cross|HEV|USED|age_1y,Toyota | Yaris Cross,100.0,0.0,0.0,0.0,0.00755,11,1,0,0.0
-weekly,2026-W52,3_stratum,Toyota|Yaris Cross|HEV|USED|age_2y,Toyota | Yaris Cross,100.0,0.0,0.0,0.0,0.003717,6,1,0,0.0
-weekly,2026-W52,3_stratum,Toyota|Yaris Cross|HEV|USED|age_3y,Toyota | Yaris Cross,100.0,0.0,0.0,0.0,0.009273,15,1,0,0.0
-weekly,2026-W52,3_stratum,Toyota|Yaris Cross|HEV|USED|age_4y,Toyota | Yaris Cross,100.0,0.0,0.0,0.0,0.002435,4,1,0,0.0
-weekly,2026-W52,3_stratum,Toyota|bZ4X|BEV|NEW|new_0km,Toyota | bZ4X,100.0,0.0,0.0,0.0,0.008567,3,1,0,0.0
-weekly,2026-W52,3_stratum,Toyota|bZ4X|BEV|USED|age_3y,Toyota | bZ4X,100.0,0.0,0.0,0.0,0.002375,1,1,0,0.0
-weekly,2026-W52,3_stratum,Volvo|EX30|BEV|USED|age_1y,Volvo | EX30,100.0,0.0,0.0,0.0,0.008133,6,1,0,0.0
-weekly,2026-W52,3_stratum,Volvo|EX30|BEV|USED|age_2y,Volvo | EX30,100.0,0.0,0.0,0.0,0.00519,4,1,0,0.0
-weekly,2026-W52,3_stratum,Volvo|EX40|BEV|USED|age_4y,Volvo | EX40,100.0,0.0,0.0,0.0,0.00176,1,1,0,0.0
-weekly,2026-W52,3_stratum,Volvo|XC60 Recharge|PHEV|USED|age_1y,Volvo | XC60 Recharge,100.0,0.0,0.0,0.0,0.002203,2,1,0,0.0
-weekly,2026-W52,3_stratum,Volvo|XC60 Recharge|PHEV|USED|age_2y,Volvo | XC60 Recharge,100.0,0.0,0.0,0.0,0.00191,2,1,0,0.0
-weekly,2026-W52,3_stratum,Volvo|XC60 Recharge|PHEV|USED|age_3y,Volvo | XC60 Recharge,100.0,0.0,0.0,0.0,0.001784,2,1,0,0.0
-weekly,2026-W52,3_stratum,Volvo|XC60 Recharge|PHEV|USED|age_4y,Volvo | XC60 Recharge,100.0,0.0,0.0,0.0,0.002538,3,1,0,0.0
-weekly,2026-W52,3_stratum,Volvo|XC60 Recharge|PHEV|USED|age_5plus_y,Volvo | XC60 Recharge,100.0,0.0,0.0,0.0,0.001893,3,1,0,0.0
-weekly,2026-W52,3_stratum,Volvo|XC90 Recharge|PHEV|USED|age_2y,Volvo | XC90 Recharge,100.0,0.0,0.0,0.0,0.000598,1,1,0,0.0
-weekly,2026-W52,3_stratum,Volvo|XC90 Recharge|PHEV|USED|age_3y,Volvo | XC90 Recharge,100.0,0.0,0.0,0.0,0.000997,2,1,0,0.0
-weekly,2026-W52,3_stratum,Volvo|XC90 Recharge|PHEV|USED|age_4y,Volvo | XC90 Recharge,100.0,0.0,0.0,0.0,0.001122,3,1,0,0.0
-weekly,2026-W52,3_stratum,Volvo|XC90 Recharge|PHEV|USED|age_5plus_y,Volvo | XC90 Recharge,100.0,0.0,0.0,0.0,0.000316,1,1,0,0.0
-weekly,2026-W52,3_stratum,Zeekr|Zeekr X|BEV|USED|age_1y,Zeekr | Zeekr X,100.0,0.0,0.0,0.0,0.002231,2,1,0,0.0
+weekly,2026-W52,1_brand,Audi,ALL,100.0,0.0,0.0,0.0,0.002674,7,3,0,0.0
+weekly,2026-W52,1_brand,BMW,ALL,100.0,0.0,0.0,0.0,0.049948,19,6,0,0.0
+weekly,2026-W52,1_brand,BYD,ALL,100.0,0.0,0.0,0.0,0.128256,68,18,0,0.0
+weekly,2026-W52,1_brand,Chery,ALL,100.0,0.0,0.0,0.0,0.001507,5,1,0,0.0
+weekly,2026-W52,1_brand,Cupra,ALL,100.0,0.0,0.0,0.0,0.001665,15,2,0,0.0
+weekly,2026-W52,1_brand,Deepal,ALL,100.0,0.0,0.0,0.0,0.006512,4,2,0,0.0
+weekly,2026-W52,1_brand,Ford,ALL,100.0,0.0,0.0,0.0,0.008234,30,5,0,0.0
+weekly,2026-W52,1_brand,Hyundai,ALL,100.0,0.0,0.0,0.0,0.02673,21,7,0,0.0
+weekly,2026-W52,1_brand,Kia,ALL,100.0,0.0,0.0,0.0,0.037512,82,13,0,0.0
+weekly,2026-W52,1_brand,MG,ALL,100.0,0.0,0.0,0.0,0.001959,3,2,0,0.0
+weekly,2026-W52,1_brand,Mazda,ALL,100.0,0.0,0.0,0.0,0.070394,216,10,0,0.0
+weekly,2026-W52,1_brand,Mercedes-Benz,ALL,100.0,0.0,0.0,0.0,0.024229,152,11,0,0.0
+weekly,2026-W52,1_brand,Mini,ALL,100.0,0.0,0.0,0.0,0.001413,6,2,0,0.0
+weekly,2026-W52,1_brand,Nissan,ALL,100.0,0.0,0.0,0.0,0.017021,18,3,0,0.0
+weekly,2026-W52,1_brand,Renault,ALL,100.0,0.0,0.0,0.0,0.020445,53,6,0,0.0
+weekly,2026-W52,1_brand,Suzuki,ALL,100.0,0.0,0.0,0.0,0.114741,82,13,0,0.0
+weekly,2026-W52,1_brand,Tesla,ALL,100.0,0.0,0.0,0.0,0.033911,35,3,0,0.0
+weekly,2026-W52,1_brand,Toyota,ALL,100.0,0.0,0.0,0.0,0.422323,420,24,0,0.0
+weekly,2026-W52,1_brand,Volvo,ALL,100.0,0.0,0.0,0.0,0.028325,30,12,0,0.0
+weekly,2026-W52,1_brand,Zeekr,ALL,100.0,0.0,0.0,0.0,0.002202,2,1,0,0.0
+weekly,2026-W52,2_model,Audi | e-tron,Audi,100.0,0.0,0.0,0.0,0.002674,7,3,0,0.0
+weekly,2026-W52,2_model,BMW | iX1,BMW,100.0,0.0,0.0,0.0,0.04764,13,3,0,0.0
+weekly,2026-W52,2_model,BMW | iX3,BMW,100.0,0.0,0.0,0.0,0.002308,6,3,0,0.0
+weekly,2026-W52,2_model,BYD | Dolphin,BYD,100.0,0.0,0.0,0.0,0.000911,4,2,0,0.0
+weekly,2026-W52,2_model,BYD | Qin Plus DM-i,BYD,100.0,0.0,0.0,0.0,0.001139,3,2,0,0.0
+weekly,2026-W52,2_model,BYD | Seagull,BYD,100.0,0.0,0.0,0.0,0.019528,8,1,0,0.0
+weekly,2026-W52,2_model,BYD | Seal,BYD,100.0,0.0,0.0,0.0,0.001707,2,1,0,0.0
+weekly,2026-W52,2_model,BYD | Sealion 7,BYD,100.0,0.0,0.0,0.0,0.035321,7,2,0,0.0
+weekly,2026-W52,2_model,BYD | Song Plus DM-i,BYD,100.0,0.0,0.0,0.0,0.024679,17,4,0,0.0
+weekly,2026-W52,2_model,BYD | Song Pro DM-i,BYD,100.0,0.0,0.0,0.0,0.001624,4,2,0,0.0
+weekly,2026-W52,2_model,BYD | Yuan Plus,BYD,100.0,0.0,0.0,0.0,0.013061,7,3,0,0.0
+weekly,2026-W52,2_model,BYD | Yuan Up,BYD,100.0,0.0,0.0,0.0,0.030284,16,1,0,0.0
+weekly,2026-W52,2_model,Chery | E5,Chery,100.0,0.0,0.0,0.0,0.001507,5,1,0,0.0
+weekly,2026-W52,2_model,Cupra | Formentor Hybrid,Cupra,100.0,0.0,0.0,0.0,0.001665,15,2,0,0.0
+weekly,2026-W52,2_model,Deepal | S07 EREV,Deepal,100.0,0.0,0.0,0.0,0.006512,4,2,0,0.0
+weekly,2026-W52,2_model,Ford | Escape Hybrid,Ford,100.0,0.0,0.0,0.0,0.008234,30,5,0,0.0
+weekly,2026-W52,2_model,Hyundai | Kona Electric,Hyundai,100.0,0.0,0.0,0.0,0.001347,1,1,0,0.0
+weekly,2026-W52,2_model,Hyundai | Kona Hybrid,Hyundai,100.0,0.0,0.0,0.0,0.019278,7,4,0,0.0
+weekly,2026-W52,2_model,Hyundai | Tucson Hybrid,Hyundai,100.0,0.0,0.0,0.0,0.006105,13,2,0,0.0
+weekly,2026-W52,2_model,Kia | EV3,Kia,100.0,0.0,0.0,0.0,0.001429,3,1,0,0.0
+weekly,2026-W52,2_model,Kia | EV5,Kia,100.0,0.0,0.0,0.0,0.021104,19,1,0,0.0
+weekly,2026-W52,2_model,Kia | Niro,Kia,100.0,0.0,0.0,0.0,0.010157,30,4,0,0.0
+weekly,2026-W52,2_model,Kia | Sportage Hybrid,Kia,100.0,0.0,0.0,0.0,0.001483,12,2,0,0.0
+weekly,2026-W52,2_model,Kia | Stonic,Kia,100.0,0.0,0.0,0.0,0.00334,18,5,0,0.0
+weekly,2026-W52,2_model,MG | MG4,MG,100.0,0.0,0.0,0.0,0.000959,1,1,0,0.0
+weekly,2026-W52,2_model,MG | ZS EV,MG,100.0,0.0,0.0,0.0,0.001,2,1,0,0.0
+weekly,2026-W52,2_model,Mazda | CX-30,Mazda,100.0,0.0,0.0,0.0,0.053056,137,3,0,0.0
+weekly,2026-W52,2_model,Mazda | CX-60 MHEV,Mazda,100.0,0.0,0.0,0.0,0.002438,20,2,0,0.0
+weekly,2026-W52,2_model,Mazda | CX-90,Mazda,100.0,0.0,0.0,0.0,0.002674,13,2,0,0.0
+weekly,2026-W52,2_model,Mazda | Mazda 3,Mazda,100.0,0.0,0.0,0.0,0.012225,46,3,0,0.0
+weekly,2026-W52,2_model,Mercedes-Benz | Clase GLC Hybrid,Mercedes-Benz,100.0,0.0,0.0,0.0,0.010389,59,6,0,0.0
+weekly,2026-W52,2_model,Mercedes-Benz | Clase GLE Hybrid,Mercedes-Benz,100.0,0.0,0.0,0.0,0.01384,93,5,0,0.0
+weekly,2026-W52,2_model,Mini | Cooper SE,Mini,100.0,0.0,0.0,0.0,0.001413,6,2,0,0.0
+weekly,2026-W52,2_model,Nissan | X-Trail e-POWER,Nissan,100.0,0.0,0.0,0.0,0.017021,18,3,0,0.0
+weekly,2026-W52,2_model,Renault | Arkana E-Tech,Renault,100.0,0.0,0.0,0.0,0.010426,30,1,0,0.0
+weekly,2026-W52,2_model,Renault | Duster Hybrid,Renault,100.0,0.0,0.0,0.0,0.004701,14,2,0,0.0
+weekly,2026-W52,2_model,Renault | Kwid E-Tech,Renault,100.0,0.0,0.0,0.0,0.003221,4,1,0,0.0
+weekly,2026-W52,2_model,Renault | Megane E-Tech,Renault,100.0,0.0,0.0,0.0,0.001316,4,1,0,0.0
+weekly,2026-W52,2_model,Renault | Zoe,Renault,100.0,0.0,0.0,0.0,0.000781,1,1,0,0.0
+weekly,2026-W52,2_model,Suzuki | Fronx,Suzuki,100.0,0.0,0.0,0.0,0.059516,2,2,0,0.0
+weekly,2026-W52,2_model,Suzuki | Grand Vitara,Suzuki,100.0,0.0,0.0,0.0,0.001406,26,3,0,0.0
+weekly,2026-W52,2_model,Suzuki | S-Cross,Suzuki,100.0,0.0,0.0,0.0,0.004127,9,3,0,0.0
+weekly,2026-W52,2_model,Suzuki | Swift,Suzuki,100.0,0.0,0.0,0.0,0.049693,45,5,0,0.0
+weekly,2026-W52,2_model,Tesla | Model 3,Tesla,100.0,0.0,0.0,0.0,0.001582,15,1,0,0.0
+weekly,2026-W52,2_model,Tesla | Model Y,Tesla,100.0,0.0,0.0,0.0,0.032329,20,2,0,0.0
+weekly,2026-W52,2_model,Toyota | Corolla,Toyota,100.0,0.0,0.0,0.0,0.029004,120,6,0,0.0
+weekly,2026-W52,2_model,Toyota | Corolla Cross,Toyota,100.0,0.0,0.0,0.0,0.244588,174,5,0,0.0
+weekly,2026-W52,2_model,Toyota | RAV4,Toyota,100.0,0.0,0.0,0.0,0.009569,82,6,0,0.0
+weekly,2026-W52,2_model,Toyota | Yaris Cross,Toyota,100.0,0.0,0.0,0.0,0.084458,40,5,0,0.0
+weekly,2026-W52,2_model,Toyota | bZ4X,Toyota,100.0,0.0,0.0,0.0,0.054705,4,2,0,0.0
+weekly,2026-W52,2_model,Volvo | EX30,Volvo,100.0,0.0,0.0,0.0,0.013154,10,2,0,0.0
+weekly,2026-W52,2_model,Volvo | EX40,Volvo,100.0,0.0,0.0,0.0,0.001737,1,1,0,0.0
+weekly,2026-W52,2_model,Volvo | XC60 Recharge,Volvo,100.0,0.0,0.0,0.0,0.010384,12,5,0,0.0
+weekly,2026-W52,2_model,Volvo | XC90 Recharge,Volvo,100.0,0.0,0.0,0.0,0.00305,7,4,0,0.0
+weekly,2026-W52,2_model,Zeekr | Zeekr X,Zeekr,100.0,0.0,0.0,0.0,0.002202,2,1,0,0.0
+weekly,2026-W52,3_stratum,Audi|e-tron|BEV|USED|age_1y,Audi | e-tron,100.0,0.0,0.0,0.0,0.00042,1,1,0,0.0
+weekly,2026-W52,3_stratum,Audi|e-tron|BEV|USED|age_2y,Audi | e-tron,100.0,0.0,0.0,0.0,0.001025,2,1,0,0.0
+weekly,2026-W52,3_stratum,Audi|e-tron|BEV|USED|age_4y,Audi | e-tron,100.0,0.0,0.0,0.0,0.001229,4,1,0,0.0
+weekly,2026-W52,3_stratum,BMW|iX1|BEV|NEW|new_0km,BMW | iX1,100.0,0.0,0.0,0.0,0.045101,3,1,0,0.0
+weekly,2026-W52,3_stratum,BMW|iX1|BEV|USED|age_1y,BMW | iX1,100.0,0.0,0.0,0.0,0.001796,7,1,0,0.0
+weekly,2026-W52,3_stratum,BMW|iX1|BEV|USED|age_2y,BMW | iX1,100.0,0.0,0.0,0.0,0.000744,3,1,0,0.0
+weekly,2026-W52,3_stratum,BMW|iX3|BEV|USED|age_2y,BMW | iX3,100.0,0.0,0.0,0.0,0.001239,3,1,0,0.0
+weekly,2026-W52,3_stratum,BMW|iX3|BEV|USED|age_3y,BMW | iX3,100.0,0.0,0.0,0.0,0.000735,2,1,0,0.0
+weekly,2026-W52,3_stratum,BMW|iX3|BEV|USED|age_4y,BMW | iX3,100.0,0.0,0.0,0.0,0.000334,1,1,0,0.0
+weekly,2026-W52,3_stratum,BYD|Dolphin|BEV|USED|age_1y,BYD | Dolphin,100.0,0.0,0.0,0.0,0.000257,1,1,0,0.0
+weekly,2026-W52,3_stratum,BYD|Dolphin|BEV|USED|age_2y,BYD | Dolphin,100.0,0.0,0.0,0.0,0.000654,3,1,0,0.0
+weekly,2026-W52,3_stratum,BYD|Qin Plus DM-i|PHEV|USED|age_2y,BYD | Qin Plus DM-i,100.0,0.0,0.0,0.0,0.000368,1,1,0,0.0
+weekly,2026-W52,3_stratum,BYD|Qin Plus DM-i|PHEV|USED|age_3y,BYD | Qin Plus DM-i,100.0,0.0,0.0,0.0,0.000771,2,1,0,0.0
+weekly,2026-W52,3_stratum,BYD|Seagull|BEV|USED|age_1y,BYD | Seagull,100.0,0.0,0.0,0.0,0.019528,8,1,0,0.0
+weekly,2026-W52,3_stratum,BYD|Sealion 7|BEV|NEW|new_0km,BYD | Sealion 7,100.0,0.0,0.0,0.0,0.033278,1,1,0,0.0
+weekly,2026-W52,3_stratum,BYD|Sealion 7|BEV|USED|age_1y,BYD | Sealion 7,100.0,0.0,0.0,0.0,0.002044,6,1,0,0.0
+weekly,2026-W52,3_stratum,BYD|Seal|BEV|USED|age_2y,BYD | Seal,100.0,0.0,0.0,0.0,0.001707,2,1,0,0.0
+weekly,2026-W52,3_stratum,BYD|Song Plus DM-i|PHEV|USED|age_1y,BYD | Song Plus DM-i,100.0,0.0,0.0,0.0,0.00651,4,1,0,0.0
+weekly,2026-W52,3_stratum,BYD|Song Plus DM-i|PHEV|USED|age_2y,BYD | Song Plus DM-i,100.0,0.0,0.0,0.0,0.010271,7,1,0,0.0
+weekly,2026-W52,3_stratum,BYD|Song Plus DM-i|PHEV|USED|age_3y,BYD | Song Plus DM-i,100.0,0.0,0.0,0.0,0.002808,2,1,0,0.0
+weekly,2026-W52,3_stratum,BYD|Song Plus DM-i|PHEV|USED|age_4y,BYD | Song Plus DM-i,100.0,0.0,0.0,0.0,0.005091,4,1,0,0.0
+weekly,2026-W52,3_stratum,BYD|Song Pro DM-i|PHEV|USED|age_1y,BYD | Song Pro DM-i,100.0,0.0,0.0,0.0,0.001276,3,1,0,0.0
+weekly,2026-W52,3_stratum,BYD|Song Pro DM-i|PHEV|USED|age_4y,BYD | Song Pro DM-i,100.0,0.0,0.0,0.0,0.000348,1,1,0,0.0
+weekly,2026-W52,3_stratum,BYD|Yuan Plus|BEV|USED|age_1y,BYD | Yuan Plus,100.0,0.0,0.0,0.0,0.001967,1,1,0,0.0
+weekly,2026-W52,3_stratum,BYD|Yuan Plus|BEV|USED|age_2y,BYD | Yuan Plus,100.0,0.0,0.0,0.0,0.001925,1,1,0,0.0
+weekly,2026-W52,3_stratum,BYD|Yuan Plus|BEV|USED|age_3y,BYD | Yuan Plus,100.0,0.0,0.0,0.0,0.009169,5,1,0,0.0
+weekly,2026-W52,3_stratum,BYD|Yuan Up|BEV|USED|age_1y,BYD | Yuan Up,100.0,0.0,0.0,0.0,0.030284,16,1,0,0.0
+weekly,2026-W52,3_stratum,Chery|E5|BEV|USED|age_1y,Chery | E5,100.0,0.0,0.0,0.0,0.001507,5,1,0,0.0
+weekly,2026-W52,3_stratum,Cupra|Formentor Hybrid|HEV|USED|age_1y,Cupra | Formentor Hybrid,100.0,0.0,0.0,0.0,0.001225,11,1,0,0.0
+weekly,2026-W52,3_stratum,Cupra|Formentor Hybrid|HEV|USED|age_2y,Cupra | Formentor Hybrid,100.0,0.0,0.0,0.0,0.000439,4,1,0,0.0
+weekly,2026-W52,3_stratum,Deepal|S07 EREV|PHEV|NEW|new_0km,Deepal | S07 EREV,100.0,0.0,0.0,0.0,0.004581,1,1,0,0.0
+weekly,2026-W52,3_stratum,Deepal|S07 EREV|PHEV|USED|age_1y,Deepal | S07 EREV,100.0,0.0,0.0,0.0,0.001931,3,1,0,0.0
+weekly,2026-W52,3_stratum,Ford|Escape Hybrid|HEV|USED|age_1y,Ford | Escape Hybrid,100.0,0.0,0.0,0.0,0.001106,3,1,0,0.0
+weekly,2026-W52,3_stratum,Ford|Escape Hybrid|HEV|USED|age_2y,Ford | Escape Hybrid,100.0,0.0,0.0,0.0,0.001622,5,1,0,0.0
+weekly,2026-W52,3_stratum,Ford|Escape Hybrid|HEV|USED|age_3y,Ford | Escape Hybrid,100.0,0.0,0.0,0.0,0.001131,4,1,0,0.0
+weekly,2026-W52,3_stratum,Ford|Escape Hybrid|HEV|USED|age_4y,Ford | Escape Hybrid,100.0,0.0,0.0,0.0,0.001296,5,1,0,0.0
+weekly,2026-W52,3_stratum,Ford|Escape Hybrid|HEV|USED|age_5plus_y,Ford | Escape Hybrid,100.0,0.0,0.0,0.0,0.003078,13,1,0,0.0
+weekly,2026-W52,3_stratum,Hyundai|Kona Electric|BEV|USED|age_1y,Hyundai | Kona Electric,100.0,0.0,0.0,0.0,0.001347,1,1,0,0.0
+weekly,2026-W52,3_stratum,Hyundai|Kona Hybrid|HEV|NEW|new_0km,Hyundai | Kona Hybrid,100.0,0.0,0.0,0.0,0.013356,1,1,0,0.0
+weekly,2026-W52,3_stratum,Hyundai|Kona Hybrid|HEV|USED|age_1y,Hyundai | Kona Hybrid,100.0,0.0,0.0,0.0,0.003219,3,1,0,0.0
+weekly,2026-W52,3_stratum,Hyundai|Kona Hybrid|HEV|USED|age_2y,Hyundai | Kona Hybrid,100.0,0.0,0.0,0.0,0.001827,2,1,0,0.0
+weekly,2026-W52,3_stratum,Hyundai|Kona Hybrid|HEV|USED|age_3y,Hyundai | Kona Hybrid,100.0,0.0,0.0,0.0,0.000876,1,1,0,0.0
+weekly,2026-W52,3_stratum,Hyundai|Tucson Hybrid|HEV|NEW|new_0km,Hyundai | Tucson Hybrid,100.0,0.0,0.0,0.0,0.004096,1,1,0,0.0
+weekly,2026-W52,3_stratum,Hyundai|Tucson Hybrid|HEV|USED|age_1y,Hyundai | Tucson Hybrid,100.0,0.0,0.0,0.0,0.002008,12,1,0,0.0
+weekly,2026-W52,3_stratum,Kia|EV3|BEV|USED|age_1y,Kia | EV3,100.0,0.0,0.0,0.0,0.001429,3,1,0,0.0
+weekly,2026-W52,3_stratum,Kia|EV5|BEV|USED|age_1y,Kia | EV5,100.0,0.0,0.0,0.0,0.021104,19,1,0,0.0
+weekly,2026-W52,3_stratum,Kia|Niro|HEV|USED|age_1y,Kia | Niro,100.0,0.0,0.0,0.0,0.003483,8,1,0,0.0
+weekly,2026-W52,3_stratum,Kia|Niro|HEV|USED|age_3y,Kia | Niro,100.0,0.0,0.0,0.0,0.000727,2,1,0,0.0
+weekly,2026-W52,3_stratum,Kia|Niro|HEV|USED|age_4y,Kia | Niro,100.0,0.0,0.0,0.0,0.002387,7,1,0,0.0
+weekly,2026-W52,3_stratum,Kia|Niro|HEV|USED|age_5plus_y,Kia | Niro,100.0,0.0,0.0,0.0,0.00356,13,1,0,0.0
+weekly,2026-W52,3_stratum,Kia|Sportage Hybrid|HEV|USED|age_1y,Kia | Sportage Hybrid,100.0,0.0,0.0,0.0,0.000661,4,1,0,0.0
+weekly,2026-W52,3_stratum,Kia|Sportage Hybrid|HEV|USED|age_5plus_y,Kia | Sportage Hybrid,100.0,0.0,0.0,0.0,0.000822,8,1,0,0.0
+weekly,2026-W52,3_stratum,Kia|Stonic|HEV|NEW|new_0km,Kia | Stonic,100.0,0.0,0.0,0.0,0.002341,2,1,0,0.0
+weekly,2026-W52,3_stratum,Kia|Stonic|HEV|USED|age_1y,Kia | Stonic,100.0,0.0,0.0,0.0,0.000457,7,1,0,0.0
+weekly,2026-W52,3_stratum,Kia|Stonic|HEV|USED|age_2y,Kia | Stonic,100.0,0.0,0.0,0.0,6.5e-05,1,1,0,0.0
+weekly,2026-W52,3_stratum,Kia|Stonic|HEV|USED|age_3y,Kia | Stonic,100.0,0.0,0.0,0.0,0.000238,4,1,0,0.0
+weekly,2026-W52,3_stratum,Kia|Stonic|HEV|USED|age_4y,Kia | Stonic,100.0,0.0,0.0,0.0,0.00024,4,1,0,0.0
+weekly,2026-W52,3_stratum,MG|MG4|BEV|USED|age_1y,MG | MG4,100.0,0.0,0.0,0.0,0.000959,1,1,0,0.0
+weekly,2026-W52,3_stratum,MG|ZS EV|BEV|USED|age_2y,MG | ZS EV,100.0,0.0,0.0,0.0,0.001,2,1,0,0.0
+weekly,2026-W52,3_stratum,Mazda|CX-30|HEV|USED|age_1y,Mazda | CX-30,100.0,0.0,0.0,0.0,0.027515,68,1,0,0.0
+weekly,2026-W52,3_stratum,Mazda|CX-30|HEV|USED|age_2y,Mazda | CX-30,100.0,0.0,0.0,0.0,0.01223,32,1,0,0.0
+weekly,2026-W52,3_stratum,Mazda|CX-30|HEV|USED|age_3y,Mazda | CX-30,100.0,0.0,0.0,0.0,0.013311,37,1,0,0.0
+weekly,2026-W52,3_stratum,Mazda|CX-60 MHEV|HEV|USED|age_1y,Mazda | CX-60 MHEV,100.0,0.0,0.0,0.0,0.001532,12,1,0,0.0
+weekly,2026-W52,3_stratum,Mazda|CX-60 MHEV|HEV|USED|age_2y,Mazda | CX-60 MHEV,100.0,0.0,0.0,0.0,0.000906,8,1,0,0.0
+weekly,2026-W52,3_stratum,Mazda|CX-90|HEV|USED|age_1y,Mazda | CX-90,100.0,0.0,0.0,0.0,0.001293,6,1,0,0.0
+weekly,2026-W52,3_stratum,Mazda|CX-90|HEV|USED|age_2y,Mazda | CX-90,100.0,0.0,0.0,0.0,0.001381,7,1,0,0.0
+weekly,2026-W52,3_stratum,Mazda|Mazda 3|HEV|USED|age_1y,Mazda | Mazda 3,100.0,0.0,0.0,0.0,0.006546,23,1,0,0.0
+weekly,2026-W52,3_stratum,Mazda|Mazda 3|HEV|USED|age_2y,Mazda | Mazda 3,100.0,0.0,0.0,0.0,0.002318,9,1,0,0.0
+weekly,2026-W52,3_stratum,Mazda|Mazda 3|HEV|USED|age_3y,Mazda | Mazda 3,100.0,0.0,0.0,0.0,0.003361,14,1,0,0.0
+weekly,2026-W52,3_stratum,Mercedes-Benz|Clase GLC Hybrid|HEV|NEW|new_0km,Mercedes-Benz | Clase GLC Hybrid,100.0,0.0,0.0,0.0,0.007569,9,1,0,0.0
+weekly,2026-W52,3_stratum,Mercedes-Benz|Clase GLC Hybrid|HEV|USED|age_1y,Mercedes-Benz | Clase GLC Hybrid,100.0,0.0,0.0,0.0,0.001207,18,1,0,0.0
+weekly,2026-W52,3_stratum,Mercedes-Benz|Clase GLC Hybrid|HEV|USED|age_2y,Mercedes-Benz | Clase GLC Hybrid,100.0,0.0,0.0,0.0,0.000259,4,1,0,0.0
+weekly,2026-W52,3_stratum,Mercedes-Benz|Clase GLC Hybrid|HEV|USED|age_3y,Mercedes-Benz | Clase GLC Hybrid,100.0,0.0,0.0,0.0,0.000479,9,1,0,0.0
+weekly,2026-W52,3_stratum,Mercedes-Benz|Clase GLC Hybrid|HEV|USED|age_4y,Mercedes-Benz | Clase GLC Hybrid,100.0,0.0,0.0,0.0,0.000747,16,1,0,0.0
+weekly,2026-W52,3_stratum,Mercedes-Benz|Clase GLC Hybrid|HEV|USED|age_5plus_y,Mercedes-Benz | Clase GLC Hybrid,100.0,0.0,0.0,0.0,0.000128,3,1,0,0.0
+weekly,2026-W52,3_stratum,Mercedes-Benz|Clase GLE Hybrid|HEV|NEW|new_0km,Mercedes-Benz | Clase GLE Hybrid,100.0,0.0,0.0,0.0,0.01004,7,1,0,0.0
+weekly,2026-W52,3_stratum,Mercedes-Benz|Clase GLE Hybrid|HEV|USED|age_1y,Mercedes-Benz | Clase GLE Hybrid,100.0,0.0,0.0,0.0,0.000731,14,1,0,0.0
+weekly,2026-W52,3_stratum,Mercedes-Benz|Clase GLE Hybrid|HEV|USED|age_3y,Mercedes-Benz | Clase GLE Hybrid,100.0,0.0,0.0,0.0,0.001242,25,1,0,0.0
+weekly,2026-W52,3_stratum,Mercedes-Benz|Clase GLE Hybrid|HEV|USED|age_4y,Mercedes-Benz | Clase GLE Hybrid,100.0,0.0,0.0,0.0,0.001328,32,1,0,0.0
+weekly,2026-W52,3_stratum,Mercedes-Benz|Clase GLE Hybrid|HEV|USED|age_5plus_y,Mercedes-Benz | Clase GLE Hybrid,100.0,0.0,0.0,0.0,0.000498,15,1,0,0.0
+weekly,2026-W52,3_stratum,Mini|Cooper SE|BEV|USED|age_2y,Mini | Cooper SE,100.0,0.0,0.0,0.0,0.001213,5,1,0,0.0
+weekly,2026-W52,3_stratum,Mini|Cooper SE|BEV|USED|age_4y,Mini | Cooper SE,100.0,0.0,0.0,0.0,0.0002,1,1,0,0.0
+weekly,2026-W52,3_stratum,Nissan|X-Trail e-POWER|HEV|USED|age_1y,Nissan | X-Trail e-POWER,100.0,0.0,0.0,0.0,0.00797,8,1,0,0.0
+weekly,2026-W52,3_stratum,Nissan|X-Trail e-POWER|HEV|USED|age_2y,Nissan | X-Trail e-POWER,100.0,0.0,0.0,0.0,0.007257,8,1,0,0.0
+weekly,2026-W52,3_stratum,Nissan|X-Trail e-POWER|HEV|USED|age_3y,Nissan | X-Trail e-POWER,100.0,0.0,0.0,0.0,0.001793,2,1,0,0.0
+weekly,2026-W52,3_stratum,Renault|Arkana E-Tech|HEV|USED|age_1y,Renault | Arkana E-Tech,100.0,0.0,0.0,0.0,0.010426,30,1,0,0.0
+weekly,2026-W52,3_stratum,Renault|Duster Hybrid|HEV|NEW|new_0km,Renault | Duster Hybrid,100.0,0.0,0.0,0.0,0.003219,2,1,0,0.0
+weekly,2026-W52,3_stratum,Renault|Duster Hybrid|HEV|USED|age_1y,Renault | Duster Hybrid,100.0,0.0,0.0,0.0,0.001482,12,1,0,0.0
+weekly,2026-W52,3_stratum,Renault|Kwid E-Tech|BEV|USED|age_1y,Renault | Kwid E-Tech,100.0,0.0,0.0,0.0,0.003221,4,1,0,0.0
+weekly,2026-W52,3_stratum,Renault|Megane E-Tech|BEV|USED|age_1y,Renault | Megane E-Tech,100.0,0.0,0.0,0.0,0.001316,4,1,0,0.0
+weekly,2026-W52,3_stratum,Renault|Zoe|BEV|USED|age_4y,Renault | Zoe,100.0,0.0,0.0,0.0,0.000781,1,1,0,0.0
+weekly,2026-W52,3_stratum,Suzuki|Fronx|HEV|NEW|new_0km,Suzuki | Fronx,100.0,0.0,0.0,0.0,0.040141,1,1,0,0.0
+weekly,2026-W52,3_stratum,Suzuki|Fronx|HEV|USED|age_1y,Suzuki | Fronx,100.0,0.0,0.0,0.0,0.019374,1,1,0,0.0
+weekly,2026-W52,3_stratum,Suzuki|Grand Vitara|HEV|USED|age_1y,Suzuki | Grand Vitara,100.0,0.0,0.0,0.0,0.000415,7,1,0,0.0
+weekly,2026-W52,3_stratum,Suzuki|Grand Vitara|HEV|USED|age_2y,Suzuki | Grand Vitara,100.0,0.0,0.0,0.0,0.00054,10,1,0,0.0
+weekly,2026-W52,3_stratum,Suzuki|Grand Vitara|HEV|USED|age_3y,Suzuki | Grand Vitara,100.0,0.0,0.0,0.0,0.000452,9,1,0,0.0
+weekly,2026-W52,3_stratum,Suzuki|S-Cross|HEV|NEW|new_0km,Suzuki | S-Cross,100.0,0.0,0.0,0.0,0.002856,2,1,0,0.0
+weekly,2026-W52,3_stratum,Suzuki|S-Cross|HEV|USED|age_1y,Suzuki | S-Cross,100.0,0.0,0.0,0.0,0.001104,6,1,0,0.0
+weekly,2026-W52,3_stratum,Suzuki|S-Cross|HEV|USED|age_2y,Suzuki | S-Cross,100.0,0.0,0.0,0.0,0.000167,1,1,0,0.0
+weekly,2026-W52,3_stratum,Suzuki|Swift|HEV|NEW|new_0km,Suzuki | Swift,100.0,0.0,0.0,0.0,0.035371,2,1,0,0.0
+weekly,2026-W52,3_stratum,Suzuki|Swift|HEV|USED|age_1y,Suzuki | Swift,100.0,0.0,0.0,0.0,0.003807,10,1,0,0.0
+weekly,2026-W52,3_stratum,Suzuki|Swift|HEV|USED|age_2y,Suzuki | Swift,100.0,0.0,0.0,0.0,0.003674,11,1,0,0.0
+weekly,2026-W52,3_stratum,Suzuki|Swift|HEV|USED|age_3y,Suzuki | Swift,100.0,0.0,0.0,0.0,0.003278,10,1,0,0.0
+weekly,2026-W52,3_stratum,Suzuki|Swift|HEV|USED|age_4y,Suzuki | Swift,100.0,0.0,0.0,0.0,0.003563,12,1,0,0.0
+weekly,2026-W52,3_stratum,Tesla|Model 3|BEV|USED|age_1y,Tesla | Model 3,100.0,0.0,0.0,0.0,0.001582,15,1,0,0.0
+weekly,2026-W52,3_stratum,Tesla|Model Y|BEV|NEW|new_0km,Tesla | Model Y,100.0,0.0,0.0,0.0,0.030532,3,1,0,0.0
+weekly,2026-W52,3_stratum,Tesla|Model Y|BEV|USED|age_1y,Tesla | Model Y,100.0,0.0,0.0,0.0,0.001797,17,1,0,0.0
+weekly,2026-W52,3_stratum,Toyota|Corolla Cross|HEV|NEW|new_0km,Toyota | Corolla Cross,100.0,0.0,0.0,0.0,0.175303,17,1,0,0.0
+weekly,2026-W52,3_stratum,Toyota|Corolla Cross|HEV|USED|age_1y,Toyota | Corolla Cross,100.0,0.0,0.0,0.0,0.023302,47,1,0,0.0
+weekly,2026-W52,3_stratum,Toyota|Corolla Cross|HEV|USED|age_2y,Toyota | Corolla Cross,100.0,0.0,0.0,0.0,0.01672,38,1,0,0.0
+weekly,2026-W52,3_stratum,Toyota|Corolla Cross|HEV|USED|age_3y,Toyota | Corolla Cross,100.0,0.0,0.0,0.0,0.017111,41,1,0,0.0
+weekly,2026-W52,3_stratum,Toyota|Corolla Cross|HEV|USED|age_4y,Toyota | Corolla Cross,100.0,0.0,0.0,0.0,0.012152,31,1,0,0.0
+weekly,2026-W52,3_stratum,Toyota|Corolla|HEV|NEW|new_0km,Toyota | Corolla,100.0,0.0,0.0,0.0,0.021387,5,1,0,0.0
+weekly,2026-W52,3_stratum,Toyota|Corolla|HEV|USED|age_1y,Toyota | Corolla,100.0,0.0,0.0,0.0,0.002035,26,1,0,0.0
+weekly,2026-W52,3_stratum,Toyota|Corolla|HEV|USED|age_2y,Toyota | Corolla,100.0,0.0,0.0,0.0,0.001605,23,1,0,0.0
+weekly,2026-W52,3_stratum,Toyota|Corolla|HEV|USED|age_3y,Toyota | Corolla,100.0,0.0,0.0,0.0,0.001709,27,1,0,0.0
+weekly,2026-W52,3_stratum,Toyota|Corolla|HEV|USED|age_4y,Toyota | Corolla,100.0,0.0,0.0,0.0,0.001212,20,1,0,0.0
+weekly,2026-W52,3_stratum,Toyota|Corolla|HEV|USED|age_5plus_y,Toyota | Corolla,100.0,0.0,0.0,0.0,0.001056,19,1,0,0.0
+weekly,2026-W52,3_stratum,Toyota|RAV4|HEV|NEW|new_0km,Toyota | RAV4,100.0,0.0,0.0,0.0,0.007107,34,1,0,0.0
+weekly,2026-W52,3_stratum,Toyota|RAV4|HEV|USED|age_1y,Toyota | RAV4,100.0,0.0,0.0,0.0,0.000455,6,1,0,0.0
+weekly,2026-W52,3_stratum,Toyota|RAV4|HEV|USED|age_2y,Toyota | RAV4,100.0,0.0,0.0,0.0,0.00043,8,1,0,0.0
+weekly,2026-W52,3_stratum,Toyota|RAV4|HEV|USED|age_3y,Toyota | RAV4,100.0,0.0,0.0,0.0,0.000275,5,1,0,0.0
+weekly,2026-W52,3_stratum,Toyota|RAV4|HEV|USED|age_4y,Toyota | RAV4,100.0,0.0,0.0,0.0,0.000621,13,1,0,0.0
+weekly,2026-W52,3_stratum,Toyota|RAV4|HEV|USED|age_5plus_y,Toyota | RAV4,100.0,0.0,0.0,0.0,0.00068,16,1,0,0.0
+weekly,2026-W52,3_stratum,Toyota|Yaris Cross|HEV|NEW|new_0km,Toyota | Yaris Cross,100.0,0.0,0.0,0.0,0.061359,4,1,0,0.0
+weekly,2026-W52,3_stratum,Toyota|Yaris Cross|HEV|USED|age_1y,Toyota | Yaris Cross,100.0,0.0,0.0,0.0,0.007591,11,1,0,0.0
+weekly,2026-W52,3_stratum,Toyota|Yaris Cross|HEV|USED|age_2y,Toyota | Yaris Cross,100.0,0.0,0.0,0.0,0.003737,6,1,0,0.0
+weekly,2026-W52,3_stratum,Toyota|Yaris Cross|HEV|USED|age_3y,Toyota | Yaris Cross,100.0,0.0,0.0,0.0,0.009323,15,1,0,0.0
+weekly,2026-W52,3_stratum,Toyota|Yaris Cross|HEV|USED|age_4y,Toyota | Yaris Cross,100.0,0.0,0.0,0.0,0.002448,4,1,0,0.0
+weekly,2026-W52,3_stratum,Toyota|bZ4X|BEV|NEW|new_0km,Toyota | bZ4X,100.0,0.0,0.0,0.0,0.052361,3,1,0,0.0
+weekly,2026-W52,3_stratum,Toyota|bZ4X|BEV|USED|age_3y,Toyota | bZ4X,100.0,0.0,0.0,0.0,0.002344,1,1,0,0.0
+weekly,2026-W52,3_stratum,Volvo|EX30|BEV|USED|age_1y,Volvo | EX30,100.0,0.0,0.0,0.0,0.00803,6,1,0,0.0
+weekly,2026-W52,3_stratum,Volvo|EX30|BEV|USED|age_2y,Volvo | EX30,100.0,0.0,0.0,0.0,0.005124,4,1,0,0.0
+weekly,2026-W52,3_stratum,Volvo|EX40|BEV|USED|age_4y,Volvo | EX40,100.0,0.0,0.0,0.0,0.001737,1,1,0,0.0
+weekly,2026-W52,3_stratum,Volvo|XC60 Recharge|PHEV|USED|age_1y,Volvo | XC60 Recharge,100.0,0.0,0.0,0.0,0.002215,2,1,0,0.0
+weekly,2026-W52,3_stratum,Volvo|XC60 Recharge|PHEV|USED|age_2y,Volvo | XC60 Recharge,100.0,0.0,0.0,0.0,0.00192,2,1,0,0.0
+weekly,2026-W52,3_stratum,Volvo|XC60 Recharge|PHEV|USED|age_3y,Volvo | XC60 Recharge,100.0,0.0,0.0,0.0,0.001794,2,1,0,0.0
+weekly,2026-W52,3_stratum,Volvo|XC60 Recharge|PHEV|USED|age_4y,Volvo | XC60 Recharge,100.0,0.0,0.0,0.0,0.002551,3,1,0,0.0
+weekly,2026-W52,3_stratum,Volvo|XC60 Recharge|PHEV|USED|age_5plus_y,Volvo | XC60 Recharge,100.0,0.0,0.0,0.0,0.001904,3,1,0,0.0
+weekly,2026-W52,3_stratum,Volvo|XC90 Recharge|PHEV|USED|age_2y,Volvo | XC90 Recharge,100.0,0.0,0.0,0.0,0.000601,1,1,0,0.0
+weekly,2026-W52,3_stratum,Volvo|XC90 Recharge|PHEV|USED|age_3y,Volvo | XC90 Recharge,100.0,0.0,0.0,0.0,0.001003,2,1,0,0.0
+weekly,2026-W52,3_stratum,Volvo|XC90 Recharge|PHEV|USED|age_4y,Volvo | XC90 Recharge,100.0,0.0,0.0,0.0,0.001128,3,1,0,0.0
+weekly,2026-W52,3_stratum,Volvo|XC90 Recharge|PHEV|USED|age_5plus_y,Volvo | XC90 Recharge,100.0,0.0,0.0,0.0,0.000318,1,1,0,0.0
+weekly,2026-W52,3_stratum,Zeekr|Zeekr X|BEV|USED|age_1y,Zeekr | Zeekr X,100.0,0.0,0.0,0.0,0.002202,2,1,0,0.0
 weekly,2026-W52,parallel_condition,NEW,ALL,100.0,0.0,0.0,0.0,0.55,98,18,0,0.0
 weekly,2026-W52,parallel_condition,USED,ALL,100.0,0.0,0.0,0.0,0.45,1170,126,0,0.0
-weekly,2026-W52,parallel_hybrid_subtype,BEV,ALL,100.0,0.0,0.0,0.0,0.160034,168,39,0,0.0
-weekly,2026-W52,parallel_hybrid_subtype,FULL_HEV,ALL,100.0,0.0,0.0,0.0,0.527171,526,42,0,0.0
-weekly,2026-W52,parallel_hybrid_subtype,MHEV,ALL,100.0,0.0,0.0,0.0,0.264046,527,44,0,0.0
-weekly,2026-W52,parallel_hybrid_subtype,PHEV,ALL,100.0,0.0,0.0,0.0,0.048749,47,19,0,0.0
-weekly,2026-W52,parallel_powertrain,BEV,ALL,100.0,0.0,0.0,0.0,0.160034,168,39,0,0.0
-weekly,2026-W52,parallel_powertrain,HEV,ALL,100.0,0.0,0.0,0.0,0.791217,1053,86,0,0.0
-weekly,2026-W52,parallel_powertrain,PHEV,ALL,100.0,0.0,0.0,0.0,0.048749,47,19,0,0.0
+weekly,2026-W52,parallel_hybrid_subtype,BEV,ALL,100.0,0.0,0.0,0.0,0.293222,168,39,0,0.0
+weekly,2026-W52,parallel_hybrid_subtype,FULL_HEV,ALL,100.0,0.0,0.0,0.0,0.429894,526,42,0,0.0
+weekly,2026-W52,parallel_hybrid_subtype,MHEV,ALL,100.0,0.0,0.0,0.0,0.229496,527,44,0,0.0
+weekly,2026-W52,parallel_hybrid_subtype,PHEV,ALL,100.0,0.0,0.0,0.0,0.047388,47,19,0,0.0
+weekly,2026-W52,parallel_powertrain,BEV,ALL,100.0,0.0,0.0,0.0,0.293222,168,39,0,0.0
+weekly,2026-W52,parallel_powertrain,HEV,ALL,100.0,0.0,0.0,0.0,0.65939,1053,86,0,0.0
+weekly,2026-W52,parallel_powertrain,PHEV,ALL,100.0,0.0,0.0,0.0,0.047388,47,19,0,0.0
 monthly,2026-12,0_headline,ALL,,100.0,0.0,0.0,0.0,1.0,1268,144,0,0.0
-monthly,2026-12,1_brand,Audi,ALL,100.0,0.0,0.0,0.0,0.002708,7,3,0,0.0
-monthly,2026-12,1_brand,BMW,ALL,100.0,0.0,0.0,0.0,0.012289,19,6,0,0.0
-monthly,2026-12,1_brand,BYD,ALL,100.0,0.0,0.0,0.0,0.101145,68,18,0,0.0
-monthly,2026-12,1_brand,Chery,ALL,100.0,0.0,0.0,0.0,0.001526,5,1,0,0.0
-monthly,2026-12,1_brand,Cupra,ALL,100.0,0.0,0.0,0.0,0.001656,15,2,0,0.0
-monthly,2026-12,1_brand,Deepal,ALL,100.0,0.0,0.0,0.0,0.008092,4,2,0,0.0
-monthly,2026-12,1_brand,Ford,ALL,100.0,0.0,0.0,0.0,0.00819,30,5,0,0.0
-monthly,2026-12,1_brand,Hyundai,ALL,100.0,0.0,0.0,0.0,0.032761,21,7,0,0.0
-monthly,2026-12,1_brand,Kia,ALL,100.0,0.0,0.0,0.0,0.038547,82,13,0,0.0
-monthly,2026-12,1_brand,MG,ALL,100.0,0.0,0.0,0.0,0.001984,3,2,0,0.0
-monthly,2026-12,1_brand,Mazda,ALL,100.0,0.0,0.0,0.0,0.070018,216,10,0,0.0
-monthly,2026-12,1_brand,Mercedes-Benz,ALL,100.0,0.0,0.0,0.0,0.030304,152,11,0,0.0
-monthly,2026-12,1_brand,Mini,ALL,100.0,0.0,0.0,0.0,0.001431,6,2,0,0.0
-monthly,2026-12,1_brand,Nissan,ALL,100.0,0.0,0.0,0.0,0.01693,18,3,0,0.0
-monthly,2026-12,1_brand,Renault,ALL,100.0,0.0,0.0,0.0,0.021566,53,6,0,0.0
-monthly,2026-12,1_brand,Suzuki,ALL,100.0,0.0,0.0,0.0,0.141741,82,13,0,0.0
-monthly,2026-12,1_brand,Tesla,ALL,100.0,0.0,0.0,0.0,0.008417,35,3,0,0.0
-monthly,2026-12,1_brand,Toyota,ALL,100.0,0.0,0.0,0.0,0.47002,420,24,0,0.0
-monthly,2026-12,1_brand,Volvo,ALL,100.0,0.0,0.0,0.0,0.028444,30,12,0,0.0
-monthly,2026-12,1_brand,Zeekr,ALL,100.0,0.0,0.0,0.0,0.002231,2,1,0,0.0
-monthly,2026-12,2_model,Audi | e-tron,Audi,100.0,0.0,0.0,0.0,0.002708,7,3,0,0.0
-monthly,2026-12,2_model,BMW | iX1,BMW,100.0,0.0,0.0,0.0,0.009951,13,3,0,0.0
-monthly,2026-12,2_model,BMW | iX3,BMW,100.0,0.0,0.0,0.0,0.002338,6,3,0,0.0
-monthly,2026-12,2_model,BYD | Dolphin,BYD,100.0,0.0,0.0,0.0,0.000923,4,2,0,0.0
-monthly,2026-12,2_model,BYD | Qin Plus DM-i,BYD,100.0,0.0,0.0,0.0,0.001133,3,2,0,0.0
-monthly,2026-12,2_model,BYD | Seagull,BYD,100.0,0.0,0.0,0.0,0.01978,8,1,0,0.0
-monthly,2026-12,2_model,BYD | Seal,BYD,100.0,0.0,0.0,0.0,0.001729,2,1,0,0.0
-monthly,2026-12,2_model,BYD | Sealion 7,BYD,100.0,0.0,0.0,0.0,0.007514,7,2,0,0.0
-monthly,2026-12,2_model,BYD | Song Plus DM-i,BYD,100.0,0.0,0.0,0.0,0.024547,17,4,0,0.0
-monthly,2026-12,2_model,BYD | Song Pro DM-i,BYD,100.0,0.0,0.0,0.0,0.001616,4,2,0,0.0
-monthly,2026-12,2_model,BYD | Yuan Plus,BYD,100.0,0.0,0.0,0.0,0.013229,7,3,0,0.0
-monthly,2026-12,2_model,BYD | Yuan Up,BYD,100.0,0.0,0.0,0.0,0.030674,16,1,0,0.0
-monthly,2026-12,2_model,Chery | E5,Chery,100.0,0.0,0.0,0.0,0.001526,5,1,0,0.0
-monthly,2026-12,2_model,Cupra | Formentor Hybrid,Cupra,100.0,0.0,0.0,0.0,0.001656,15,2,0,0.0
-monthly,2026-12,2_model,Deepal | S07 EREV,Deepal,100.0,0.0,0.0,0.0,0.008092,4,2,0,0.0
-monthly,2026-12,2_model,Ford | Escape Hybrid,Ford,100.0,0.0,0.0,0.0,0.00819,30,5,0,0.0
-monthly,2026-12,2_model,Hyundai | Kona Electric,Hyundai,100.0,0.0,0.0,0.0,0.001365,1,1,0,0.0
-monthly,2026-12,2_model,Hyundai | Kona Hybrid,Hyundai,100.0,0.0,0.0,0.0,0.023881,7,4,0,0.0
-monthly,2026-12,2_model,Hyundai | Tucson Hybrid,Hyundai,100.0,0.0,0.0,0.0,0.007515,13,2,0,0.0
-monthly,2026-12,2_model,Kia | EV3,Kia,100.0,0.0,0.0,0.0,0.001448,3,1,0,0.0
-monthly,2026-12,2_model,Kia | EV5,Kia,100.0,0.0,0.0,0.0,0.021375,19,1,0,0.0
-monthly,2026-12,2_model,Kia | Niro,Kia,100.0,0.0,0.0,0.0,0.010102,30,4,0,0.0
-monthly,2026-12,2_model,Kia | Sportage Hybrid,Kia,100.0,0.0,0.0,0.0,0.001475,12,2,0,0.0
-monthly,2026-12,2_model,Kia | Stonic,Kia,100.0,0.0,0.0,0.0,0.004147,18,5,0,0.0
-monthly,2026-12,2_model,MG | MG4,MG,100.0,0.0,0.0,0.0,0.000972,1,1,0,0.0
-monthly,2026-12,2_model,MG | ZS EV,MG,100.0,0.0,0.0,0.0,0.001013,2,1,0,0.0
-monthly,2026-12,2_model,Mazda | CX-30,Mazda,100.0,0.0,0.0,0.0,0.052773,137,3,0,0.0
-monthly,2026-12,2_model,Mazda | CX-60 MHEV,Mazda,100.0,0.0,0.0,0.0,0.002425,20,2,0,0.0
-monthly,2026-12,2_model,Mazda | CX-90,Mazda,100.0,0.0,0.0,0.0,0.00266,13,2,0,0.0
-monthly,2026-12,2_model,Mazda | Mazda 3,Mazda,100.0,0.0,0.0,0.0,0.01216,46,3,0,0.0
-monthly,2026-12,2_model,Mercedes-Benz | Clase GLC Hybrid,Mercedes-Benz,100.0,0.0,0.0,0.0,0.013001,59,6,0,0.0
-monthly,2026-12,2_model,Mercedes-Benz | Clase GLE Hybrid,Mercedes-Benz,100.0,0.0,0.0,0.0,0.017304,93,5,0,0.0
-monthly,2026-12,2_model,Mini | Cooper SE,Mini,100.0,0.0,0.0,0.0,0.001431,6,2,0,0.0
-monthly,2026-12,2_model,Nissan | X-Trail e-POWER,Nissan,100.0,0.0,0.0,0.0,0.01693,18,3,0,0.0
-monthly,2026-12,2_model,Renault | Arkana E-Tech,Renault,100.0,0.0,0.0,0.0,0.01037,30,1,0,0.0
-monthly,2026-12,2_model,Renault | Duster Hybrid,Renault,100.0,0.0,0.0,0.0,0.00581,14,2,0,0.0
-monthly,2026-12,2_model,Renault | Kwid E-Tech,Renault,100.0,0.0,0.0,0.0,0.003262,4,1,0,0.0
-monthly,2026-12,2_model,Renault | Megane E-Tech,Renault,100.0,0.0,0.0,0.0,0.001332,4,1,0,0.0
-monthly,2026-12,2_model,Renault | Zoe,Renault,100.0,0.0,0.0,0.0,0.000791,1,1,0,0.0
-monthly,2026-12,2_model,Suzuki | Fronx,Suzuki,100.0,0.0,0.0,0.0,0.073341,2,2,0,0.0
-monthly,2026-12,2_model,Suzuki | Grand Vitara,Suzuki,100.0,0.0,0.0,0.0,0.001398,26,3,0,0.0
-monthly,2026-12,2_model,Suzuki | S-Cross,Suzuki,100.0,0.0,0.0,0.0,0.005111,9,3,0,0.0
-monthly,2026-12,2_model,Suzuki | Swift,Suzuki,100.0,0.0,0.0,0.0,0.061891,45,5,0,0.0
-monthly,2026-12,2_model,Tesla | Model 3,Tesla,100.0,0.0,0.0,0.0,0.001602,15,1,0,0.0
-monthly,2026-12,2_model,Tesla | Model Y,Tesla,100.0,0.0,0.0,0.0,0.006815,20,2,0,0.0
-monthly,2026-12,2_model,Toyota | Corolla,Toyota,100.0,0.0,0.0,0.0,0.036384,120,6,0,0.0
-monthly,2026-12,2_model,Toyota | Corolla Cross,Toyota,100.0,0.0,0.0,0.0,0.305047,174,5,0,0.0
-monthly,2026-12,2_model,Toyota | RAV4,Toyota,100.0,0.0,0.0,0.0,0.012022,82,6,0,0.0
-monthly,2026-12,2_model,Toyota | Yaris Cross,Toyota,100.0,0.0,0.0,0.0,0.105626,40,5,0,0.0
-monthly,2026-12,2_model,Toyota | bZ4X,Toyota,100.0,0.0,0.0,0.0,0.010941,4,2,0,0.0
-monthly,2026-12,2_model,Volvo | EX30,Volvo,100.0,0.0,0.0,0.0,0.013323,10,2,0,0.0
-monthly,2026-12,2_model,Volvo | EX40,Volvo,100.0,0.0,0.0,0.0,0.00176,1,1,0,0.0
-monthly,2026-12,2_model,Volvo | XC60 Recharge,Volvo,100.0,0.0,0.0,0.0,0.010328,12,5,0,0.0
-monthly,2026-12,2_model,Volvo | XC90 Recharge,Volvo,100.0,0.0,0.0,0.0,0.003034,7,4,0,0.0
-monthly,2026-12,2_model,Zeekr | Zeekr X,Zeekr,100.0,0.0,0.0,0.0,0.002231,2,1,0,0.0
-monthly,2026-12,3_stratum,Audi|e-tron|BEV|USED|age_1y,Audi | e-tron,100.0,0.0,0.0,0.0,0.000426,1,1,0,0.0
-monthly,2026-12,3_stratum,Audi|e-tron|BEV|USED|age_2y,Audi | e-tron,100.0,0.0,0.0,0.0,0.001038,2,1,0,0.0
-monthly,2026-12,3_stratum,Audi|e-tron|BEV|USED|age_4y,Audi | e-tron,100.0,0.0,0.0,0.0,0.001244,4,1,0,0.0
-monthly,2026-12,3_stratum,BMW|iX1|BEV|NEW|new_0km,BMW | iX1,100.0,0.0,0.0,0.0,0.007379,3,1,0,0.0
-monthly,2026-12,3_stratum,BMW|iX1|BEV|USED|age_1y,BMW | iX1,100.0,0.0,0.0,0.0,0.001819,7,1,0,0.0
-monthly,2026-12,3_stratum,BMW|iX1|BEV|USED|age_2y,BMW | iX1,100.0,0.0,0.0,0.0,0.000753,3,1,0,0.0
-monthly,2026-12,3_stratum,BMW|iX3|BEV|USED|age_2y,BMW | iX3,100.0,0.0,0.0,0.0,0.001255,3,1,0,0.0
-monthly,2026-12,3_stratum,BMW|iX3|BEV|USED|age_3y,BMW | iX3,100.0,0.0,0.0,0.0,0.000744,2,1,0,0.0
-monthly,2026-12,3_stratum,BMW|iX3|BEV|USED|age_4y,BMW | iX3,100.0,0.0,0.0,0.0,0.000338,1,1,0,0.0
-monthly,2026-12,3_stratum,BYD|Dolphin|BEV|USED|age_1y,BYD | Dolphin,100.0,0.0,0.0,0.0,0.00026,1,1,0,0.0
-monthly,2026-12,3_stratum,BYD|Dolphin|BEV|USED|age_2y,BYD | Dolphin,100.0,0.0,0.0,0.0,0.000663,3,1,0,0.0
-monthly,2026-12,3_stratum,BYD|Qin Plus DM-i|PHEV|USED|age_2y,BYD | Qin Plus DM-i,100.0,0.0,0.0,0.0,0.000366,1,1,0,0.0
-monthly,2026-12,3_stratum,BYD|Qin Plus DM-i|PHEV|USED|age_3y,BYD | Qin Plus DM-i,100.0,0.0,0.0,0.0,0.000766,2,1,0,0.0
-monthly,2026-12,3_stratum,BYD|Seagull|BEV|USED|age_1y,BYD | Seagull,100.0,0.0,0.0,0.0,0.01978,8,1,0,0.0
-monthly,2026-12,3_stratum,BYD|Sealion 7|BEV|NEW|new_0km,BYD | Sealion 7,100.0,0.0,0.0,0.0,0.005445,1,1,0,0.0
-monthly,2026-12,3_stratum,BYD|Sealion 7|BEV|USED|age_1y,BYD | Sealion 7,100.0,0.0,0.0,0.0,0.00207,6,1,0,0.0
-monthly,2026-12,3_stratum,BYD|Seal|BEV|USED|age_2y,BYD | Seal,100.0,0.0,0.0,0.0,0.001729,2,1,0,0.0
-monthly,2026-12,3_stratum,BYD|Song Plus DM-i|PHEV|USED|age_1y,BYD | Song Plus DM-i,100.0,0.0,0.0,0.0,0.006475,4,1,0,0.0
-monthly,2026-12,3_stratum,BYD|Song Plus DM-i|PHEV|USED|age_2y,BYD | Song Plus DM-i,100.0,0.0,0.0,0.0,0.010216,7,1,0,0.0
-monthly,2026-12,3_stratum,BYD|Song Plus DM-i|PHEV|USED|age_3y,BYD | Song Plus DM-i,100.0,0.0,0.0,0.0,0.002793,2,1,0,0.0
-monthly,2026-12,3_stratum,BYD|Song Plus DM-i|PHEV|USED|age_4y,BYD | Song Plus DM-i,100.0,0.0,0.0,0.0,0.005064,4,1,0,0.0
-monthly,2026-12,3_stratum,BYD|Song Pro DM-i|PHEV|USED|age_1y,BYD | Song Pro DM-i,100.0,0.0,0.0,0.0,0.001269,3,1,0,0.0
-monthly,2026-12,3_stratum,BYD|Song Pro DM-i|PHEV|USED|age_4y,BYD | Song Pro DM-i,100.0,0.0,0.0,0.0,0.000347,1,1,0,0.0
-monthly,2026-12,3_stratum,BYD|Yuan Plus|BEV|USED|age_1y,BYD | Yuan Plus,100.0,0.0,0.0,0.0,0.001992,1,1,0,0.0
-monthly,2026-12,3_stratum,BYD|Yuan Plus|BEV|USED|age_2y,BYD | Yuan Plus,100.0,0.0,0.0,0.0,0.00195,1,1,0,0.0
-monthly,2026-12,3_stratum,BYD|Yuan Plus|BEV|USED|age_3y,BYD | Yuan Plus,100.0,0.0,0.0,0.0,0.009287,5,1,0,0.0
-monthly,2026-12,3_stratum,BYD|Yuan Up|BEV|USED|age_1y,BYD | Yuan Up,100.0,0.0,0.0,0.0,0.030674,16,1,0,0.0
-monthly,2026-12,3_stratum,Chery|E5|BEV|USED|age_1y,Chery | E5,100.0,0.0,0.0,0.0,0.001526,5,1,0,0.0
-monthly,2026-12,3_stratum,Cupra|Formentor Hybrid|HEV|USED|age_1y,Cupra | Formentor Hybrid,100.0,0.0,0.0,0.0,0.001219,11,1,0,0.0
-monthly,2026-12,3_stratum,Cupra|Formentor Hybrid|HEV|USED|age_2y,Cupra | Formentor Hybrid,100.0,0.0,0.0,0.0,0.000437,4,1,0,0.0
-monthly,2026-12,3_stratum,Deepal|S07 EREV|PHEV|NEW|new_0km,Deepal | S07 EREV,100.0,0.0,0.0,0.0,0.006171,1,1,0,0.0
-monthly,2026-12,3_stratum,Deepal|S07 EREV|PHEV|USED|age_1y,Deepal | S07 EREV,100.0,0.0,0.0,0.0,0.001921,3,1,0,0.0
-monthly,2026-12,3_stratum,Ford|Escape Hybrid|HEV|USED|age_1y,Ford | Escape Hybrid,100.0,0.0,0.0,0.0,0.001101,3,1,0,0.0
-monthly,2026-12,3_stratum,Ford|Escape Hybrid|HEV|USED|age_2y,Ford | Escape Hybrid,100.0,0.0,0.0,0.0,0.001614,5,1,0,0.0
-monthly,2026-12,3_stratum,Ford|Escape Hybrid|HEV|USED|age_3y,Ford | Escape Hybrid,100.0,0.0,0.0,0.0,0.001125,4,1,0,0.0
-monthly,2026-12,3_stratum,Ford|Escape Hybrid|HEV|USED|age_4y,Ford | Escape Hybrid,100.0,0.0,0.0,0.0,0.001289,5,1,0,0.0
-monthly,2026-12,3_stratum,Ford|Escape Hybrid|HEV|USED|age_5plus_y,Ford | Escape Hybrid,100.0,0.0,0.0,0.0,0.003062,13,1,0,0.0
-monthly,2026-12,3_stratum,Hyundai|Kona Electric|BEV|USED|age_1y,Hyundai | Kona Electric,100.0,0.0,0.0,0.0,0.001365,1,1,0,0.0
-monthly,2026-12,3_stratum,Hyundai|Kona Hybrid|HEV|NEW|new_0km,Hyundai | Kona Hybrid,100.0,0.0,0.0,0.0,0.01799,1,1,0,0.0
-monthly,2026-12,3_stratum,Hyundai|Kona Hybrid|HEV|USED|age_1y,Hyundai | Kona Hybrid,100.0,0.0,0.0,0.0,0.003202,3,1,0,0.0
-monthly,2026-12,3_stratum,Hyundai|Kona Hybrid|HEV|USED|age_2y,Hyundai | Kona Hybrid,100.0,0.0,0.0,0.0,0.001817,2,1,0,0.0
-monthly,2026-12,3_stratum,Hyundai|Kona Hybrid|HEV|USED|age_3y,Hyundai | Kona Hybrid,100.0,0.0,0.0,0.0,0.000871,1,1,0,0.0
-monthly,2026-12,3_stratum,Hyundai|Tucson Hybrid|HEV|NEW|new_0km,Hyundai | Tucson Hybrid,100.0,0.0,0.0,0.0,0.005517,1,1,0,0.0
-monthly,2026-12,3_stratum,Hyundai|Tucson Hybrid|HEV|USED|age_1y,Hyundai | Tucson Hybrid,100.0,0.0,0.0,0.0,0.001998,12,1,0,0.0
-monthly,2026-12,3_stratum,Kia|EV3|BEV|USED|age_1y,Kia | EV3,100.0,0.0,0.0,0.0,0.001448,3,1,0,0.0
-monthly,2026-12,3_stratum,Kia|EV5|BEV|USED|age_1y,Kia | EV5,100.0,0.0,0.0,0.0,0.021375,19,1,0,0.0
-monthly,2026-12,3_stratum,Kia|Niro|HEV|USED|age_1y,Kia | Niro,100.0,0.0,0.0,0.0,0.003464,8,1,0,0.0
-monthly,2026-12,3_stratum,Kia|Niro|HEV|USED|age_3y,Kia | Niro,100.0,0.0,0.0,0.0,0.000723,2,1,0,0.0
-monthly,2026-12,3_stratum,Kia|Niro|HEV|USED|age_4y,Kia | Niro,100.0,0.0,0.0,0.0,0.002374,7,1,0,0.0
-monthly,2026-12,3_stratum,Kia|Niro|HEV|USED|age_5plus_y,Kia | Niro,100.0,0.0,0.0,0.0,0.003541,13,1,0,0.0
-monthly,2026-12,3_stratum,Kia|Sportage Hybrid|HEV|USED|age_1y,Kia | Sportage Hybrid,100.0,0.0,0.0,0.0,0.000657,4,1,0,0.0
-monthly,2026-12,3_stratum,Kia|Sportage Hybrid|HEV|USED|age_5plus_y,Kia | Sportage Hybrid,100.0,0.0,0.0,0.0,0.000817,8,1,0,0.0
-monthly,2026-12,3_stratum,Kia|Stonic|HEV|NEW|new_0km,Kia | Stonic,100.0,0.0,0.0,0.0,0.003153,2,1,0,0.0
-monthly,2026-12,3_stratum,Kia|Stonic|HEV|USED|age_1y,Kia | Stonic,100.0,0.0,0.0,0.0,0.000454,7,1,0,0.0
-monthly,2026-12,3_stratum,Kia|Stonic|HEV|USED|age_2y,Kia | Stonic,100.0,0.0,0.0,0.0,6.4e-05,1,1,0,0.0
-monthly,2026-12,3_stratum,Kia|Stonic|HEV|USED|age_3y,Kia | Stonic,100.0,0.0,0.0,0.0,0.000237,4,1,0,0.0
-monthly,2026-12,3_stratum,Kia|Stonic|HEV|USED|age_4y,Kia | Stonic,100.0,0.0,0.0,0.0,0.000239,4,1,0,0.0
-monthly,2026-12,3_stratum,MG|MG4|BEV|USED|age_1y,MG | MG4,100.0,0.0,0.0,0.0,0.000972,1,1,0,0.0
-monthly,2026-12,3_stratum,MG|ZS EV|BEV|USED|age_2y,MG | ZS EV,100.0,0.0,0.0,0.0,0.001013,2,1,0,0.0
-monthly,2026-12,3_stratum,Mazda|CX-30|HEV|USED|age_1y,Mazda | CX-30,100.0,0.0,0.0,0.0,0.027368,68,1,0,0.0
-monthly,2026-12,3_stratum,Mazda|CX-30|HEV|USED|age_2y,Mazda | CX-30,100.0,0.0,0.0,0.0,0.012164,32,1,0,0.0
-monthly,2026-12,3_stratum,Mazda|CX-30|HEV|USED|age_3y,Mazda | CX-30,100.0,0.0,0.0,0.0,0.01324,37,1,0,0.0
-monthly,2026-12,3_stratum,Mazda|CX-60 MHEV|HEV|USED|age_1y,Mazda | CX-60 MHEV,100.0,0.0,0.0,0.0,0.001524,12,1,0,0.0
-monthly,2026-12,3_stratum,Mazda|CX-60 MHEV|HEV|USED|age_2y,Mazda | CX-60 MHEV,100.0,0.0,0.0,0.0,0.000902,8,1,0,0.0
-monthly,2026-12,3_stratum,Mazda|CX-90|HEV|USED|age_1y,Mazda | CX-90,100.0,0.0,0.0,0.0,0.001286,6,1,0,0.0
-monthly,2026-12,3_stratum,Mazda|CX-90|HEV|USED|age_2y,Mazda | CX-90,100.0,0.0,0.0,0.0,0.001374,7,1,0,0.0
-monthly,2026-12,3_stratum,Mazda|Mazda 3|HEV|USED|age_1y,Mazda | Mazda 3,100.0,0.0,0.0,0.0,0.006511,23,1,0,0.0
-monthly,2026-12,3_stratum,Mazda|Mazda 3|HEV|USED|age_2y,Mazda | Mazda 3,100.0,0.0,0.0,0.0,0.002306,9,1,0,0.0
-monthly,2026-12,3_stratum,Mazda|Mazda 3|HEV|USED|age_3y,Mazda | Mazda 3,100.0,0.0,0.0,0.0,0.003343,14,1,0,0.0
-monthly,2026-12,3_stratum,Mercedes-Benz|Clase GLC Hybrid|HEV|NEW|new_0km,Mercedes-Benz | Clase GLC Hybrid,100.0,0.0,0.0,0.0,0.010196,9,1,0,0.0
-monthly,2026-12,3_stratum,Mercedes-Benz|Clase GLC Hybrid|HEV|USED|age_1y,Mercedes-Benz | Clase GLC Hybrid,100.0,0.0,0.0,0.0,0.001201,18,1,0,0.0
-monthly,2026-12,3_stratum,Mercedes-Benz|Clase GLC Hybrid|HEV|USED|age_2y,Mercedes-Benz | Clase GLC Hybrid,100.0,0.0,0.0,0.0,0.000258,4,1,0,0.0
-monthly,2026-12,3_stratum,Mercedes-Benz|Clase GLC Hybrid|HEV|USED|age_3y,Mercedes-Benz | Clase GLC Hybrid,100.0,0.0,0.0,0.0,0.000476,9,1,0,0.0
-monthly,2026-12,3_stratum,Mercedes-Benz|Clase GLC Hybrid|HEV|USED|age_4y,Mercedes-Benz | Clase GLC Hybrid,100.0,0.0,0.0,0.0,0.000743,16,1,0,0.0
-monthly,2026-12,3_stratum,Mercedes-Benz|Clase GLC Hybrid|HEV|USED|age_5plus_y,Mercedes-Benz | Clase GLC Hybrid,100.0,0.0,0.0,0.0,0.000127,3,1,0,0.0
-monthly,2026-12,3_stratum,Mercedes-Benz|Clase GLE Hybrid|HEV|NEW|new_0km,Mercedes-Benz | Clase GLE Hybrid,100.0,0.0,0.0,0.0,0.013524,7,1,0,0.0
-monthly,2026-12,3_stratum,Mercedes-Benz|Clase GLE Hybrid|HEV|USED|age_1y,Mercedes-Benz | Clase GLE Hybrid,100.0,0.0,0.0,0.0,0.000727,14,1,0,0.0
-monthly,2026-12,3_stratum,Mercedes-Benz|Clase GLE Hybrid|HEV|USED|age_3y,Mercedes-Benz | Clase GLE Hybrid,100.0,0.0,0.0,0.0,0.001236,25,1,0,0.0
-monthly,2026-12,3_stratum,Mercedes-Benz|Clase GLE Hybrid|HEV|USED|age_4y,Mercedes-Benz | Clase GLE Hybrid,100.0,0.0,0.0,0.0,0.001321,32,1,0,0.0
-monthly,2026-12,3_stratum,Mercedes-Benz|Clase GLE Hybrid|HEV|USED|age_5plus_y,Mercedes-Benz | Clase GLE Hybrid,100.0,0.0,0.0,0.0,0.000496,15,1,0,0.0
-monthly,2026-12,3_stratum,Mini|Cooper SE|BEV|USED|age_2y,Mini | Cooper SE,100.0,0.0,0.0,0.0,0.001229,5,1,0,0.0
-monthly,2026-12,3_stratum,Mini|Cooper SE|BEV|USED|age_4y,Mini | Cooper SE,100.0,0.0,0.0,0.0,0.000203,1,1,0,0.0
-monthly,2026-12,3_stratum,Nissan|X-Trail e-POWER|HEV|USED|age_1y,Nissan | X-Trail e-POWER,100.0,0.0,0.0,0.0,0.007928,8,1,0,0.0
-monthly,2026-12,3_stratum,Nissan|X-Trail e-POWER|HEV|USED|age_2y,Nissan | X-Trail e-POWER,100.0,0.0,0.0,0.0,0.007218,8,1,0,0.0
-monthly,2026-12,3_stratum,Nissan|X-Trail e-POWER|HEV|USED|age_3y,Nissan | X-Trail e-POWER,100.0,0.0,0.0,0.0,0.001784,2,1,0,0.0
-monthly,2026-12,3_stratum,Renault|Arkana E-Tech|HEV|USED|age_1y,Renault | Arkana E-Tech,100.0,0.0,0.0,0.0,0.01037,30,1,0,0.0
-monthly,2026-12,3_stratum,Renault|Duster Hybrid|HEV|NEW|new_0km,Renault | Duster Hybrid,100.0,0.0,0.0,0.0,0.004336,2,1,0,0.0
-monthly,2026-12,3_stratum,Renault|Duster Hybrid|HEV|USED|age_1y,Renault | Duster Hybrid,100.0,0.0,0.0,0.0,0.001474,12,1,0,0.0
-monthly,2026-12,3_stratum,Renault|Kwid E-Tech|BEV|USED|age_1y,Renault | Kwid E-Tech,100.0,0.0,0.0,0.0,0.003262,4,1,0,0.0
-monthly,2026-12,3_stratum,Renault|Megane E-Tech|BEV|USED|age_1y,Renault | Megane E-Tech,100.0,0.0,0.0,0.0,0.001332,4,1,0,0.0
-monthly,2026-12,3_stratum,Renault|Zoe|BEV|USED|age_4y,Renault | Zoe,100.0,0.0,0.0,0.0,0.000791,1,1,0,0.0
-monthly,2026-12,3_stratum,Suzuki|Fronx|HEV|NEW|new_0km,Suzuki | Fronx,100.0,0.0,0.0,0.0,0.05407,1,1,0,0.0
-monthly,2026-12,3_stratum,Suzuki|Fronx|HEV|USED|age_1y,Suzuki | Fronx,100.0,0.0,0.0,0.0,0.019271,1,1,0,0.0
-monthly,2026-12,3_stratum,Suzuki|Grand Vitara|HEV|USED|age_1y,Suzuki | Grand Vitara,100.0,0.0,0.0,0.0,0.000412,7,1,0,0.0
-monthly,2026-12,3_stratum,Suzuki|Grand Vitara|HEV|USED|age_2y,Suzuki | Grand Vitara,100.0,0.0,0.0,0.0,0.000537,10,1,0,0.0
-monthly,2026-12,3_stratum,Suzuki|Grand Vitara|HEV|USED|age_3y,Suzuki | Grand Vitara,100.0,0.0,0.0,0.0,0.000449,9,1,0,0.0
-monthly,2026-12,3_stratum,Suzuki|S-Cross|HEV|NEW|new_0km,Suzuki | S-Cross,100.0,0.0,0.0,0.0,0.003847,2,1,0,0.0
-monthly,2026-12,3_stratum,Suzuki|S-Cross|HEV|USED|age_1y,Suzuki | S-Cross,100.0,0.0,0.0,0.0,0.001098,6,1,0,0.0
-monthly,2026-12,3_stratum,Suzuki|S-Cross|HEV|USED|age_2y,Suzuki | S-Cross,100.0,0.0,0.0,0.0,0.000166,1,1,0,0.0
-monthly,2026-12,3_stratum,Suzuki|Swift|HEV|NEW|new_0km,Suzuki | Swift,100.0,0.0,0.0,0.0,0.047645,2,1,0,0.0
-monthly,2026-12,3_stratum,Suzuki|Swift|HEV|USED|age_1y,Suzuki | Swift,100.0,0.0,0.0,0.0,0.003787,10,1,0,0.0
-monthly,2026-12,3_stratum,Suzuki|Swift|HEV|USED|age_2y,Suzuki | Swift,100.0,0.0,0.0,0.0,0.003655,11,1,0,0.0
-monthly,2026-12,3_stratum,Suzuki|Swift|HEV|USED|age_3y,Suzuki | Swift,100.0,0.0,0.0,0.0,0.00326,10,1,0,0.0
-monthly,2026-12,3_stratum,Suzuki|Swift|HEV|USED|age_4y,Suzuki | Swift,100.0,0.0,0.0,0.0,0.003544,12,1,0,0.0
-monthly,2026-12,3_stratum,Tesla|Model 3|BEV|USED|age_1y,Tesla | Model 3,100.0,0.0,0.0,0.0,0.001602,15,1,0,0.0
-monthly,2026-12,3_stratum,Tesla|Model Y|BEV|NEW|new_0km,Tesla | Model Y,100.0,0.0,0.0,0.0,0.004995,3,1,0,0.0
-monthly,2026-12,3_stratum,Tesla|Model Y|BEV|USED|age_1y,Tesla | Model Y,100.0,0.0,0.0,0.0,0.00182,17,1,0,0.0
-monthly,2026-12,3_stratum,Toyota|Corolla Cross|HEV|NEW|new_0km,Toyota | Corolla Cross,100.0,0.0,0.0,0.0,0.236133,17,1,0,0.0
-monthly,2026-12,3_stratum,Toyota|Corolla Cross|HEV|USED|age_1y,Toyota | Corolla Cross,100.0,0.0,0.0,0.0,0.023178,47,1,0,0.0
-monthly,2026-12,3_stratum,Toyota|Corolla Cross|HEV|USED|age_2y,Toyota | Corolla Cross,100.0,0.0,0.0,0.0,0.01663,38,1,0,0.0
-monthly,2026-12,3_stratum,Toyota|Corolla Cross|HEV|USED|age_3y,Toyota | Corolla Cross,100.0,0.0,0.0,0.0,0.01702,41,1,0,0.0
-monthly,2026-12,3_stratum,Toyota|Corolla Cross|HEV|USED|age_4y,Toyota | Corolla Cross,100.0,0.0,0.0,0.0,0.012087,31,1,0,0.0
-monthly,2026-12,3_stratum,Toyota|Corolla|HEV|NEW|new_0km,Toyota | Corolla,100.0,0.0,0.0,0.0,0.028808,5,1,0,0.0
-monthly,2026-12,3_stratum,Toyota|Corolla|HEV|USED|age_1y,Toyota | Corolla,100.0,0.0,0.0,0.0,0.002024,26,1,0,0.0
-monthly,2026-12,3_stratum,Toyota|Corolla|HEV|USED|age_2y,Toyota | Corolla,100.0,0.0,0.0,0.0,0.001597,23,1,0,0.0
-monthly,2026-12,3_stratum,Toyota|Corolla|HEV|USED|age_3y,Toyota | Corolla,100.0,0.0,0.0,0.0,0.0017,27,1,0,0.0
-monthly,2026-12,3_stratum,Toyota|Corolla|HEV|USED|age_4y,Toyota | Corolla,100.0,0.0,0.0,0.0,0.001205,20,1,0,0.0
-monthly,2026-12,3_stratum,Toyota|Corolla|HEV|USED|age_5plus_y,Toyota | Corolla,100.0,0.0,0.0,0.0,0.00105,19,1,0,0.0
-monthly,2026-12,3_stratum,Toyota|RAV4|HEV|NEW|new_0km,Toyota | RAV4,100.0,0.0,0.0,0.0,0.009573,34,1,0,0.0
-monthly,2026-12,3_stratum,Toyota|RAV4|HEV|USED|age_1y,Toyota | RAV4,100.0,0.0,0.0,0.0,0.000452,6,1,0,0.0
-monthly,2026-12,3_stratum,Toyota|RAV4|HEV|USED|age_2y,Toyota | RAV4,100.0,0.0,0.0,0.0,0.000428,8,1,0,0.0
-monthly,2026-12,3_stratum,Toyota|RAV4|HEV|USED|age_3y,Toyota | RAV4,100.0,0.0,0.0,0.0,0.000273,5,1,0,0.0
-monthly,2026-12,3_stratum,Toyota|RAV4|HEV|USED|age_4y,Toyota | RAV4,100.0,0.0,0.0,0.0,0.000618,13,1,0,0.0
-monthly,2026-12,3_stratum,Toyota|RAV4|HEV|USED|age_5plus_y,Toyota | RAV4,100.0,0.0,0.0,0.0,0.000677,16,1,0,0.0
-monthly,2026-12,3_stratum,Toyota|Yaris Cross|HEV|NEW|new_0km,Toyota | Yaris Cross,100.0,0.0,0.0,0.0,0.08265,4,1,0,0.0
-monthly,2026-12,3_stratum,Toyota|Yaris Cross|HEV|USED|age_1y,Toyota | Yaris Cross,100.0,0.0,0.0,0.0,0.00755,11,1,0,0.0
-monthly,2026-12,3_stratum,Toyota|Yaris Cross|HEV|USED|age_2y,Toyota | Yaris Cross,100.0,0.0,0.0,0.0,0.003717,6,1,0,0.0
-monthly,2026-12,3_stratum,Toyota|Yaris Cross|HEV|USED|age_3y,Toyota | Yaris Cross,100.0,0.0,0.0,0.0,0.009273,15,1,0,0.0
-monthly,2026-12,3_stratum,Toyota|Yaris Cross|HEV|USED|age_4y,Toyota | Yaris Cross,100.0,0.0,0.0,0.0,0.002435,4,1,0,0.0
-monthly,2026-12,3_stratum,Toyota|bZ4X|BEV|NEW|new_0km,Toyota | bZ4X,100.0,0.0,0.0,0.0,0.008567,3,1,0,0.0
-monthly,2026-12,3_stratum,Toyota|bZ4X|BEV|USED|age_3y,Toyota | bZ4X,100.0,0.0,0.0,0.0,0.002375,1,1,0,0.0
-monthly,2026-12,3_stratum,Volvo|EX30|BEV|USED|age_1y,Volvo | EX30,100.0,0.0,0.0,0.0,0.008133,6,1,0,0.0
-monthly,2026-12,3_stratum,Volvo|EX30|BEV|USED|age_2y,Volvo | EX30,100.0,0.0,0.0,0.0,0.00519,4,1,0,0.0
-monthly,2026-12,3_stratum,Volvo|EX40|BEV|USED|age_4y,Volvo | EX40,100.0,0.0,0.0,0.0,0.00176,1,1,0,0.0
-monthly,2026-12,3_stratum,Volvo|XC60 Recharge|PHEV|USED|age_1y,Volvo | XC60 Recharge,100.0,0.0,0.0,0.0,0.002203,2,1,0,0.0
-monthly,2026-12,3_stratum,Volvo|XC60 Recharge|PHEV|USED|age_2y,Volvo | XC60 Recharge,100.0,0.0,0.0,0.0,0.00191,2,1,0,0.0
-monthly,2026-12,3_stratum,Volvo|XC60 Recharge|PHEV|USED|age_3y,Volvo | XC60 Recharge,100.0,0.0,0.0,0.0,0.001784,2,1,0,0.0
-monthly,2026-12,3_stratum,Volvo|XC60 Recharge|PHEV|USED|age_4y,Volvo | XC60 Recharge,100.0,0.0,0.0,0.0,0.002538,3,1,0,0.0
-monthly,2026-12,3_stratum,Volvo|XC60 Recharge|PHEV|USED|age_5plus_y,Volvo | XC60 Recharge,100.0,0.0,0.0,0.0,0.001893,3,1,0,0.0
-monthly,2026-12,3_stratum,Volvo|XC90 Recharge|PHEV|USED|age_2y,Volvo | XC90 Recharge,100.0,0.0,0.0,0.0,0.000598,1,1,0,0.0
-monthly,2026-12,3_stratum,Volvo|XC90 Recharge|PHEV|USED|age_3y,Volvo | XC90 Recharge,100.0,0.0,0.0,0.0,0.000997,2,1,0,0.0
-monthly,2026-12,3_stratum,Volvo|XC90 Recharge|PHEV|USED|age_4y,Volvo | XC90 Recharge,100.0,0.0,0.0,0.0,0.001122,3,1,0,0.0
-monthly,2026-12,3_stratum,Volvo|XC90 Recharge|PHEV|USED|age_5plus_y,Volvo | XC90 Recharge,100.0,0.0,0.0,0.0,0.000316,1,1,0,0.0
-monthly,2026-12,3_stratum,Zeekr|Zeekr X|BEV|USED|age_1y,Zeekr | Zeekr X,100.0,0.0,0.0,0.0,0.002231,2,1,0,0.0
+monthly,2026-12,1_brand,Audi,ALL,100.0,0.0,0.0,0.0,0.002674,7,3,0,0.0
+monthly,2026-12,1_brand,BMW,ALL,100.0,0.0,0.0,0.0,0.049948,19,6,0,0.0
+monthly,2026-12,1_brand,BYD,ALL,100.0,0.0,0.0,0.0,0.128256,68,18,0,0.0
+monthly,2026-12,1_brand,Chery,ALL,100.0,0.0,0.0,0.0,0.001507,5,1,0,0.0
+monthly,2026-12,1_brand,Cupra,ALL,100.0,0.0,0.0,0.0,0.001665,15,2,0,0.0
+monthly,2026-12,1_brand,Deepal,ALL,100.0,0.0,0.0,0.0,0.006512,4,2,0,0.0
+monthly,2026-12,1_brand,Ford,ALL,100.0,0.0,0.0,0.0,0.008234,30,5,0,0.0
+monthly,2026-12,1_brand,Hyundai,ALL,100.0,0.0,0.0,0.0,0.02673,21,7,0,0.0
+monthly,2026-12,1_brand,Kia,ALL,100.0,0.0,0.0,0.0,0.037512,82,13,0,0.0
+monthly,2026-12,1_brand,MG,ALL,100.0,0.0,0.0,0.0,0.001959,3,2,0,0.0
+monthly,2026-12,1_brand,Mazda,ALL,100.0,0.0,0.0,0.0,0.070394,216,10,0,0.0
+monthly,2026-12,1_brand,Mercedes-Benz,ALL,100.0,0.0,0.0,0.0,0.024229,152,11,0,0.0
+monthly,2026-12,1_brand,Mini,ALL,100.0,0.0,0.0,0.0,0.001413,6,2,0,0.0
+monthly,2026-12,1_brand,Nissan,ALL,100.0,0.0,0.0,0.0,0.017021,18,3,0,0.0
+monthly,2026-12,1_brand,Renault,ALL,100.0,0.0,0.0,0.0,0.020445,53,6,0,0.0
+monthly,2026-12,1_brand,Suzuki,ALL,100.0,0.0,0.0,0.0,0.114741,82,13,0,0.0
+monthly,2026-12,1_brand,Tesla,ALL,100.0,0.0,0.0,0.0,0.033911,35,3,0,0.0
+monthly,2026-12,1_brand,Toyota,ALL,100.0,0.0,0.0,0.0,0.422323,420,24,0,0.0
+monthly,2026-12,1_brand,Volvo,ALL,100.0,0.0,0.0,0.0,0.028325,30,12,0,0.0
+monthly,2026-12,1_brand,Zeekr,ALL,100.0,0.0,0.0,0.0,0.002202,2,1,0,0.0
+monthly,2026-12,2_model,Audi | e-tron,Audi,100.0,0.0,0.0,0.0,0.002674,7,3,0,0.0
+monthly,2026-12,2_model,BMW | iX1,BMW,100.0,0.0,0.0,0.0,0.04764,13,3,0,0.0
+monthly,2026-12,2_model,BMW | iX3,BMW,100.0,0.0,0.0,0.0,0.002308,6,3,0,0.0
+monthly,2026-12,2_model,BYD | Dolphin,BYD,100.0,0.0,0.0,0.0,0.000911,4,2,0,0.0
+monthly,2026-12,2_model,BYD | Qin Plus DM-i,BYD,100.0,0.0,0.0,0.0,0.001139,3,2,0,0.0
+monthly,2026-12,2_model,BYD | Seagull,BYD,100.0,0.0,0.0,0.0,0.019528,8,1,0,0.0
+monthly,2026-12,2_model,BYD | Seal,BYD,100.0,0.0,0.0,0.0,0.001707,2,1,0,0.0
+monthly,2026-12,2_model,BYD | Sealion 7,BYD,100.0,0.0,0.0,0.0,0.035321,7,2,0,0.0
+monthly,2026-12,2_model,BYD | Song Plus DM-i,BYD,100.0,0.0,0.0,0.0,0.024679,17,4,0,0.0
+monthly,2026-12,2_model,BYD | Song Pro DM-i,BYD,100.0,0.0,0.0,0.0,0.001624,4,2,0,0.0
+monthly,2026-12,2_model,BYD | Yuan Plus,BYD,100.0,0.0,0.0,0.0,0.013061,7,3,0,0.0
+monthly,2026-12,2_model,BYD | Yuan Up,BYD,100.0,0.0,0.0,0.0,0.030284,16,1,0,0.0
+monthly,2026-12,2_model,Chery | E5,Chery,100.0,0.0,0.0,0.0,0.001507,5,1,0,0.0
+monthly,2026-12,2_model,Cupra | Formentor Hybrid,Cupra,100.0,0.0,0.0,0.0,0.001665,15,2,0,0.0
+monthly,2026-12,2_model,Deepal | S07 EREV,Deepal,100.0,0.0,0.0,0.0,0.006512,4,2,0,0.0
+monthly,2026-12,2_model,Ford | Escape Hybrid,Ford,100.0,0.0,0.0,0.0,0.008234,30,5,0,0.0
+monthly,2026-12,2_model,Hyundai | Kona Electric,Hyundai,100.0,0.0,0.0,0.0,0.001347,1,1,0,0.0
+monthly,2026-12,2_model,Hyundai | Kona Hybrid,Hyundai,100.0,0.0,0.0,0.0,0.019278,7,4,0,0.0
+monthly,2026-12,2_model,Hyundai | Tucson Hybrid,Hyundai,100.0,0.0,0.0,0.0,0.006105,13,2,0,0.0
+monthly,2026-12,2_model,Kia | EV3,Kia,100.0,0.0,0.0,0.0,0.001429,3,1,0,0.0
+monthly,2026-12,2_model,Kia | EV5,Kia,100.0,0.0,0.0,0.0,0.021104,19,1,0,0.0
+monthly,2026-12,2_model,Kia | Niro,Kia,100.0,0.0,0.0,0.0,0.010157,30,4,0,0.0
+monthly,2026-12,2_model,Kia | Sportage Hybrid,Kia,100.0,0.0,0.0,0.0,0.001483,12,2,0,0.0
+monthly,2026-12,2_model,Kia | Stonic,Kia,100.0,0.0,0.0,0.0,0.00334,18,5,0,0.0
+monthly,2026-12,2_model,MG | MG4,MG,100.0,0.0,0.0,0.0,0.000959,1,1,0,0.0
+monthly,2026-12,2_model,MG | ZS EV,MG,100.0,0.0,0.0,0.0,0.001,2,1,0,0.0
+monthly,2026-12,2_model,Mazda | CX-30,Mazda,100.0,0.0,0.0,0.0,0.053056,137,3,0,0.0
+monthly,2026-12,2_model,Mazda | CX-60 MHEV,Mazda,100.0,0.0,0.0,0.0,0.002438,20,2,0,0.0
+monthly,2026-12,2_model,Mazda | CX-90,Mazda,100.0,0.0,0.0,0.0,0.002674,13,2,0,0.0
+monthly,2026-12,2_model,Mazda | Mazda 3,Mazda,100.0,0.0,0.0,0.0,0.012225,46,3,0,0.0
+monthly,2026-12,2_model,Mercedes-Benz | Clase GLC Hybrid,Mercedes-Benz,100.0,0.0,0.0,0.0,0.010389,59,6,0,0.0
+monthly,2026-12,2_model,Mercedes-Benz | Clase GLE Hybrid,Mercedes-Benz,100.0,0.0,0.0,0.0,0.01384,93,5,0,0.0
+monthly,2026-12,2_model,Mini | Cooper SE,Mini,100.0,0.0,0.0,0.0,0.001413,6,2,0,0.0
+monthly,2026-12,2_model,Nissan | X-Trail e-POWER,Nissan,100.0,0.0,0.0,0.0,0.017021,18,3,0,0.0
+monthly,2026-12,2_model,Renault | Arkana E-Tech,Renault,100.0,0.0,0.0,0.0,0.010426,30,1,0,0.0
+monthly,2026-12,2_model,Renault | Duster Hybrid,Renault,100.0,0.0,0.0,0.0,0.004701,14,2,0,0.0
+monthly,2026-12,2_model,Renault | Kwid E-Tech,Renault,100.0,0.0,0.0,0.0,0.003221,4,1,0,0.0
+monthly,2026-12,2_model,Renault | Megane E-Tech,Renault,100.0,0.0,0.0,0.0,0.001316,4,1,0,0.0
+monthly,2026-12,2_model,Renault | Zoe,Renault,100.0,0.0,0.0,0.0,0.000781,1,1,0,0.0
+monthly,2026-12,2_model,Suzuki | Fronx,Suzuki,100.0,0.0,0.0,0.0,0.059516,2,2,0,0.0
+monthly,2026-12,2_model,Suzuki | Grand Vitara,Suzuki,100.0,0.0,0.0,0.0,0.001406,26,3,0,0.0
+monthly,2026-12,2_model,Suzuki | S-Cross,Suzuki,100.0,0.0,0.0,0.0,0.004127,9,3,0,0.0
+monthly,2026-12,2_model,Suzuki | Swift,Suzuki,100.0,0.0,0.0,0.0,0.049693,45,5,0,0.0
+monthly,2026-12,2_model,Tesla | Model 3,Tesla,100.0,0.0,0.0,0.0,0.001582,15,1,0,0.0
+monthly,2026-12,2_model,Tesla | Model Y,Tesla,100.0,0.0,0.0,0.0,0.032329,20,2,0,0.0
+monthly,2026-12,2_model,Toyota | Corolla,Toyota,100.0,0.0,0.0,0.0,0.029004,120,6,0,0.0
+monthly,2026-12,2_model,Toyota | Corolla Cross,Toyota,100.0,0.0,0.0,0.0,0.244588,174,5,0,0.0
+monthly,2026-12,2_model,Toyota | RAV4,Toyota,100.0,0.0,0.0,0.0,0.009569,82,6,0,0.0
+monthly,2026-12,2_model,Toyota | Yaris Cross,Toyota,100.0,0.0,0.0,0.0,0.084458,40,5,0,0.0
+monthly,2026-12,2_model,Toyota | bZ4X,Toyota,100.0,0.0,0.0,0.0,0.054705,4,2,0,0.0
+monthly,2026-12,2_model,Volvo | EX30,Volvo,100.0,0.0,0.0,0.0,0.013154,10,2,0,0.0
+monthly,2026-12,2_model,Volvo | EX40,Volvo,100.0,0.0,0.0,0.0,0.001737,1,1,0,0.0
+monthly,2026-12,2_model,Volvo | XC60 Recharge,Volvo,100.0,0.0,0.0,0.0,0.010384,12,5,0,0.0
+monthly,2026-12,2_model,Volvo | XC90 Recharge,Volvo,100.0,0.0,0.0,0.0,0.00305,7,4,0,0.0
+monthly,2026-12,2_model,Zeekr | Zeekr X,Zeekr,100.0,0.0,0.0,0.0,0.002202,2,1,0,0.0
+monthly,2026-12,3_stratum,Audi|e-tron|BEV|USED|age_1y,Audi | e-tron,100.0,0.0,0.0,0.0,0.00042,1,1,0,0.0
+monthly,2026-12,3_stratum,Audi|e-tron|BEV|USED|age_2y,Audi | e-tron,100.0,0.0,0.0,0.0,0.001025,2,1,0,0.0
+monthly,2026-12,3_stratum,Audi|e-tron|BEV|USED|age_4y,Audi | e-tron,100.0,0.0,0.0,0.0,0.001229,4,1,0,0.0
+monthly,2026-12,3_stratum,BMW|iX1|BEV|NEW|new_0km,BMW | iX1,100.0,0.0,0.0,0.0,0.045101,3,1,0,0.0
+monthly,2026-12,3_stratum,BMW|iX1|BEV|USED|age_1y,BMW | iX1,100.0,0.0,0.0,0.0,0.001796,7,1,0,0.0
+monthly,2026-12,3_stratum,BMW|iX1|BEV|USED|age_2y,BMW | iX1,100.0,0.0,0.0,0.0,0.000744,3,1,0,0.0
+monthly,2026-12,3_stratum,BMW|iX3|BEV|USED|age_2y,BMW | iX3,100.0,0.0,0.0,0.0,0.001239,3,1,0,0.0
+monthly,2026-12,3_stratum,BMW|iX3|BEV|USED|age_3y,BMW | iX3,100.0,0.0,0.0,0.0,0.000735,2,1,0,0.0
+monthly,2026-12,3_stratum,BMW|iX3|BEV|USED|age_4y,BMW | iX3,100.0,0.0,0.0,0.0,0.000334,1,1,0,0.0
+monthly,2026-12,3_stratum,BYD|Dolphin|BEV|USED|age_1y,BYD | Dolphin,100.0,0.0,0.0,0.0,0.000257,1,1,0,0.0
+monthly,2026-12,3_stratum,BYD|Dolphin|BEV|USED|age_2y,BYD | Dolphin,100.0,0.0,0.0,0.0,0.000654,3,1,0,0.0
+monthly,2026-12,3_stratum,BYD|Qin Plus DM-i|PHEV|USED|age_2y,BYD | Qin Plus DM-i,100.0,0.0,0.0,0.0,0.000368,1,1,0,0.0
+monthly,2026-12,3_stratum,BYD|Qin Plus DM-i|PHEV|USED|age_3y,BYD | Qin Plus DM-i,100.0,0.0,0.0,0.0,0.000771,2,1,0,0.0
+monthly,2026-12,3_stratum,BYD|Seagull|BEV|USED|age_1y,BYD | Seagull,100.0,0.0,0.0,0.0,0.019528,8,1,0,0.0
+monthly,2026-12,3_stratum,BYD|Sealion 7|BEV|NEW|new_0km,BYD | Sealion 7,100.0,0.0,0.0,0.0,0.033278,1,1,0,0.0
+monthly,2026-12,3_stratum,BYD|Sealion 7|BEV|USED|age_1y,BYD | Sealion 7,100.0,0.0,0.0,0.0,0.002044,6,1,0,0.0
+monthly,2026-12,3_stratum,BYD|Seal|BEV|USED|age_2y,BYD | Seal,100.0,0.0,0.0,0.0,0.001707,2,1,0,0.0
+monthly,2026-12,3_stratum,BYD|Song Plus DM-i|PHEV|USED|age_1y,BYD | Song Plus DM-i,100.0,0.0,0.0,0.0,0.00651,4,1,0,0.0
+monthly,2026-12,3_stratum,BYD|Song Plus DM-i|PHEV|USED|age_2y,BYD | Song Plus DM-i,100.0,0.0,0.0,0.0,0.010271,7,1,0,0.0
+monthly,2026-12,3_stratum,BYD|Song Plus DM-i|PHEV|USED|age_3y,BYD | Song Plus DM-i,100.0,0.0,0.0,0.0,0.002808,2,1,0,0.0
+monthly,2026-12,3_stratum,BYD|Song Plus DM-i|PHEV|USED|age_4y,BYD | Song Plus DM-i,100.0,0.0,0.0,0.0,0.005091,4,1,0,0.0
+monthly,2026-12,3_stratum,BYD|Song Pro DM-i|PHEV|USED|age_1y,BYD | Song Pro DM-i,100.0,0.0,0.0,0.0,0.001276,3,1,0,0.0
+monthly,2026-12,3_stratum,BYD|Song Pro DM-i|PHEV|USED|age_4y,BYD | Song Pro DM-i,100.0,0.0,0.0,0.0,0.000348,1,1,0,0.0
+monthly,2026-12,3_stratum,BYD|Yuan Plus|BEV|USED|age_1y,BYD | Yuan Plus,100.0,0.0,0.0,0.0,0.001967,1,1,0,0.0
+monthly,2026-12,3_stratum,BYD|Yuan Plus|BEV|USED|age_2y,BYD | Yuan Plus,100.0,0.0,0.0,0.0,0.001925,1,1,0,0.0
+monthly,2026-12,3_stratum,BYD|Yuan Plus|BEV|USED|age_3y,BYD | Yuan Plus,100.0,0.0,0.0,0.0,0.009169,5,1,0,0.0
+monthly,2026-12,3_stratum,BYD|Yuan Up|BEV|USED|age_1y,BYD | Yuan Up,100.0,0.0,0.0,0.0,0.030284,16,1,0,0.0
+monthly,2026-12,3_stratum,Chery|E5|BEV|USED|age_1y,Chery | E5,100.0,0.0,0.0,0.0,0.001507,5,1,0,0.0
+monthly,2026-12,3_stratum,Cupra|Formentor Hybrid|HEV|USED|age_1y,Cupra | Formentor Hybrid,100.0,0.0,0.0,0.0,0.001225,11,1,0,0.0
+monthly,2026-12,3_stratum,Cupra|Formentor Hybrid|HEV|USED|age_2y,Cupra | Formentor Hybrid,100.0,0.0,0.0,0.0,0.000439,4,1,0,0.0
+monthly,2026-12,3_stratum,Deepal|S07 EREV|PHEV|NEW|new_0km,Deepal | S07 EREV,100.0,0.0,0.0,0.0,0.004581,1,1,0,0.0
+monthly,2026-12,3_stratum,Deepal|S07 EREV|PHEV|USED|age_1y,Deepal | S07 EREV,100.0,0.0,0.0,0.0,0.001931,3,1,0,0.0
+monthly,2026-12,3_stratum,Ford|Escape Hybrid|HEV|USED|age_1y,Ford | Escape Hybrid,100.0,0.0,0.0,0.0,0.001106,3,1,0,0.0
+monthly,2026-12,3_stratum,Ford|Escape Hybrid|HEV|USED|age_2y,Ford | Escape Hybrid,100.0,0.0,0.0,0.0,0.001622,5,1,0,0.0
+monthly,2026-12,3_stratum,Ford|Escape Hybrid|HEV|USED|age_3y,Ford | Escape Hybrid,100.0,0.0,0.0,0.0,0.001131,4,1,0,0.0
+monthly,2026-12,3_stratum,Ford|Escape Hybrid|HEV|USED|age_4y,Ford | Escape Hybrid,100.0,0.0,0.0,0.0,0.001296,5,1,0,0.0
+monthly,2026-12,3_stratum,Ford|Escape Hybrid|HEV|USED|age_5plus_y,Ford | Escape Hybrid,100.0,0.0,0.0,0.0,0.003078,13,1,0,0.0
+monthly,2026-12,3_stratum,Hyundai|Kona Electric|BEV|USED|age_1y,Hyundai | Kona Electric,100.0,0.0,0.0,0.0,0.001347,1,1,0,0.0
+monthly,2026-12,3_stratum,Hyundai|Kona Hybrid|HEV|NEW|new_0km,Hyundai | Kona Hybrid,100.0,0.0,0.0,0.0,0.013356,1,1,0,0.0
+monthly,2026-12,3_stratum,Hyundai|Kona Hybrid|HEV|USED|age_1y,Hyundai | Kona Hybrid,100.0,0.0,0.0,0.0,0.003219,3,1,0,0.0
+monthly,2026-12,3_stratum,Hyundai|Kona Hybrid|HEV|USED|age_2y,Hyundai | Kona Hybrid,100.0,0.0,0.0,0.0,0.001827,2,1,0,0.0
+monthly,2026-12,3_stratum,Hyundai|Kona Hybrid|HEV|USED|age_3y,Hyundai | Kona Hybrid,100.0,0.0,0.0,0.0,0.000876,1,1,0,0.0
+monthly,2026-12,3_stratum,Hyundai|Tucson Hybrid|HEV|NEW|new_0km,Hyundai | Tucson Hybrid,100.0,0.0,0.0,0.0,0.004096,1,1,0,0.0
+monthly,2026-12,3_stratum,Hyundai|Tucson Hybrid|HEV|USED|age_1y,Hyundai | Tucson Hybrid,100.0,0.0,0.0,0.0,0.002008,12,1,0,0.0
+monthly,2026-12,3_stratum,Kia|EV3|BEV|USED|age_1y,Kia | EV3,100.0,0.0,0.0,0.0,0.001429,3,1,0,0.0
+monthly,2026-12,3_stratum,Kia|EV5|BEV|USED|age_1y,Kia | EV5,100.0,0.0,0.0,0.0,0.021104,19,1,0,0.0
+monthly,2026-12,3_stratum,Kia|Niro|HEV|USED|age_1y,Kia | Niro,100.0,0.0,0.0,0.0,0.003483,8,1,0,0.0
+monthly,2026-12,3_stratum,Kia|Niro|HEV|USED|age_3y,Kia | Niro,100.0,0.0,0.0,0.0,0.000727,2,1,0,0.0
+monthly,2026-12,3_stratum,Kia|Niro|HEV|USED|age_4y,Kia | Niro,100.0,0.0,0.0,0.0,0.002387,7,1,0,0.0
+monthly,2026-12,3_stratum,Kia|Niro|HEV|USED|age_5plus_y,Kia | Niro,100.0,0.0,0.0,0.0,0.00356,13,1,0,0.0
+monthly,2026-12,3_stratum,Kia|Sportage Hybrid|HEV|USED|age_1y,Kia | Sportage Hybrid,100.0,0.0,0.0,0.0,0.000661,4,1,0,0.0
+monthly,2026-12,3_stratum,Kia|Sportage Hybrid|HEV|USED|age_5plus_y,Kia | Sportage Hybrid,100.0,0.0,0.0,0.0,0.000822,8,1,0,0.0
+monthly,2026-12,3_stratum,Kia|Stonic|HEV|NEW|new_0km,Kia | Stonic,100.0,0.0,0.0,0.0,0.002341,2,1,0,0.0
+monthly,2026-12,3_stratum,Kia|Stonic|HEV|USED|age_1y,Kia | Stonic,100.0,0.0,0.0,0.0,0.000457,7,1,0,0.0
+monthly,2026-12,3_stratum,Kia|Stonic|HEV|USED|age_2y,Kia | Stonic,100.0,0.0,0.0,0.0,6.5e-05,1,1,0,0.0
+monthly,2026-12,3_stratum,Kia|Stonic|HEV|USED|age_3y,Kia | Stonic,100.0,0.0,0.0,0.0,0.000238,4,1,0,0.0
+monthly,2026-12,3_stratum,Kia|Stonic|HEV|USED|age_4y,Kia | Stonic,100.0,0.0,0.0,0.0,0.00024,4,1,0,0.0
+monthly,2026-12,3_stratum,MG|MG4|BEV|USED|age_1y,MG | MG4,100.0,0.0,0.0,0.0,0.000959,1,1,0,0.0
+monthly,2026-12,3_stratum,MG|ZS EV|BEV|USED|age_2y,MG | ZS EV,100.0,0.0,0.0,0.0,0.001,2,1,0,0.0
+monthly,2026-12,3_stratum,Mazda|CX-30|HEV|USED|age_1y,Mazda | CX-30,100.0,0.0,0.0,0.0,0.027515,68,1,0,0.0
+monthly,2026-12,3_stratum,Mazda|CX-30|HEV|USED|age_2y,Mazda | CX-30,100.0,0.0,0.0,0.0,0.01223,32,1,0,0.0
+monthly,2026-12,3_stratum,Mazda|CX-30|HEV|USED|age_3y,Mazda | CX-30,100.0,0.0,0.0,0.0,0.013311,37,1,0,0.0
+monthly,2026-12,3_stratum,Mazda|CX-60 MHEV|HEV|USED|age_1y,Mazda | CX-60 MHEV,100.0,0.0,0.0,0.0,0.001532,12,1,0,0.0
+monthly,2026-12,3_stratum,Mazda|CX-60 MHEV|HEV|USED|age_2y,Mazda | CX-60 MHEV,100.0,0.0,0.0,0.0,0.000906,8,1,0,0.0
+monthly,2026-12,3_stratum,Mazda|CX-90|HEV|USED|age_1y,Mazda | CX-90,100.0,0.0,0.0,0.0,0.001293,6,1,0,0.0
+monthly,2026-12,3_stratum,Mazda|CX-90|HEV|USED|age_2y,Mazda | CX-90,100.0,0.0,0.0,0.0,0.001381,7,1,0,0.0
+monthly,2026-12,3_stratum,Mazda|Mazda 3|HEV|USED|age_1y,Mazda | Mazda 3,100.0,0.0,0.0,0.0,0.006546,23,1,0,0.0
+monthly,2026-12,3_stratum,Mazda|Mazda 3|HEV|USED|age_2y,Mazda | Mazda 3,100.0,0.0,0.0,0.0,0.002318,9,1,0,0.0
+monthly,2026-12,3_stratum,Mazda|Mazda 3|HEV|USED|age_3y,Mazda | Mazda 3,100.0,0.0,0.0,0.0,0.003361,14,1,0,0.0
+monthly,2026-12,3_stratum,Mercedes-Benz|Clase GLC Hybrid|HEV|NEW|new_0km,Mercedes-Benz | Clase GLC Hybrid,100.0,0.0,0.0,0.0,0.007569,9,1,0,0.0
+monthly,2026-12,3_stratum,Mercedes-Benz|Clase GLC Hybrid|HEV|USED|age_1y,Mercedes-Benz | Clase GLC Hybrid,100.0,0.0,0.0,0.0,0.001207,18,1,0,0.0
+monthly,2026-12,3_stratum,Mercedes-Benz|Clase GLC Hybrid|HEV|USED|age_2y,Mercedes-Benz | Clase GLC Hybrid,100.0,0.0,0.0,0.0,0.000259,4,1,0,0.0
+monthly,2026-12,3_stratum,Mercedes-Benz|Clase GLC Hybrid|HEV|USED|age_3y,Mercedes-Benz | Clase GLC Hybrid,100.0,0.0,0.0,0.0,0.000479,9,1,0,0.0
+monthly,2026-12,3_stratum,Mercedes-Benz|Clase GLC Hybrid|HEV|USED|age_4y,Mercedes-Benz | Clase GLC Hybrid,100.0,0.0,0.0,0.0,0.000747,16,1,0,0.0
+monthly,2026-12,3_stratum,Mercedes-Benz|Clase GLC Hybrid|HEV|USED|age_5plus_y,Mercedes-Benz | Clase GLC Hybrid,100.0,0.0,0.0,0.0,0.000128,3,1,0,0.0
+monthly,2026-12,3_stratum,Mercedes-Benz|Clase GLE Hybrid|HEV|NEW|new_0km,Mercedes-Benz | Clase GLE Hybrid,100.0,0.0,0.0,0.0,0.01004,7,1,0,0.0
+monthly,2026-12,3_stratum,Mercedes-Benz|Clase GLE Hybrid|HEV|USED|age_1y,Mercedes-Benz | Clase GLE Hybrid,100.0,0.0,0.0,0.0,0.000731,14,1,0,0.0
+monthly,2026-12,3_stratum,Mercedes-Benz|Clase GLE Hybrid|HEV|USED|age_3y,Mercedes-Benz | Clase GLE Hybrid,100.0,0.0,0.0,0.0,0.001242,25,1,0,0.0
+monthly,2026-12,3_stratum,Mercedes-Benz|Clase GLE Hybrid|HEV|USED|age_4y,Mercedes-Benz | Clase GLE Hybrid,100.0,0.0,0.0,0.0,0.001328,32,1,0,0.0
+monthly,2026-12,3_stratum,Mercedes-Benz|Clase GLE Hybrid|HEV|USED|age_5plus_y,Mercedes-Benz | Clase GLE Hybrid,100.0,0.0,0.0,0.0,0.000498,15,1,0,0.0
+monthly,2026-12,3_stratum,Mini|Cooper SE|BEV|USED|age_2y,Mini | Cooper SE,100.0,0.0,0.0,0.0,0.001213,5,1,0,0.0
+monthly,2026-12,3_stratum,Mini|Cooper SE|BEV|USED|age_4y,Mini | Cooper SE,100.0,0.0,0.0,0.0,0.0002,1,1,0,0.0
+monthly,2026-12,3_stratum,Nissan|X-Trail e-POWER|HEV|USED|age_1y,Nissan | X-Trail e-POWER,100.0,0.0,0.0,0.0,0.00797,8,1,0,0.0
+monthly,2026-12,3_stratum,Nissan|X-Trail e-POWER|HEV|USED|age_2y,Nissan | X-Trail e-POWER,100.0,0.0,0.0,0.0,0.007257,8,1,0,0.0
+monthly,2026-12,3_stratum,Nissan|X-Trail e-POWER|HEV|USED|age_3y,Nissan | X-Trail e-POWER,100.0,0.0,0.0,0.0,0.001793,2,1,0,0.0
+monthly,2026-12,3_stratum,Renault|Arkana E-Tech|HEV|USED|age_1y,Renault | Arkana E-Tech,100.0,0.0,0.0,0.0,0.010426,30,1,0,0.0
+monthly,2026-12,3_stratum,Renault|Duster Hybrid|HEV|NEW|new_0km,Renault | Duster Hybrid,100.0,0.0,0.0,0.0,0.003219,2,1,0,0.0
+monthly,2026-12,3_stratum,Renault|Duster Hybrid|HEV|USED|age_1y,Renault | Duster Hybrid,100.0,0.0,0.0,0.0,0.001482,12,1,0,0.0
+monthly,2026-12,3_stratum,Renault|Kwid E-Tech|BEV|USED|age_1y,Renault | Kwid E-Tech,100.0,0.0,0.0,0.0,0.003221,4,1,0,0.0
+monthly,2026-12,3_stratum,Renault|Megane E-Tech|BEV|USED|age_1y,Renault | Megane E-Tech,100.0,0.0,0.0,0.0,0.001316,4,1,0,0.0
+monthly,2026-12,3_stratum,Renault|Zoe|BEV|USED|age_4y,Renault | Zoe,100.0,0.0,0.0,0.0,0.000781,1,1,0,0.0
+monthly,2026-12,3_stratum,Suzuki|Fronx|HEV|NEW|new_0km,Suzuki | Fronx,100.0,0.0,0.0,0.0,0.040141,1,1,0,0.0
+monthly,2026-12,3_stratum,Suzuki|Fronx|HEV|USED|age_1y,Suzuki | Fronx,100.0,0.0,0.0,0.0,0.019374,1,1,0,0.0
+monthly,2026-12,3_stratum,Suzuki|Grand Vitara|HEV|USED|age_1y,Suzuki | Grand Vitara,100.0,0.0,0.0,0.0,0.000415,7,1,0,0.0
+monthly,2026-12,3_stratum,Suzuki|Grand Vitara|HEV|USED|age_2y,Suzuki | Grand Vitara,100.0,0.0,0.0,0.0,0.00054,10,1,0,0.0
+monthly,2026-12,3_stratum,Suzuki|Grand Vitara|HEV|USED|age_3y,Suzuki | Grand Vitara,100.0,0.0,0.0,0.0,0.000452,9,1,0,0.0
+monthly,2026-12,3_stratum,Suzuki|S-Cross|HEV|NEW|new_0km,Suzuki | S-Cross,100.0,0.0,0.0,0.0,0.002856,2,1,0,0.0
+monthly,2026-12,3_stratum,Suzuki|S-Cross|HEV|USED|age_1y,Suzuki | S-Cross,100.0,0.0,0.0,0.0,0.001104,6,1,0,0.0
+monthly,2026-12,3_stratum,Suzuki|S-Cross|HEV|USED|age_2y,Suzuki | S-Cross,100.0,0.0,0.0,0.0,0.000167,1,1,0,0.0
+monthly,2026-12,3_stratum,Suzuki|Swift|HEV|NEW|new_0km,Suzuki | Swift,100.0,0.0,0.0,0.0,0.035371,2,1,0,0.0
+monthly,2026-12,3_stratum,Suzuki|Swift|HEV|USED|age_1y,Suzuki | Swift,100.0,0.0,0.0,0.0,0.003807,10,1,0,0.0
+monthly,2026-12,3_stratum,Suzuki|Swift|HEV|USED|age_2y,Suzuki | Swift,100.0,0.0,0.0,0.0,0.003674,11,1,0,0.0
+monthly,2026-12,3_stratum,Suzuki|Swift|HEV|USED|age_3y,Suzuki | Swift,100.0,0.0,0.0,0.0,0.003278,10,1,0,0.0
+monthly,2026-12,3_stratum,Suzuki|Swift|HEV|USED|age_4y,Suzuki | Swift,100.0,0.0,0.0,0.0,0.003563,12,1,0,0.0
+monthly,2026-12,3_stratum,Tesla|Model 3|BEV|USED|age_1y,Tesla | Model 3,100.0,0.0,0.0,0.0,0.001582,15,1,0,0.0
+monthly,2026-12,3_stratum,Tesla|Model Y|BEV|NEW|new_0km,Tesla | Model Y,100.0,0.0,0.0,0.0,0.030532,3,1,0,0.0
+monthly,2026-12,3_stratum,Tesla|Model Y|BEV|USED|age_1y,Tesla | Model Y,100.0,0.0,0.0,0.0,0.001797,17,1,0,0.0
+monthly,2026-12,3_stratum,Toyota|Corolla Cross|HEV|NEW|new_0km,Toyota | Corolla Cross,100.0,0.0,0.0,0.0,0.175303,17,1,0,0.0
+monthly,2026-12,3_stratum,Toyota|Corolla Cross|HEV|USED|age_1y,Toyota | Corolla Cross,100.0,0.0,0.0,0.0,0.023302,47,1,0,0.0
+monthly,2026-12,3_stratum,Toyota|Corolla Cross|HEV|USED|age_2y,Toyota | Corolla Cross,100.0,0.0,0.0,0.0,0.01672,38,1,0,0.0
+monthly,2026-12,3_stratum,Toyota|Corolla Cross|HEV|USED|age_3y,Toyota | Corolla Cross,100.0,0.0,0.0,0.0,0.017111,41,1,0,0.0
+monthly,2026-12,3_stratum,Toyota|Corolla Cross|HEV|USED|age_4y,Toyota | Corolla Cross,100.0,0.0,0.0,0.0,0.012152,31,1,0,0.0
+monthly,2026-12,3_stratum,Toyota|Corolla|HEV|NEW|new_0km,Toyota | Corolla,100.0,0.0,0.0,0.0,0.021387,5,1,0,0.0
+monthly,2026-12,3_stratum,Toyota|Corolla|HEV|USED|age_1y,Toyota | Corolla,100.0,0.0,0.0,0.0,0.002035,26,1,0,0.0
+monthly,2026-12,3_stratum,Toyota|Corolla|HEV|USED|age_2y,Toyota | Corolla,100.0,0.0,0.0,0.0,0.001605,23,1,0,0.0
+monthly,2026-12,3_stratum,Toyota|Corolla|HEV|USED|age_3y,Toyota | Corolla,100.0,0.0,0.0,0.0,0.001709,27,1,0,0.0
+monthly,2026-12,3_stratum,Toyota|Corolla|HEV|USED|age_4y,Toyota | Corolla,100.0,0.0,0.0,0.0,0.001212,20,1,0,0.0
+monthly,2026-12,3_stratum,Toyota|Corolla|HEV|USED|age_5plus_y,Toyota | Corolla,100.0,0.0,0.0,0.0,0.001056,19,1,0,0.0
+monthly,2026-12,3_stratum,Toyota|RAV4|HEV|NEW|new_0km,Toyota | RAV4,100.0,0.0,0.0,0.0,0.007107,34,1,0,0.0
+monthly,2026-12,3_stratum,Toyota|RAV4|HEV|USED|age_1y,Toyota | RAV4,100.0,0.0,0.0,0.0,0.000455,6,1,0,0.0
+monthly,2026-12,3_stratum,Toyota|RAV4|HEV|USED|age_2y,Toyota | RAV4,100.0,0.0,0.0,0.0,0.00043,8,1,0,0.0
+monthly,2026-12,3_stratum,Toyota|RAV4|HEV|USED|age_3y,Toyota | RAV4,100.0,0.0,0.0,0.0,0.000275,5,1,0,0.0
+monthly,2026-12,3_stratum,Toyota|RAV4|HEV|USED|age_4y,Toyota | RAV4,100.0,0.0,0.0,0.0,0.000621,13,1,0,0.0
+monthly,2026-12,3_stratum,Toyota|RAV4|HEV|USED|age_5plus_y,Toyota | RAV4,100.0,0.0,0.0,0.0,0.00068,16,1,0,0.0
+monthly,2026-12,3_stratum,Toyota|Yaris Cross|HEV|NEW|new_0km,Toyota | Yaris Cross,100.0,0.0,0.0,0.0,0.061359,4,1,0,0.0
+monthly,2026-12,3_stratum,Toyota|Yaris Cross|HEV|USED|age_1y,Toyota | Yaris Cross,100.0,0.0,0.0,0.0,0.007591,11,1,0,0.0
+monthly,2026-12,3_stratum,Toyota|Yaris Cross|HEV|USED|age_2y,Toyota | Yaris Cross,100.0,0.0,0.0,0.0,0.003737,6,1,0,0.0
+monthly,2026-12,3_stratum,Toyota|Yaris Cross|HEV|USED|age_3y,Toyota | Yaris Cross,100.0,0.0,0.0,0.0,0.009323,15,1,0,0.0
+monthly,2026-12,3_stratum,Toyota|Yaris Cross|HEV|USED|age_4y,Toyota | Yaris Cross,100.0,0.0,0.0,0.0,0.002448,4,1,0,0.0
+monthly,2026-12,3_stratum,Toyota|bZ4X|BEV|NEW|new_0km,Toyota | bZ4X,100.0,0.0,0.0,0.0,0.052361,3,1,0,0.0
+monthly,2026-12,3_stratum,Toyota|bZ4X|BEV|USED|age_3y,Toyota | bZ4X,100.0,0.0,0.0,0.0,0.002344,1,1,0,0.0
+monthly,2026-12,3_stratum,Volvo|EX30|BEV|USED|age_1y,Volvo | EX30,100.0,0.0,0.0,0.0,0.00803,6,1,0,0.0
+monthly,2026-12,3_stratum,Volvo|EX30|BEV|USED|age_2y,Volvo | EX30,100.0,0.0,0.0,0.0,0.005124,4,1,0,0.0
+monthly,2026-12,3_stratum,Volvo|EX40|BEV|USED|age_4y,Volvo | EX40,100.0,0.0,0.0,0.0,0.001737,1,1,0,0.0
+monthly,2026-12,3_stratum,Volvo|XC60 Recharge|PHEV|USED|age_1y,Volvo | XC60 Recharge,100.0,0.0,0.0,0.0,0.002215,2,1,0,0.0
+monthly,2026-12,3_stratum,Volvo|XC60 Recharge|PHEV|USED|age_2y,Volvo | XC60 Recharge,100.0,0.0,0.0,0.0,0.00192,2,1,0,0.0
+monthly,2026-12,3_stratum,Volvo|XC60 Recharge|PHEV|USED|age_3y,Volvo | XC60 Recharge,100.0,0.0,0.0,0.0,0.001794,2,1,0,0.0
+monthly,2026-12,3_stratum,Volvo|XC60 Recharge|PHEV|USED|age_4y,Volvo | XC60 Recharge,100.0,0.0,0.0,0.0,0.002551,3,1,0,0.0
+monthly,2026-12,3_stratum,Volvo|XC60 Recharge|PHEV|USED|age_5plus_y,Volvo | XC60 Recharge,100.0,0.0,0.0,0.0,0.001904,3,1,0,0.0
+monthly,2026-12,3_stratum,Volvo|XC90 Recharge|PHEV|USED|age_2y,Volvo | XC90 Recharge,100.0,0.0,0.0,0.0,0.000601,1,1,0,0.0
+monthly,2026-12,3_stratum,Volvo|XC90 Recharge|PHEV|USED|age_3y,Volvo | XC90 Recharge,100.0,0.0,0.0,0.0,0.001003,2,1,0,0.0
+monthly,2026-12,3_stratum,Volvo|XC90 Recharge|PHEV|USED|age_4y,Volvo | XC90 Recharge,100.0,0.0,0.0,0.0,0.001128,3,1,0,0.0
+monthly,2026-12,3_stratum,Volvo|XC90 Recharge|PHEV|USED|age_5plus_y,Volvo | XC90 Recharge,100.0,0.0,0.0,0.0,0.000318,1,1,0,0.0
+monthly,2026-12,3_stratum,Zeekr|Zeekr X|BEV|USED|age_1y,Zeekr | Zeekr X,100.0,0.0,0.0,0.0,0.002202,2,1,0,0.0
 monthly,2026-12,parallel_condition,NEW,ALL,100.0,0.0,0.0,0.0,0.55,98,18,0,0.0
 monthly,2026-12,parallel_condition,USED,ALL,100.0,0.0,0.0,0.0,0.45,1170,126,0,0.0
-monthly,2026-12,parallel_hybrid_subtype,BEV,ALL,100.0,0.0,0.0,0.0,0.160034,168,39,0,0.0
-monthly,2026-12,parallel_hybrid_subtype,FULL_HEV,ALL,100.0,0.0,0.0,0.0,0.527171,526,42,0,0.0
-monthly,2026-12,parallel_hybrid_subtype,MHEV,ALL,100.0,0.0,0.0,0.0,0.264046,527,44,0,0.0
-monthly,2026-12,parallel_hybrid_subtype,PHEV,ALL,100.0,0.0,0.0,0.0,0.048749,47,19,0,0.0
-monthly,2026-12,parallel_powertrain,BEV,ALL,100.0,0.0,0.0,0.0,0.160034,168,39,0,0.0
-monthly,2026-12,parallel_powertrain,HEV,ALL,100.0,0.0,0.0,0.0,0.791217,1053,86,0,0.0
-monthly,2026-12,parallel_powertrain,PHEV,ALL,100.0,0.0,0.0,0.0,0.048749,47,19,0,0.0
+monthly,2026-12,parallel_hybrid_subtype,BEV,ALL,100.0,0.0,0.0,0.0,0.293222,168,39,0,0.0
+monthly,2026-12,parallel_hybrid_subtype,FULL_HEV,ALL,100.0,0.0,0.0,0.0,0.429894,526,42,0,0.0
+monthly,2026-12,parallel_hybrid_subtype,MHEV,ALL,100.0,0.0,0.0,0.0,0.229496,527,44,0,0.0
+monthly,2026-12,parallel_hybrid_subtype,PHEV,ALL,100.0,0.0,0.0,0.0,0.047388,47,19,0,0.0
+monthly,2026-12,parallel_powertrain,BEV,ALL,100.0,0.0,0.0,0.0,0.293222,168,39,0,0.0
+monthly,2026-12,parallel_powertrain,HEV,ALL,100.0,0.0,0.0,0.0,0.65939,1053,86,0,0.0
+monthly,2026-12,parallel_powertrain,PHEV,ALL,100.0,0.0,0.0,0.0,0.047388,47,19,0,0.0

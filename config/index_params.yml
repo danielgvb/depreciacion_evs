@@ -85,3 +85,6 @@ aggregation:
   sensitivity_alpha_new_grid: [0.0, 0.4, 0.55, 0.7, 1.0]
   # Trailing window (months) of ANDEMOS registrations for NEW expenditure relevance
   andemos_trailing_months: 12
+  # Rake macro BEV vs. HEV/PHEV basket weights to official datos.gov.co RUNT 2.0 shares when synced
+  enable_runt_powertrain_raking: true
+  runt_trailing_years: 2

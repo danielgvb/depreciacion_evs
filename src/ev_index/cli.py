@@ -8,10 +8,23 @@ from pathlib import Path
 
 import typer
 
+from ev_index.clean.catalog_audit import (
+    audit_unmatched_catalog_candidates,
+    render_catalog_audit_markdown,
+)
 from ev_index.ingest.andemos_loader import extract_bulletin_pdf_tables, upsert_andemos_csv
 from ev_index.ingest.creg_fuel import DEFAULT_CREG_FUEL_URL, collect_and_build_creg_fuel
 from ev_index.ingest.mercadolibre_api import MeliApiClient, MeliAuthError, current_iso_week
-from ev_index.ingest.storage import generate_seed_snapshots, write_weekly_snapshot
+from ev_index.ingest.runt_open_data import (
+    DEFAULT_RUNT_API_URL,
+    compute_runt_macro_shares,
+    sync_runt_open_data,
+)
+from ev_index.ingest.storage import (
+    generate_seed_snapshots,
+    read_all_snapshots,
+    write_weekly_snapshot,
+)
 from ev_index.ingest.tucarro_web import BlockedByChallengeError, TuCarroWebClient
 from ev_index.ingest.vendetunave import VendeTuNaveClient
 from ev_index.models import VehicleCatalog, load_yaml_config
@@ -219,6 +232,88 @@ def collect_fuel_command(
         overview_html = generate_fuel_overview_chart(repo_root=repo_root)
         if overview_html is not None:
             typer.secho(f"Updated homepage fuel overview chart: {overview_html}", fg=typer.colors.GREEN)
+
+
+@app.command("sync-runt")
+def sync_runt_command(
+    repo_root: Path = typer.Option(Path("."), "--root", help="Repository root directory."),
+    api_url: str | None = typer.Option(
+        None, "--api-url", help="Override datos.gov.co RUNT 2.0 Socrata API endpoint."
+    ),
+) -> None:
+    """Sync official Colombia RUNT 2.0 EV & HEV registrations from datos.gov.co (ntxy-q9ix)."""
+    scraper_cfg = load_yaml_config(repo_root / "config" / "scraper_config.yml")
+    runt_cfg = scraper_cfg.get("runt_open_data", {})
+    url = api_url or str(runt_cfg.get("api_url", DEFAULT_RUNT_API_URL))
+    timeout = float(runt_cfg.get("timeout_seconds", 30.0))
+    user_agent = str(
+        runt_cfg.get(
+            "user_agent",
+            "ColombiaEVIndexResearchBot/0.1 (+https://github.com/danielgvb/depreciacion_evs)",
+        )
+    )
+
+    runt_df, summary_df = sync_runt_open_data(
+        repo_root=repo_root,
+        api_url=url,
+        timeout_seconds=timeout,
+        user_agent=user_agent,
+    )
+    shares = compute_runt_macro_shares(runt_df, trailing_years=2)
+    typer.secho(
+        f"Synced official RUNT 2.0 dataset: {int(runt_df['units_registered'].sum()):,} cumulative "
+        f"passenger EV/HEV registrations ({int(summary_df['registration_year'].min())}-"
+        f"{int(summary_df['registration_year'].max())}).",
+        fg=typer.colors.GREEN,
+    )
+    if shares:
+        typer.echo(
+            f"Trailing 2-year RUNT macro shares: BEV = {shares['BEV'] * 100:.1f}%, "
+            f"HEV+PHEV = {shares['HEV_PHEV'] * 100:.1f}%."
+        )
+
+
+@app.command("audit-catalog")
+def audit_catalog_command(
+    repo_root: Path = typer.Option(Path("."), "--root", help="Repository root directory."),
+    trailing_weeks: int = typer.Option(
+        12, "--weeks", help="Number of trailing live ISO weeks to scan."
+    ),
+    min_vehicles: int = typer.Option(
+        5, "--min-vehicles", help="Minimum unique unmatched listings required to report a model."
+    ),
+    markdown_out: Path | None = typer.Option(
+        None, "--markdown-out", help="Optional path to write a GitHub Issue Markdown report."
+    ),
+) -> None:
+    """Audit trailing live snapshots for popular unmatched EV/HEV models missing from the catalog."""
+    params = load_yaml_config(repo_root / "config" / "index_params.yml")
+    catalog = VehicleCatalog.from_yaml(repo_root / "data" / "reference" / "vehicle_catalog.yml")
+    raw_df = read_all_snapshots(
+        repo_root / "data" / "raw" / "mercadolibre",
+        exclude_synthetic_if_live_present=True,
+    )
+    candidates = audit_unmatched_catalog_candidates(
+        raw_df=raw_df,
+        catalog=catalog,
+        index_params=params,
+        trailing_weeks=trailing_weeks,
+        min_unique_vehicles=min_vehicles,
+    )
+    pub_csv = repo_root / "data" / "public" / "catalog_audit_candidates.csv"
+    pub_csv.parent.mkdir(parents=True, exist_ok=True)
+    candidates.to_csv(pub_csv, index=False)
+
+    if markdown_out is not None:
+        md = render_catalog_audit_markdown(candidates)
+        markdown_out.parent.mkdir(parents=True, exist_ok=True)
+        markdown_out.write_text(md, encoding="utf-8")
+
+    typer.secho(
+        f"Catalog audit complete: {len(candidates)} candidate models (>= {min_vehicles} listings) "
+        f"written to {pub_csv}.",
+        fg=typer.colors.GREEN,
+    )
 
 
 @app.command("build")

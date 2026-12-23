@@ -1,0 +1,77 @@
+registration_year,powertrain_group,vehicle_class,fuel_raw,units_registered,fetched_at_utc,source_url
+2015,BEV,AUTOMOVIL,ELECTRICO,170,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2015,BEV,CAMIONETA,ELECTRICO,22,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2015,HEV_PHEV,CAMIONETA,GASO ELEC,4,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2015,HEV_PHEV,AUTOMOVIL,GASO ELEC,1,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2015,HEV_PHEV,CAMIONETA,DIES ELEC,1,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2016,BEV,AUTOMOVIL,ELECTRICO,185,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2016,BEV,CAMIONETA,ELECTRICO,17,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2016,HEV_PHEV,CAMIONETA,GASO ELEC,25,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2017,BEV,AUTOMOVIL,ELECTRICO,98,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2017,BEV,CAMIONETA,ELECTRICO,28,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2017,HEV_PHEV,CAMIONETA,GASO ELEC,43,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2017,HEV_PHEV,AUTOMOVIL,GASO ELEC,19,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2017,HEV_PHEV,CAMIONETA,DIES ELEC,1,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2018,BEV,AUTOMOVIL,ELECTRICO,238,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2018,BEV,CAMIONETA,ELECTRICO,38,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2018,HEV_PHEV,CAMIONETA,GASO ELEC,333,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2018,HEV_PHEV,AUTOMOVIL,GASO ELEC,202,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2019,BEV,AUTOMOVIL,ELECTRICO,551,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2019,BEV,CAMIONETA,ELECTRICO,74,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2019,HEV_PHEV,CAMIONETA,GASO ELEC,1083,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2019,HEV_PHEV,AUTOMOVIL,GASO ELEC,877,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2019,HEV_PHEV,CAMIONETA,DIES ELEC,209,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2019,HEV_PHEV,CAMPERO,GASO ELEC,4,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2020,BEV,AUTOMOVIL,ELECTRICO,339,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2020,BEV,CAMIONETA,ELECTRICO,157,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2020,HEV_PHEV,AUTOMOVIL,GASO ELEC,2285,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2020,HEV_PHEV,CAMIONETA,GASO ELEC,1695,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2020,HEV_PHEV,CAMIONETA,DIES ELEC,602,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2020,HEV_PHEV,CAMPERO,GASO ELEC,55,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2021,BEV,AUTOMOVIL,ELECTRICO,483,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2021,BEV,CAMIONETA,ELECTRICO,401,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2021,HEV_PHEV,CAMIONETA,GASO ELEC,8690,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2021,HEV_PHEV,AUTOMOVIL,GASO ELEC,4929,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2021,HEV_PHEV,CAMPERO,GASO ELEC,2481,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2021,HEV_PHEV,CAMIONETA,DIES ELEC,150,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2022,BEV,CAMIONETA,ELECTRICO,1274,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2022,BEV,AUTOMOVIL,ELECTRICO,601,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2022,HEV_PHEV,CAMIONETA,GASO ELEC,15870,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2022,HEV_PHEV,AUTOMOVIL,GASO ELEC,6494,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2022,HEV_PHEV,CAMPERO,GASO ELEC,2109,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2022,HEV_PHEV,CAMIONETA,DIES ELEC,3,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2023,BEV,CAMIONETA,ELECTRICO,2022,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2023,BEV,AUTOMOVIL,ELECTRICO,1127,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2023,BEV,CAMPERO,ELECTRICO,1,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2023,HEV_PHEV,CAMIONETA,GASO ELEC,18665,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2023,HEV_PHEV,AUTOMOVIL,GASO ELEC,7460,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2023,HEV_PHEV,CAMPERO,GASO ELEC,1449,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2023,HEV_PHEV,CAMIONETA,DIES ELEC,149,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2023,HEV_PHEV,CAMPERO,DIES ELEC,14,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2024,BEV,CAMIONETA,ELECTRICO,5798,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2024,BEV,AUTOMOVIL,ELECTRICO,3114,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2024,BEV,CAMPERO,ELECTRICO,1,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2024,HEV_PHEV,CAMIONETA,GASO ELEC,33208,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2024,HEV_PHEV,AUTOMOVIL,GASO ELEC,6969,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2024,HEV_PHEV,CAMPERO,GASO ELEC,2312,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2024,HEV_PHEV,CAMIONETA,DIES ELEC,107,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2024,HEV_PHEV,AUTOMOVIL,DIES ELEC,15,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2024,HEV_PHEV,CAMPERO,DIES ELEC,6,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2025,BEV,CAMIONETA,ELECTRICO,14283,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2025,BEV,AUTOMOVIL,ELECTRICO,5274,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2025,BEV,CAMPERO,ELECTRICO,4,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2025,HEV_PHEV,CAMIONETA,GASO ELEC,54615,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2025,HEV_PHEV,AUTOMOVIL,GASO ELEC,9674,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2025,HEV_PHEV,CAMPERO,GASO ELEC,2614,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2025,HEV_PHEV,CAMIONETA,DIES ELEC,802,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2025,HEV_PHEV,AUTOMOVIL,DIES ELEC,124,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2025,HEV_PHEV,CAMPERO,DIES ELEC,1,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2026,BEV,CAMIONETA,ELECTRICO,36728,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2026,BEV,AUTOMOVIL,ELECTRICO,9492,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2026,BEV,CAMPERO,ELECTRICO,322,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2026,HEV_PHEV,CAMIONETA,GASO ELEC,72213,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2026,HEV_PHEV,AUTOMOVIL,GASO ELEC,12319,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2026,HEV_PHEV,CAMPERO,GASO ELEC,5808,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2026,HEV_PHEV,CAMIONETA,DIES ELEC,1022,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2026,HEV_PHEV,AUTOMOVIL,DIES ELEC,141,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json
+2026,HEV_PHEV,CAMPERO,DIES ELEC,1,2026-12-23T20:11:52.590856+00:00,https://www.datos.gov.co/resource/ntxy-q9ix.json

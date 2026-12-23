@@ -283,6 +283,7 @@ def build_multilayer_index(
     index_params: dict[str, Any],
     link_periods: list[str] | None = None,
     alpha_new_override: float | None = None,
+    runt_macro_shares: dict[str, float] | None = None,
 ) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
     """Build the full multi-layer Chained Modified Laspeyres EV & HEV Price Index.
 
@@ -326,6 +327,7 @@ def build_multilayer_index(
             index_params=index_params,
             base_period=link_start,
             alpha_new_override=alpha_new_override,
+            runt_macro_shares=runt_macro_shares,
         )
         bal_df = _balance_and_impute_panel(
             elementary_df=elem_window,

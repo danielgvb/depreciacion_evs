@@ -50,3 +50,8 @@ creg_fuel:
   user_agent: "ColombiaEVIndexResearchBot/0.1 (+https://github.com/danielgvb/depreciacion_evs)"
   index_base_value: 100.0
 
+runt_open_data:
+  api_url: "https://www.datos.gov.co/resource/ntxy-q9ix.json"
+  timeout_seconds: 30.0
+  user_agent: "ColombiaEVIndexResearchBot/0.1 (+https://github.com/danielgvb/depreciacion_evs)"
+

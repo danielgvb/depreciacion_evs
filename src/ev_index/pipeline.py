@@ -17,6 +17,11 @@ from ev_index.index.elementary import (
 from ev_index.index.quality_adjust import apply_mileage_quality_adjustment
 from ev_index.ingest.andemos_loader import load_andemos_registrations
 from ev_index.ingest.creg_fuel import build_creg_fuel_outputs
+from ev_index.ingest.runt_open_data import (
+    build_runt_fleet_summary,
+    compute_runt_macro_shares,
+    load_runt_registrations,
+)
 from ev_index.ingest.storage import read_all_snapshots
 from ev_index.models import VehicleCatalog, load_yaml_config
 
@@ -31,6 +36,16 @@ def run_full_build(
     catalog = VehicleCatalog.from_yaml(root / "data" / "reference" / "vehicle_catalog.yml")
     andemos_df = load_andemos_registrations(
         root / "data" / "raw" / "andemos" / "registrations_monthly.csv"
+    )
+    runt_df = load_runt_registrations(
+        root / "data" / "raw" / "runt" / "runt_ev_registrations_annual.csv"
+    )
+    use_runt = bool(params.get("aggregation", {}).get("enable_runt_powertrain_raking", True))
+    runt_trailing_yrs = int(params.get("aggregation", {}).get("runt_trailing_years", 2))
+    runt_macro_shares = (
+        compute_runt_macro_shares(runt_df, trailing_years=runt_trailing_yrs)
+        if use_runt
+        else None
     )
     raw_df = read_all_snapshots(
         root / "data" / "raw" / "mercadolibre",
@@ -57,6 +72,7 @@ def run_full_build(
         elementary_df=elem_weekly,
         andemos_df=andemos_df,
         index_params=params,
+        runt_macro_shares=runt_macro_shares,
     )
 
     elem_monthly = compute_elementary_aggregates(adjusted_df, period_col="year_month")
@@ -66,6 +82,7 @@ def run_full_build(
         elementary_df=elem_monthly,
         andemos_df=andemos_df,
         index_params=monthly_params,
+        runt_macro_shares=runt_macro_shares,
     )
 
     index_levels = pd.concat([idx_weekly, idx_monthly], ignore_index=True)
@@ -128,6 +145,7 @@ def run_full_build(
             elementary_df=elem_ex,
             andemos_df=andemos_df,
             index_params=params,
+            runt_macro_shares=runt_macro_shares,
         )
         ex_head = idx_ex[idx_ex["layer"] == "0_headline"][["period", "index_value"]].rename(
             columns={"index_value": "ex_mhev_headline_index"}
@@ -141,6 +159,7 @@ def run_full_build(
             andemos_df=andemos_df,
             index_params=params,
             alpha_new_override=float(alpha),
+            runt_macro_shares=runt_macro_shares,
         )
         col_name = f"index_alpha_new_{int(round(float(alpha) * 100)):03d}"
         a_head = idx_a[idx_a["layer"] == "0_headline"][["period", "index_value"]].rename(
@@ -173,5 +192,10 @@ def run_full_build(
     fuel_outputs = build_creg_fuel_outputs(repo_root=root)
     if fuel_outputs is not None:
         outputs["fuel_prices_city"], outputs["fuel_price_indices"] = fuel_outputs
+
+    if runt_df is not None and not runt_df.empty:
+        runt_summary = build_runt_fleet_summary(runt_df)
+        runt_summary.to_csv(public_dir / "runt_ev_fleet_summary.csv", index=False)
+        outputs["runt_ev_fleet_summary"] = runt_summary
 
     return outputs

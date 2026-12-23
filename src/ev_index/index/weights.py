@@ -13,6 +13,7 @@ def build_basket_weights(
     index_params: dict[str, Any],
     base_period: str | None = None,
     alpha_new_override: float | None = None,
+    runt_macro_shares: dict[str, float] | None = None,
 ) -> pd.DataFrame:
     """Construct normalized expenditure shares `s_c` across active strata at `base_period`.
 
@@ -21,6 +22,9 @@ def build_basket_weights(
     - USED strata (`condition == 'USED'`): model total unit relevance anchored to ANDEMOS
       registrations, distributed across active age strata via smoothed unique-listing depth,
       and multiplied by base-period representative price (`P_0 * Q_fleet_cohort`).
+    - When `runt_macro_shares` (e.g., `{'BEV': 0.293, 'HEV_PHEV': 0.707}` from official
+      `datos.gov.co` RUNT 2.0 registrations) is provided, within-condition shares are raked
+      proportionally so macro `BEV` vs `HEV+PHEV` shares match official RUNT 2.0 statistics.
     - Top-level NEW vs. USED expenditure split controlled by `alpha_new_expenditure_share`
       (automatically set to 1.0 or 0.0 if only one condition exists in the basket).
     """
@@ -109,12 +113,39 @@ def build_basket_weights(
 
     w_df["within_condition_share"] = 0.0
     w_df["basket_weight"] = 0.0
+    w_df["runt_macro_raked"] = False
+
+    use_runt_raking = (
+        runt_macro_shares is not None
+        and float(runt_macro_shares.get("BEV", 0.0)) > 0.0
+        and float(runt_macro_shares.get("HEV_PHEV", 0.0)) > 0.0
+    )
 
     for cond, target_top_share in [("NEW", eff_alpha_new), ("USED", 1.0 - eff_alpha_new)]:
         mask = w_df["condition"] == cond
         if mask.any():
             tot_exp = float(w_df.loc[mask, "raw_expenditure_cop"].sum())
             within_share = w_df.loc[mask, "raw_expenditure_cop"] / tot_exp
+
+            if use_runt_raking and runt_macro_shares is not None:
+                is_bev = w_df.loc[mask, "powertrain"] == "BEV"
+                is_hev_phev = ~is_bev
+                if is_bev.any() and is_hev_phev.any():
+                    bev_sum = float(within_share[is_bev].sum())
+                    hev_sum = float(within_share[is_hev_phev].sum())
+                    target_bev = float(runt_macro_shares["BEV"])
+                    target_hev = float(runt_macro_shares["HEV_PHEV"])
+                    norm_macro = target_bev + target_hev
+                    if bev_sum > 0 and hev_sum > 0 and norm_macro > 0:
+                        within_share = within_share.copy()
+                        within_share.loc[is_bev] = (
+                            within_share.loc[is_bev] / bev_sum
+                        ) * (target_bev / norm_macro)
+                        within_share.loc[is_hev_phev] = (
+                            within_share.loc[is_hev_phev] / hev_sum
+                        ) * (target_hev / norm_macro)
+                        w_df.loc[mask, "runt_macro_raked"] = True
+
             w_df.loc[mask, "within_condition_share"] = within_share
             w_df.loc[mask, "basket_weight"] = within_share * target_top_share
 

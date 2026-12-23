@@ -1,0 +1,119 @@
+name: Quarterly RUNT 2.0 Weight Calibration & Catalog Audit
+
+on:
+  schedule:
+    # Runs quarterly on Jan 1, Apr 1, Jul 1, and Oct 1 at 12:00 UTC (07:00 America/Bogota)
+    - cron: "0 12 1 1,4,7,10 *"
+  workflow_dispatch:
+    inputs:
+      min_vehicles:
+        description: "Minimum unique unmatched listings required to flag a new EV/HEV model"
+        required: false
+        default: "5"
+      open_issue:
+        description: "Create or update a GitHub Issue if new model candidates are detected (true/false)"
+        required: false
+        default: "true"
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  quarterly-upgrade:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v4
+
+      - name: Set up Python 3.12 virtualenv and install package
+        run: |
+          uv venv --python 3.12 .venv
+          uv pip install --python .venv/bin/python -e "."
+
+      - name: Sync official RUNT 2.0 EV/HEV registrations from datos.gov.co
+        run: .venv/bin/ev-index sync-runt
+
+      - name: Rebuild index with updated RUNT 2.0 macro powertrain weights and refresh charts
+        run: |
+          .venv/bin/ev-index build
+          .venv/bin/ev-index site
+
+      - name: Run trailing 12-week catalog discovery audit
+        run: |
+          .venv/bin/ev-index audit-catalog \
+            --weeks 12 \
+            --min-vehicles "${{ github.event.inputs.min_vehicles || '5' }}" \
+            --markdown-out catalog_audit_issue.md
+
+      - name: Commit updated RUNT 2.0 weights, audit CSV, and charts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/raw/runt/ data/processed/ data/public/ docs/assets/charts/
+          if ! git diff --cached --quiet; then
+            git commit -m "data(quarterly): sync RUNT 2.0 EV/HEV macro weights and catalog audit"
+            git push
+          fi
+
+      - name: Open or update GitHub Issue for newly detected EV/HEV models
+        if: ${{ (github.event.inputs.open_issue || 'true') == 'true' }}
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const csvPath = 'data/public/catalog_audit_candidates.csv';
+            const mdPath = 'catalog_audit_issue.md';
+            if (!fs.existsSync(csvPath) || !fs.existsSync(mdPath)) {
+              core.info('Audit files missing; skipping issue creation.');
+              return;
+            }
+            const lines = fs.readFileSync(csvPath, 'utf8').trim().split(/\r?\n/);
+            if (lines.length <= 1) {
+              core.info('No new catalog candidates detected; no issue needed.');
+              return;
+            }
+            const body = fs.readFileSync(mdPath, 'utf8');
+            const labelName = 'catalog-audit';
+            try {
+              await github.rest.issues.createLabel({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                name: labelName,
+                color: '0f766e',
+                description: 'Automated quarterly review of newly active Colombian EV/HEV models'
+              });
+            } catch (e) {
+              // Label already exists
+            }
+            const openIssues = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: 'open',
+              labels: labelName,
+              per_page: 5
+            });
+            const title = 'Quarterly Catalog Audit: Newly active Colombian EV & HEV models detected';
+            if (openIssues.data.length > 0) {
+              const target = openIssues.data[0];
+              await github.rest.issues.update({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: target.number,
+                title,
+                body
+              });
+              core.info(`Updated existing catalog audit issue #${target.number}`);
+            } else {
+              const created = await github.rest.issues.create({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                title,
+                body,
+                labels: [labelName]
+              });
+              core.info(`Created catalog audit issue #${created.data.number}`);
+            }
