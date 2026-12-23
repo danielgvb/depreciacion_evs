@@ -1,15 +1,18 @@
 name: Weekly MercadoLibre Snapshot & Index Update
 
 on:
-  schedule:
-    # Runs every Monday at 11:00 UTC (06:00 America/Bogota)
-    - cron: "0 11 * * 1"
+  # Weekly schedule paused: since Dec 2026 MercadoLibre answers HTTP 403 to
+  # /sites/MCO/search for this app's token from GitHub runners, so the job fails
+  # every Monday. Collect weekly from a residential PC instead
+  # (scripts/run_weekly_update.ps1 / .sh, see docs/operations_guide.md) and push.
+  # schedule:
+  #   - cron: "0 11 * * 1"
   workflow_dispatch:
     inputs:
       mode:
-        description: "Collection adapter mode (api or auto)"
+        description: "Collection adapter mode (api, auto or web)"
         required: false
-        default: "api"
+        default: "auto"
 
 permissions:
   contents: write
@@ -35,7 +38,7 @@ jobs:
           uv pip install --python .venv/bin/python -e "."
 
       - name: Collect weekly MCO1744 snapshot
-        run: .venv/bin/ev-index collect --mode "${{ github.event.inputs.mode || 'api' }}"
+        run: .venv/bin/ev-index collect --mode "${{ github.event.inputs.mode || 'auto' }}"
 
       - name: Rebuild multi-layer CPI index, depreciation curves, and charts
         run: |
